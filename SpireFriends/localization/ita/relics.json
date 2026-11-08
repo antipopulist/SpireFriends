@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Rana Amichevole",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Ogni due combattimenti, le tue ricompense di carte contengono una [gold]carta multigiocatore[/gold] aggiuntiva, che può essere [gold]incolore[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "C'è sempre posto per un altro.",
+  "SPIREFRIENDS-TENTLET.title": "Tendina",
+  "SPIREFRIENDS-TENTLET.description": "Una volta per luogo di riposo, usa [gold]Cura[/gold] senza consumare la tua azione. Puoi farlo prima o dopo l'altra azione.",
+  "SPIREFRIENDS-TENTLET.flavor": "Un piccolo gesto gentile può fare molto.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Goblin del Bottino",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Ottieni il doppio dell'[gold]Oro[/gold] dai forzieri. Se altri scelgono la tua stessa reliquia del forziere, ricevi una copia tutta tua senza contendere loro la scelta.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Ce n'è sicuramente abbastanza per tutti. Soprattutto per me.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Goblin del Bottino: {Players} — copia garantita\nNon contende la tua scelta",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "La Palla",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "All’inizio di ogni combattimento, aggiungi un [gold]Potere della Palla[/gold] casuale alla tua mano. Costa [blue]0[/blue] per questo turno.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Che il divertimento rotoli!",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Fax",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Puoi inviare un [gold]Fax[/gold] ai falò per copiare una carta di un compagno. Il primo Fax è gratuito.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Attendere, prego. La tua amicizia è importante per noi.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Bagel croccante",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Trasforma un Colpo in [gold]La Palla[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Rotola sorprendentemente bene."
+}

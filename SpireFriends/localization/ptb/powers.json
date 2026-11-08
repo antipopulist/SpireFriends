@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "Quando alguém joga um Ataque [gold]“Ball”[/gold], as outras Bolas ganham [blue]5[/blue] de dano.",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "Festa da Bola",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Quando alguém joga um Ataque [gold]“Ball”[/gold], as outras Bolas ganham [blue]{Amount}[/blue] de dano.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Divida Minhas Bolas",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Quando alguém joga um Ataque [gold]“Ball”[/gold], embaralhe uma cópia na pilha de compra de um aliado aleatório.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Quando alguém joga um Ataque [gold]“Ball”[/gold], crie [blue]{Amount}[/blue] cópias idênticas. Embaralhe cada uma na pilha de compra de outro jogador aleatório.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Dieta Bola-nceada",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Quando alguém joga um Ataque [gold]“Ball”[/gold], compra [blue]1[/blue] carta.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Quando alguém joga um Ataque [gold]“Ball”[/gold], compra [blue]{Amount}[/blue] {Amount:plural:carta|cartas}.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Quando alguém joga um Ataque [gold]“Ball”[/gold], compra [blue]{Amount}[/blue] {Amount:plural:carta|cartas} e recebe [blue]{BonusEnergy}[/blue] de energia.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Bolas de aço",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Quando alguém joga um Ataque [gold]“Ball”[/gold], ganha Bloqueio igual a 1/5 do dano próprio da carta.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Quando alguém joga um Ataque [gold]“Ball”[/gold], ganha Bloqueio igual a 1/5 do dano próprio da carta.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}

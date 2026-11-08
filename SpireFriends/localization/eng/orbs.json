@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Ball Orb",
+  "SPIREFRIENDS-BALL_ORB.description": "At the end of your turn, gain [blue]2[/blue] charge, increased by Focus. Evoke: Play The Ball with extra damage equal to twice the charge and extra scaling equal to the charge.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Charge: [blue]{Charge}[/blue]. Growth: [blue]{Growth}[/blue] per turn.\nEvoke: Play The Ball with [blue]{Damage}[/blue] extra damage and [blue]{Scaling}[/blue] extra scaling."
+}

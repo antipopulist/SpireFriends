@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], другие мячи получают [blue]5[/blue] урона.",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "Вечеринка с мячом",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], другие мячи получают [blue]{Amount}[/blue] урона.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Раздели мои мячи",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], замешайте копию в стопку добора случайного союзника.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], создает идентичные копии: [blue]{Amount}[/blue]. Каждая копия замешивается в стопку добора случайного другого игрока.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Сбаллансированная диета",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], этот игрок берёт карты: [blue]1[/blue].",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], этот игрок берет карты: [blue]{Amount}[/blue].",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], этот игрок берет карты: [blue]{Amount}[/blue] и получает энергию: [blue]{BonusEnergy}[/blue].",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Стальные шары",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], этот игрок получает Блок в размере 1/5 собственного урона карты.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], этот игрок получает Блок в размере 1/5 собственного урона карты.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}

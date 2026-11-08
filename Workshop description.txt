@@ -1,0 +1,42 @@
+This mod adds a few relics and cards to spice up multiplayer games.
+
+[h2]Relics[/h2]
+[list]
+[*][b]Friendly Frog — Uncommon[/b]
+Every other combat, your card rewards contain an additional multiplayer card, which can be colorless.
+[*][b]Tentlet — Uncommon[/b]
+Mend is now a free action at campfires.
+[*][b]Loot Goblin — Common[/b]
+Gain double Gold from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.
+[*][b]The Ball — Rare[/b]
+At the start of each combat, add a random Ball Power to your hand. It costs 0 this turn.
+[/list]
+
+[h2]Cards[/h2]
+[list]
+[*][b]Ball Party — Rare Colorless Power | 3(2) Energy[/b]
+Add The Ball to each player's hand. Whenever anyone plays a "Ball" Attack, other Balls gain 5 damage this combat.
+[*][b]Split My Balls — Rare Colorless Power | 2 Energy[/b]
+Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, shuffle an identical copy into a random other player's draw pile.
+[*][b]Ballanced Diet — Rare Colorless Power | 2 Energy[/b]
+Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they draw 1 card (and gain 1 energy).
+[*][b]Balls of Steel — Uncommon Colorless Power | 1 Energy[/b]
+Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they gain Block equal to (5 plus) one fifth of its own damage.
+[*][b]Cannon Ball — Uncommon Ironclad Skill | 1 Energy[/b]
+Create The Ball(+). Exhaust a random Attack from your hand and add its damage to the Ball. Play the Ball. Exhaust.
+[*][b]Spit Ball — Uncommon Silent Attack | 1 Energy[/b]
+Apply 5 Poison. Increase this card's Poison by 5(10) this combat and shuffle it into a random teammate's draw pile.
+[*][b]Star Ball — Uncommon Regent Attack | 1 Energy + X Stars[/b]
+Starts at 5 damage and gains 5(10) damage per play. Stars spent add 2X damage and X scaling this combat. After playing, shuffle it into a random teammate's draw pile.
+[*][b]Death Ball — Uncommon Necrobinder Attack | 1 Energy[/b]
+Apply 15 Doom. Increase this card's Doom by 15(20) this combat and shuffle it into a random teammate's draw pile.
+[*][b]Borb (Ball Orb) — Uncommon Defect Skill | 1 Energy[/b]
+Channel 1 Ball Orb. Exhaust (removed when upgraded).
+Ball Orb accumulates 2 charge at the end of each turn, increased by Focus. On evoke, play The Ball with 2 extra damage and 1 extra scaling per charge.
+[*][b]Team Medic — Uncommon Colorless Skill | 0 Energy[/b]
+Heal another player for 6(8) HP. Exhaust.
+[/list]
+
+All of STS2's languages are supported.
+
+New cards/relics coming maybe!

@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，其他球牌的伤害增加[blue]5[/blue]。",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "魔球派对",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，其他球牌的伤害增加[blue]{Amount}[/blue]。",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "分裂我的球",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，将一张复制品洗入随机队友的抽牌堆。",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，生成[blue]{Amount}[/blue]张完全相同的复制品。将每张复制品洗入随机一名其他玩家的抽牌堆。",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "球面均衡膳食",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]1[/blue]张牌。",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]{Amount}[/blue]张牌。",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]{Amount}[/blue]张牌并获得[blue]{BonusEnergy}[/blue]点能量。",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "钢铁之球",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得等于该牌自身伤害的1/5的格挡。",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得等于该牌自身伤害的1/5的格挡。\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}

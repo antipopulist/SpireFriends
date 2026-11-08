@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "ファックス",
+  "OPTION_SPIREFRIENDS_FAX.description": "仲間のカードのコピーを自分のデッキに加える。",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "仲間のカードのコピーを自分のデッキに加える。今回は無料。",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "コピーする仲間のカードを選択。"
+}

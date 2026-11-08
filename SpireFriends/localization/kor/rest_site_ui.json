@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "팩스",
+  "OPTION_SPIREFRIENDS_FAX.description": "동료의 카드를 복사하여 내 덱에 추가합니다.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "동료의 카드를 복사하여 내 덱에 추가합니다. 이번 팩스는 무료입니다.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "복사할 동료의 카드를 선택하세요."
+}

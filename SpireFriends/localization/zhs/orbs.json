@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "魔球充能球",
+  "SPIREFRIENDS-BALL_ORB.description": "回合结束时，获得[blue]2[/blue]充能，受集中影响。激发：打出魔球，额外伤害为充能的两倍，额外成长值等于充能。",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "充能：[blue]{Charge}[/blue]。每回合增长：[blue]{Growth}[/blue]。\n激发：打出魔球，额外获得[blue]{Damage}[/blue]伤害和[blue]{Scaling}[/blue]成长值。"
+}

@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "友善青蛙",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "每两场战斗，你的卡牌奖励就会额外包含一张[gold]多人模式专属卡牌[/gold]，也可能是[gold]无色[/gold]卡牌。",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "总能再多容下一位朋友。",
+  "SPIREFRIENDS-TENTLET.title": "小帐篷",
+  "SPIREFRIENDS-TENTLET.description": "每个休息处可使用一次[gold]愈合[/gold]，且不消耗行动。可在其他行动之前或之后使用。",
+  "SPIREFRIENDS-TENTLET.flavor": "小小的善意，也能帮上大忙。",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "贪财地精",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "从宝箱获得的[gold]金币[/gold]翻倍。其他玩家与你选择同一件宝箱遗物时，你会获得自己的副本，无需与他们争夺。",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "绝对够大家分的。尤其是我的那份。",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "贪财地精：{Players}——保证获得副本\n不会与你争夺所选遗物",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "球",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "每场战斗开始时，将一张随机[gold]球能力牌[/gold]加入你的手牌。本回合其费用为[blue]0[/blue]。",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "让欢乐滚起来。",
+  "SPIREFRIENDS-FAX_MACHINE.title": "传真机",
+  "SPIREFRIENDS-FAX_MACHINE.description": "你可以在营火处[gold]传真[/gold]，复制一张队友的牌。首次传真免费。",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "请稍候。您的友谊对我们非常重要。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "硬皮贝果",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "将一张打击变化为[gold]球[/gold]。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "意外地很擅长滚动。"
+}

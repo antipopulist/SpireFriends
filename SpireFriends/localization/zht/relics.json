@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "友善青蛙",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "每兩場戰鬥，你的卡牌獎勵就會額外包含一張[gold]多人模式專屬卡牌[/gold]，也可能是[gold]無色[/gold]卡牌。",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "總能再多容下一位朋友。",
+  "SPIREFRIENDS-TENTLET.title": "小帳篷",
+  "SPIREFRIENDS-TENTLET.description": "每個休息處可使用一次[gold]療傷[/gold]，且不消耗行動。可在其他行動之前或之後使用。",
+  "SPIREFRIENDS-TENTLET.flavor": "小小的善意，也能幫上大忙。",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "貪財哥布林",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "從寶箱獲得的[gold]金幣[/gold]加倍。其他玩家與你選擇同一件寶箱遺物時，你會獲得自己的複本，無需與他們爭奪。",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "絕對夠大家分的。尤其是我的那份。",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "貪財哥布林：{Players}——保證獲得複本\n不會與你爭奪所選遺物",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "球",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "每場戰鬥開始時，將一張隨機[gold]球能力牌[/gold]加入你的手牌。本回合其費用為[blue]0[/blue]。",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "讓歡樂滾起來。",
+  "SPIREFRIENDS-FAX_MACHINE.title": "傳真機",
+  "SPIREFRIENDS-FAX_MACHINE.description": "你可以在營火處[gold]傳真[/gold]，複製一張隊友的牌。首次傳真免費。",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "請稍候。您的友誼對我們非常重要。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "硬皮貝果",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "將一張打擊變化為[gold]球[/gold]。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "意外地很擅長滾動。"
+}

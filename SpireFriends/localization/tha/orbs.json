@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "ออร์บบอล",
+  "SPIREFRIENDS-BALL_ORB.description": "เมื่อจบเทิร์น ได้รับประจุ [blue]2[/blue] เพิ่มขึ้นตามโฟกัส ปลดปล่อย: เล่น The Ball โดยเพิ่มความเสียหายเป็นสองเท่าของประจุ และเพิ่มอัตราเติบโตเท่ากับประจุ",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "ประจุ: [blue]{Charge}[/blue] เพิ่มขึ้น [blue]{Growth}[/blue] ต่อเทิร์น\nปลดปล่อย: เล่น The Ball พร้อมความเสียหายเพิ่ม [blue]{Damage}[/blue] และอัตราเติบโตเพิ่ม [blue]{Scaling}[/blue]"
+}

@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Kula piłki",
+  "SPIREFRIENDS-BALL_ORB.description": "Na koniec tury zyskuje [blue]2[/blue] ładunki, zwiększane przez Skupienie. Wyzwolenie: zagraj Podaj dalej z dodatkowymi obrażeniami równymi dwukrotności ładunku i dodatkowym przyrostem równym ładunkowi.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Ładunek: [blue]{Charge}[/blue]. Przyrost: [blue]{Growth}[/blue] na turę.\nWyzwolenie: zagraj Podaj dalej z dodatkowymi obrażeniami [blue]{Damage}[/blue] i przyrostem [blue]{Scaling}[/blue]."
+}

@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Факс",
+  "OPTION_SPIREFRIENDS_FAX.description": "Добавьте в свою колоду копию карты союзника.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Добавьте в свою колоду копию карты союзника. Этот факс бесплатный.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Выберите карту союзника для копирования."
+}

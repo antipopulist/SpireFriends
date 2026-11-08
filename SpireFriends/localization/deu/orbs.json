@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Ball-Kugel",
+  "SPIREFRIENDS-BALL_ORB.description": "Erhalte am Ende deines Zuges [blue]2[/blue] Ladung, erhöht durch Fokus. Entfesseln: Spiele Der Ball mit doppelter Ladung als zusätzlichem Schaden und der Ladung als zusätzlicher Skalierung.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Ladung: [blue]{Charge}[/blue]. Wachstum: [blue]{Growth}[/blue] pro Zug.\nEntfesseln: Spiele Der Ball mit [blue]{Damage}[/blue] zusätzlichem Schaden und [blue]{Scaling}[/blue] zusätzlicher Skalierung."
+}

@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Fax",
+  "OPTION_SPIREFRIENDS_FAX.description": "Copy a teammate's card into your deck.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Copy a teammate's card into your deck. This Fax is free.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Choose a teammate's card to copy."
+}

@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Freundlicher Frosch",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Nach jedem zweiten Kampf enthalten deine Kartenbelohnungen zusätzlich eine [gold]Mehrspielerkarte[/gold], die auch [gold]farblos[/gold] sein kann.",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Für einen mehr ist immer Platz.",
+  "SPIREFRIENDS-TENTLET.title": "Zeltchen",
+  "SPIREFRIENDS-TENTLET.description": "Einmal pro Lagerfeuer kannst du [gold]Versorgen[/gold] nutzen, ohne deine Aktion zu verbrauchen. Vor oder nach deiner anderen Aktion einsetzbar.",
+  "SPIREFRIENDS-TENTLET.flavor": "Ein bisschen Freundlichkeit bewirkt viel.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Beutegoblin",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Erhalte doppelt so viel [gold]Gold[/gold] aus Truhen. Wählen andere dasselbe Truhenrelikt wie du, erhältst du ein eigenes Exemplar, ohne um ihre Wahl zu kämpfen.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Es ist ganz bestimmt genug für alle da. Besonders für mich.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Beutegoblin: {Players} — Exemplar garantiert\nKonkurriert nicht um deine Wahl",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "Der Ball",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Füge zu Beginn jedes Kampfes eine zufällige [gold]Ball-Macht[/gold] deiner Hand hinzu. Sie kostet in diesem Zug [blue]0[/blue].",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Jetzt kommt alles ins Rollen.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Faxgerät",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Du kannst an Lagerfeuern [gold]faxen[/gold], um die Karte eines Mitspielers zu kopieren. Dein erstes Fax ist kostenlos.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Bitte warten. Deine Freundschaft ist uns wichtig.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Knuspriger Bagel",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Verwandle einen Schlag in [gold]Der Ball[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Rollt überraschend gut."
+}

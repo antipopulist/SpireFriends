@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Grenouille amicale",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Tous les deux combats, vos récompenses de carte contiennent une [gold]carte multijoueur[/gold] supplémentaire, qui peut être [gold]incolore[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Il y a toujours de la place pour un de plus.",
+  "SPIREFRIENDS-TENTLET.title": "Tentinette",
+  "SPIREFRIENDS-TENTLET.description": "Une fois par Site de repos, utilisez [gold]Soins[/gold] sans dépenser votre action. Vous pouvez le faire avant ou après votre autre action.",
+  "SPIREFRIENDS-TENTLET.flavor": "Un peu de gentillesse peut faire beaucoup.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Gobelin du butin",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Recevez deux fois plus d'[gold]Or[/gold] dans les coffres. Si d'autres joueurs choisissent la même relique du coffre que vous, vous recevez votre propre exemplaire sans leur disputer le leur.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Il y en a largement assez pour tout le monde. Surtout pour moi.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Gobelin du butin : {Players} — copie garantie\nNe vous dispute pas votre choix",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "La Balle",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Au début de chaque combat, ajoutez un [gold]Pouvoir de balle[/gold] aléatoire à votre main. Il coûte [blue]0[/blue] ce tour-ci.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Que la fête roule !",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Télécopieur",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Vous pouvez [gold]Faxer[/gold] aux feux de camp pour copier une carte d'un coéquipier. Votre premier Fax est gratuit.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Veuillez patienter. Votre amitié compte pour nous.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Bagel croustillant",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Transformez une Frappe en [gold]La Balle[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Roule étonnamment bien."
+}

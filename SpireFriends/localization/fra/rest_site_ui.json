@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Faxer",
+  "OPTION_SPIREFRIENDS_FAX.description": "Copiez une carte d'un coéquipier dans votre deck.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Copiez une carte d'un coéquipier dans votre deck. Ce Fax est gratuit.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Choisissez une carte d'un coéquipier à copier."
+}

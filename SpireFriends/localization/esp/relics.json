@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Rana amistosa",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Cada dos combates, tus recompensas de cartas incluyen una [gold]carta multijugador[/gold] adicional, que puede ser [gold]incolora[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Siempre hay lugar para uno más.",
+  "SPIREFRIENDS-TENTLET.title": "Carpita",
+  "SPIREFRIENDS-TENTLET.description": "Una vez por punto de descanso, puedes usar [gold]Curar[/gold] sin gastar tu acción. Puedes hacerlo antes o después de tu otra acción.",
+  "SPIREFRIENDS-TENTLET.flavor": "Un poco de amabilidad hace mucho.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Duende del botín",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Obtienes el doble de [gold]oro[/gold] de los cofres. Si otros eligen la misma reliquia del cofre que tú, recibes tu propia copia sin competir con ellos por ella.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Sin duda hay suficiente para todos. Sobre todo para mí.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Duende del botín: {Players} — copia garantizada\nNo compite por tu elección",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "La bola",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Al comienzo de cada combate, añade un [gold]Poder de la bola[/gold] aleatorio a tu mano. Cuesta [blue]0[/blue] este turno.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Que ruede la diversión.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Máquina de fax",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Puedes enviar un [gold]Fax[/gold] en las hogueras para copiar una carta de un compañero. El primer Fax es gratis.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Por favor, espera. Tu amistad es importante para nosotros.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Bagel crujiente",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Transforma un Golpe en [gold]La Pelota[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Sorprendentemente bueno rodando."
+}

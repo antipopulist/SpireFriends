@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "仲良しカエル",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "戦闘1回おきに、カード報酬に[gold]マルチプレイ専用カード[/gold]が1枚追加される。[gold]無色[/gold]のカードも含まれる。",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "もう一人くらい、いつでも大歓迎。",
+  "SPIREFRIENDS-TENTLET.title": "ちびテント",
+  "SPIREFRIENDS-TENTLET.description": "休憩所ごとに1回、行動を消費せずに[gold]治療[/gold]できる。他の行動の前でも後でも使用できる。",
+  "SPIREFRIENDS-TENTLET.flavor": "小さな親切が、大きな力になる。",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "お宝ゴブリン",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "宝箱から得る[gold]ゴールド[/gold]が2倍になる。他のプレイヤーと同じ宝箱のレリックを選んだ場合、争奪戦に参加せず、自分用のコピーを獲得する。",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "みんなの分もちゃんとある。特に俺の分は。",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "お宝ゴブリン：{Players} — コピー獲得確定\nあなたの選択と競合しません",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "ザ・ボール",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "戦闘開始時、ランダムな[gold]ボールのパワー[/gold]を1枚手札に加える。このターン、そのコストは[blue]0[/blue]になる。",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "楽しい時間を転がそう。",
+  "SPIREFRIENDS-FAX_MACHINE.title": "ファックス",
+  "SPIREFRIENDS-FAX_MACHINE.description": "休憩所で[gold]ファックス[/gold]を使い、仲間のカードをコピーできる。最初のファックスは無料。",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "そのままお待ちください。あなたの友情を大切にしています。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "カリカリベーグル",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "ストライク1枚を[gold]ボール[/gold]に変化させる。",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "驚くほどよく転がる。"
+}

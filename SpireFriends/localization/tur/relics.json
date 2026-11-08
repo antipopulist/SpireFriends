@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Dost Kurbağa",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Her iki savaşta bir, kart ödüllerine fazladan bir [gold]çok oyunculu kart[/gold] eklenir. Bu kart [gold]renksiz[/gold] de olabilir.",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Bir dosta daha her zaman yer vardır.",
+  "SPIREFRIENDS-TENTLET.title": "Çadırcık",
+  "SPIREFRIENDS-TENTLET.description": "Her Dinlenme Yeri'nde bir kez, eylemini harcamadan [gold]İyileştir[/gold] seçeneğini kullanabilirsin. Diğer eyleminden önce veya sonra kullanılabilir.",
+  "SPIREFRIENDS-TENTLET.flavor": "Küçük bir iyilik çok şey değiştirir.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Ganimet Goblini",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Sandıklardan iki kat [gold]Altın[/gold] kazan. Başkaları sandıktan seninle aynı kalıntıyı seçerse, onlarla yarışmadan kendi kopyanı alırsın.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Herkese yetecek kadar var, kesinlikle. Özellikle bana.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Ganimet Goblini: {Players} — kopyası garanti\nSeçimin için seninle yarışmaz",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "Top",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Her savaşın başında eline rastgele bir [gold]Top Gücü[/gold] ekle. Bu tur maliyeti [blue]0[/blue] olur.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Eğlence yuvarlanıp gitsin.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Faks Makinesi",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Kamp ateşlerinde bir takım arkadaşının kartını kopyalamak için [gold]Faks[/gold] gönderebilirsin. İlk Faks ücretsizdir.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Lütfen bekleyin. Dostluğunuz bizim için önemlidir.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Çıtır Simit",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Bir Vuruş kartını [gold]Top[/gold] kartına dönüştür.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Şaşırtıcı derecede iyi yuvarlanır."
+}

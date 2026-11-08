@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Katak Ramah",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Setiap dua perlawanan, jarahan kartumu berisi satu [gold]kartu multipemain[/gold] tambahan, yang bisa berupa kartu [gold]tanpa warna[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Selalu ada tempat untuk satu lagi.",
+  "SPIREFRIENDS-TENTLET.title": "Tenda Mungil",
+  "SPIREFRIENDS-TENTLET.description": "Sekali tiap Peristirahatan, gunakan [gold]Rawat[/gold] tanpa menghabiskan aksimu. Bisa digunakan sebelum atau sesudah aksi lainnya.",
+  "SPIREFRIENDS-TENTLET.flavor": "Sedikit kebaikan membawa banyak manfaat.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Goblin Jarahan",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Dapatkan dua kali lipat [gold]Emas[/gold] dari peti. Jika pemain lain memilih pusaka peti yang sama denganmu, kamu mendapat salinan sendiri tanpa memperebutkan pilihan mereka.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Pasti cukup untuk semua. Terutama untukku.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Goblin Jarahan: {Players} — salinan terjamin\nTidak memperebutkan pilihanmu",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "Sang Bola",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Di awal setiap pertempuran, tambahkan satu [gold]Power Bola[/gold] acak ke tanganmu. Biayanya [blue]0[/blue] pada giliran ini.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Biarkan keseruan bergulir.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Mesin Faks",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Kamu dapat mengirim [gold]Faks[/gold] di api unggun untuk menyalin kartu rekan satu tim. Faks pertamamu gratis.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Mohon tunggu. Persahabatanmu penting bagi kami.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Bagel Renyah",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Ubah satu Strike menjadi [gold]Bola[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Ternyata pandai menggelinding."
+}

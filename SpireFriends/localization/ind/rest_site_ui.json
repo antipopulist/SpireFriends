@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Faks",
+  "OPTION_SPIREFRIENDS_FAX.description": "Salin kartu rekan satu tim ke dekmu.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Salin kartu rekan satu tim ke dekmu. Faks ini gratis.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Pilih kartu rekan satu tim untuk disalin."
+}

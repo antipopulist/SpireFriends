@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "กบเพื่อนรัก",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "ทุกสองการต่อสู้ รางวัลการ์ดของคุณจะมี[gold]การ์ดสำหรับโหมดผู้เล่นหลายคน[/gold]เพิ่ม 1 ใบ ซึ่งอาจเป็น[gold]การ์ดไร้สี[/gold]ได้",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "มีที่ว่างสำหรับเพื่อนอีกคนเสมอ",
+  "SPIREFRIENDS-TENTLET.title": "เต็นท์จิ๋ว",
+  "SPIREFRIENDS-TENTLET.description": "ใช้[gold]ดูแล[/gold]ได้หนึ่งครั้งต่อจุดพักโดยไม่เสียการกระทำ ใช้ได้ทั้งก่อนหรือหลังการกระทำอื่น",
+  "SPIREFRIENDS-TENTLET.flavor": "น้ำใจเล็กน้อยช่วยได้มาก",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "ก็อบลินนักตุน",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "ได้รับ[gold]ทอง[/gold]จากหีบเป็นสองเท่า เมื่อผู้เล่นอื่นเลือกเครื่องรางชิ้นเดียวกับคุณจากหีบ คุณจะได้รับสำเนาของตัวเองโดยไม่ต้องแย่งชิงกับพวกเขา",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "มีพอสำหรับทุกคนแน่นอน โดยเฉพาะข้า",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "ก็อบลินนักตุน: {Players} — ได้รับสำเนาแน่นอน\nไม่แย่งชิงตัวเลือกของคุณ",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "ลูกบอล",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "เมื่อเริ่มการต่อสู้แต่ละครั้ง เพิ่มการ์ด[gold]พลังลูกบอล[/gold]แบบสุ่ม 1 ใบในมือ เทิร์นนี้การ์ดนั้นใช้พลังงาน [blue]0[/blue] หน่วย",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "ให้ความสนุกกลิ้งต่อไป",
+  "SPIREFRIENDS-FAX_MACHINE.title": "เครื่องแฟกซ์",
+  "SPIREFRIENDS-FAX_MACHINE.description": "คุณสามารถส่ง[gold]แฟกซ์[/gold]ที่กองไฟเพื่อคัดลอกการ์ดของเพื่อนร่วมทีมได้ แฟกซ์ครั้งแรกฟรี",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "กรุณารอสักครู่ มิตรภาพของคุณสำคัญต่อเรา",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "เบเกิลกรอบ",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "เปลี่ยน Strike 1 ใบเป็น [gold]ลูกบอล[/gold]",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "กลิ้งได้ดีอย่างน่าประหลาดใจ"
+}

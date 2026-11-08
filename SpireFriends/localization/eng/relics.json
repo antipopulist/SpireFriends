@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Friendly Frog",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Every other combat, your card rewards contain an additional [gold]multiplayer card[/gold], which can be [gold]colorless[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "There is always room for one more.",
+  "SPIREFRIENDS-TENTLET.title": "Tentlet",
+  "SPIREFRIENDS-TENTLET.description": "Mend is now a free action at campfires.",
+  "SPIREFRIENDS-TENTLET.flavor": "A little kindness goes a long way.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Loot Goblin",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Gain double [gold]Gold[/gold] from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "There is definitely enough for everyone. Especially me.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Loot Goblin: {Players} — guaranteed copy\nDoes not contest your pick",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "The Ball",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "At the start of each combat, add a random [gold]Ball Power[/gold] to your hand. It costs [blue]0[/blue] this turn.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Let the good times roll.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Fax Machine",
+  "SPIREFRIENDS-FAX_MACHINE.description": "You can [gold]Fax[/gold] at campfires to copy a teammate's card. Your first Fax is free.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Please hold. Your friendship is important to us.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Crusty Bagel",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Transform a Strike into [gold]The Ball[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Surprisingly good at rolling."
+}

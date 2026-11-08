@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Сфера мяча",
+  "SPIREFRIENDS-BALL_ORB.description": "В конце хода получает [blue]2[/blue] заряда с учётом Фокуса. Применение: сыграйте Мяч с дополнительным уроном вдвое больше заряда и дополнительным приростом, равным заряду.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Заряд: [blue]{Charge}[/blue]. Прирост: [blue]{Growth}[/blue] за ход.\nПрименение: сыграйте Мяч с дополнительным уроном [blue]{Damage}[/blue] и приростом [blue]{Scaling}[/blue]."
+}

@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "공 구체",
+  "SPIREFRIENDS-BALL_ORB.description": "턴 종료 시 충전을 [blue]2[/blue] 얻으며 밀집의 영향을 받습니다. 발현: 충전의 두 배만큼 추가 피해량을, 충전만큼 추가 증가량을 가진 공을 사용합니다.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "충전: [blue]{Charge}[/blue]. 턴당 증가: [blue]{Growth}[/blue].\n발현: 추가 피해량 [blue]{Damage}[/blue], 추가 증가량 [blue]{Scaling}[/blue]인 공을 사용합니다."
+}

@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Fax",
+  "OPTION_SPIREFRIENDS_FAX.description": "Copia una carta de un compañero en tu mazo.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Copia una carta de un compañero en tu mazo. Este Fax es gratis.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Elige una carta de un compañero para copiarla."
+}

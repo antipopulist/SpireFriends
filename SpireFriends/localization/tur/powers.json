@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, diğer Toplar [blue]5[/blue] hasar kazanır.",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "Top Partisi",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, diğer Toplar [blue]{Amount}[/blue] hasar kazanır.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Toplarımı Böl",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, bir kopyayı rastgele bir takım arkadaşının çekme destesine karıştır.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, [blue]{Amount}[/blue] birebir kopya oluştur. Her birini rastgele başka bir oyuncunun çekme destesine karıştır.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Toplu Beslenme",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, o oyuncu [blue]1[/blue] kart çeker.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, o oyuncu [blue]{Amount}[/blue] kart çeker.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, o oyuncu [blue]{Amount}[/blue] kart çeker ve [blue]{BonusEnergy}[/blue] enerji kazanır.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Çelik Toplar",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, o oyuncu kartın kendi hasarının 1/5'i kadar Blok kazanır.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, o oyuncu kartın kendi hasarının 1/5'i kadar Blok kazanır.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}

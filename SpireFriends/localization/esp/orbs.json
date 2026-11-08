@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Orbe balón",
+  "SPIREFRIENDS-BALL_ORB.description": "Al final de tu turno, gana [blue]2[/blue] de carga, aumentada por Concentración. Evocar: Juega El balón con daño adicional igual al doble de la carga y crecimiento adicional igual a la carga.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Carga: [blue]{Charge}[/blue]. Crecimiento: [blue]{Growth}[/blue] por turno.\nEvocar: Juega El balón con [blue]{Damage}[/blue] de daño y [blue]{Scaling}[/blue] de crecimiento adicionales."
+}

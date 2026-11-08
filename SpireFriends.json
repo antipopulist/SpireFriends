@@ -1,0 +1,17 @@
+{
+  "id": "SpireFriends",
+  "name": "SpireFriends",
+  "author": "reman",
+  "description": "Adds six multiplayer relics, ten multiplayer cards and two potions, including the Ball family and Team Medic.",
+  "version": "v0.17.1",
+  "min_game_version": "0.111.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.7"
+    }
+  ],
+  "affects_gameplay": true
+}

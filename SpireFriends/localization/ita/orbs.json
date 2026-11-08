@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Globo Palla",
+  "SPIREFRIENDS-BALL_ORB.description": "Alla fine del tuo turno, ottiene [blue]2[/blue] cariche, aumentate dalla Concentrazione. Evocazione: gioca La Palla con danni aggiuntivi pari al doppio delle cariche e crescita aggiuntiva pari alle cariche.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Cariche: [blue]{Charge}[/blue]. Crescita: [blue]{Growth}[/blue] per turno.\nEvocazione: gioca La Palla con [blue]{Damage}[/blue] danni e [blue]{Scaling}[/blue] crescita aggiuntivi."
+}

@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "ボールオーブ",
+  "SPIREFRIENDS-BALL_ORB.description": "ターン終了時、集中力で増加する[blue]2[/blue]のチャージを得る。解放：チャージの2倍の追加ダメージと、チャージと同じ追加増加量を持つボールをプレイする。",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "チャージ：[blue]{Charge}[/blue]。毎ターンの増加：[blue]{Growth}[/blue]。\n解放：追加ダメージ[blue]{Damage}[/blue]、追加増加量[blue]{Scaling}[/blue]のボールをプレイする。"
+}

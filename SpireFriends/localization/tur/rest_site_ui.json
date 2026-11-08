@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Faks",
+  "OPTION_SPIREFRIENDS_FAX.description": "Bir takım arkadaşının kartını destene kopyala.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Bir takım arkadaşının kartını destene kopyala. Bu Faks ücretsizdir.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Kopyalamak için bir takım arkadaşının kartını seç."
+}

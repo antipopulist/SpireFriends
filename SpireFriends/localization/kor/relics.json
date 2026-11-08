@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "다정한 개구리",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "두 번의 전투마다, 카드 보상에 [gold]멀티플레이 전용 카드[/gold]가 1장 추가됩니다. [gold]무색[/gold] 카드도 나올 수 있습니다.",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "한 명 더 들어올 자리는 언제나 있다.",
+  "SPIREFRIENDS-TENTLET.title": "꼬마 텐트",
+  "SPIREFRIENDS-TENTLET.description": "휴식 장소마다 한 번, 행동을 소모하지 않고 [gold]치료[/gold]할 수 있습니다. 다른 행동 전이나 후에 사용할 수 있습니다.",
+  "SPIREFRIENDS-TENTLET.flavor": "작은 친절이 큰 힘이 된다.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "전리품 고블린",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "상자에서 얻는 [gold]골드[/gold]가 2배가 됩니다. 다른 플레이어가 같은 상자 유물을 선택하면, 그들과 경쟁하지 않고 자신의 복사본을 얻습니다.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "모두에게 돌아갈 만큼 충분해. 특히 내 몫은.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "전리품 고블린: {Players} — 복사본 획득 확정\n당신의 선택과 경쟁하지 않습니다",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "그 공",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "전투 시작 시 무작위 [gold]공 파워[/gold] 카드 1장을 손에 넣습니다. 이번 턴에 비용이 [blue]0[/blue]이 됩니다.",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "즐거움을 굴려 보자.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "팩스 기계",
+  "SPIREFRIENDS-FAX_MACHINE.description": "모닥불에서 [gold]팩스[/gold]로 동료의 카드를 복사할 수 있습니다. 첫 팩스는 무료입니다.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "잠시만 기다려 주세요. 고객님의 우정은 소중합니다.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "바삭한 베이글",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "타격 1장을 [gold]공[/gold](으)로 변화시킵니다.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "놀랍도록 잘 굴러갑니다."
+}

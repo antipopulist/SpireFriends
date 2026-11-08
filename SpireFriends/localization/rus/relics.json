@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Дружелюбная лягушка",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "После каждого второго боя награды за бой содержат дополнительную [gold]карту для совместной игры[/gold], которая может быть [gold]бесцветной[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Для ещё одного друга всегда найдётся место.",
+  "SPIREFRIENDS-TENTLET.title": "Палаточка",
+  "SPIREFRIENDS-TENTLET.description": "Раз за посещение лагеря можно выбрать [gold]Лечить[/gold], не тратя действие. Это можно сделать до или после другого действия.",
+  "SPIREFRIENDS-TENTLET.flavor": "Даже немного доброты может многое изменить.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Гоблин-барахольщик",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Получайте вдвое больше [gold]золота[/gold] из сундуков. Если другие игроки выбирают ту же реликвию из сундука, что и вы, получите свою копию, не участвуя в споре за их выбор.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Всем точно хватит. Особенно мне.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Гоблин-барахольщик: {Players} — копия гарантирована\nНе оспаривает ваш выбор",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "Мяч",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "В начале каждого боя добавьте в руку случайную [gold]Способность Мяча[/gold]. В этот ход она стоит [blue]0[/blue].",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Пусть веселье катится дальше.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Факс",
+  "SPIREFRIENDS-FAX_MACHINE.description": "У костров можно отправлять [gold]факс[/gold], чтобы скопировать карту союзника. Первый факс бесплатный.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Пожалуйста, подождите. Ваша дружба очень важна для нас.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Хрустящий бублик",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Превратите Удар в [gold]Мяч[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Удивительно хорошо катится."
+}

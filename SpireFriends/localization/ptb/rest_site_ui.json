@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Fax",
+  "OPTION_SPIREFRIENDS_FAX.description": "Copie uma carta de um aliado para seu baralho.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Copie uma carta de um aliado para seu baralho. Este Fax é grátis.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Escolha uma carta de um aliado para copiar."
+}

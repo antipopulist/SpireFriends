@@ -1,0 +1,5 @@
+{
+  "SPIREFRIENDS-BALL_ORB.title": "Orbe Boule",
+  "SPIREFRIENDS-BALL_ORB.description": "À la fin de votre tour, gagne [blue]2[/blue] charges, augmentées par la Concentration. Invocation : jouez La Boule avec deux fois la charge en dégâts supplémentaires et la charge en croissance supplémentaire.",
+  "SPIREFRIENDS-BALL_ORB.smartDescription": "Charge : [blue]{Charge}[/blue]. Croissance : [blue]{Growth}[/blue] par tour.\nInvocation : jouez La Boule avec [blue]{Damage}[/blue] dégâts et [blue]{Scaling}[/blue] de croissance supplémentaires."
+}

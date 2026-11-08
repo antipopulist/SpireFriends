@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "傳真",
+  "OPTION_SPIREFRIENDS_FAX.description": "選擇一張隊友的牌，將其複製到你的牌組中。",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "選擇一張隊友的牌，將其複製到你的牌組中。本次傳真免費。",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "選擇一張隊友的牌進行複製。"
+}

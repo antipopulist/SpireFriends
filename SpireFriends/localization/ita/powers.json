@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], le altre Palle ottengono [blue]5[/blue] danni.",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "Festa della palla",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], le altre Palle ottengono [blue]{Amount}[/blue] danni.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Dividi le mie palle",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], mescola una copia nel mazzo di pesca di un compagno casuale.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], crea [blue]{Amount}[/blue] copie identiche. Mescola ciascuna nella pila di pesca di un altro giocatore casuale.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Dieta a tutto tondo",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], pesca [blue]1[/blue] carta.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], pesca [blue]{Amount}[/blue] {Amount:plural:carta|carte}.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], pesca [blue]{Amount}[/blue] {Amount:plural:carta|carte} e ottiene [blue]{BonusEnergy}[/blue] energia.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Palle d’acciaio",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], ottiene Blocco pari a 1/5 dei danni propri della carta.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], ottiene Blocco pari a 1/5 dei danni propri della carta.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}

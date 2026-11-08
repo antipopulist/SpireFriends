@@ -1,0 +1,6 @@
+{
+  "OPTION_SPIREFRIENDS_FAX.name": "Faks",
+  "OPTION_SPIREFRIENDS_FAX.description": "Skopiuj kartę sojusznika do swojej talii.",
+  "OPTION_SPIREFRIENDS_FAX.free_description": "Skopiuj kartę sojusznika do swojej talii. Ten Faks jest darmowy.",
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "Wybierz kartę sojusznika do skopiowania."
+}

@@ -1,0 +1,21 @@
+{
+  "SPIREFRIENDS-FRIENDLY_FROG.title": "Przyjazna żabka",
+  "SPIREFRIENDS-FRIENDLY_FROG.description": "Co drugą walkę nagrody zawierają dodatkową [gold]kartę do gry wieloosobowej[/gold], która może być [gold]bezbarwna[/gold].",
+  "SPIREFRIENDS-FRIENDLY_FROG.flavor": "Zawsze znajdzie się miejsce dla jeszcze jednej osoby.",
+  "SPIREFRIENDS-TENTLET.title": "Namiocik",
+  "SPIREFRIENDS-TENTLET.description": "Raz na Obozowisko możesz wybrać [gold]Ulecz[/gold] bez zużywania akcji. Możesz to zrobić przed inną akcją lub po niej.",
+  "SPIREFRIENDS-TENTLET.flavor": "Odrobina życzliwości potrafi zdziałać wiele.",
+  "SPIREFRIENDS-LOOT_GOBLIN.title": "Goblin łupieżca",
+  "SPIREFRIENDS-LOOT_GOBLIN.description": "Otrzymujesz dwa razy więcej [gold]Złota[/gold] ze skrzyń. Gdy inni wybiorą ten sam artefakt ze skrzyni co ty, dostajesz własną kopię bez rywalizowania z nimi o ich wybór.",
+  "SPIREFRIENDS-LOOT_GOBLIN.flavor": "Na pewno wystarczy dla wszystkich. Zwłaszcza dla mnie.",
+  "SPIREFRIENDS-LOOT_GOBLIN.copy_notice": "Goblin łupieżca: {Players} — gwarantowana kopia\nNie rywalizuje o twój wybór",
+  "SPIREFRIENDS-THE_BALL_RELIC.title": "Piłka",
+  "SPIREFRIENDS-THE_BALL_RELIC.description": "Na początku każdej walki dodaj do ręki losową [gold]Moc Piłki[/gold]. W tej turze kosztuje [blue]0[/blue].",
+  "SPIREFRIENDS-THE_BALL_RELIC.flavor": "Niech zabawa się toczy.",
+  "SPIREFRIENDS-FAX_MACHINE.title": "Faks",
+  "SPIREFRIENDS-FAX_MACHINE.description": "Przy ogniskach możesz wysłać [gold]Faks[/gold], aby skopiować kartę sojusznika. Pierwszy Faks jest darmowy.",
+  "SPIREFRIENDS-FAX_MACHINE.flavor": "Proszę czekać. Twoja przyjaźń jest dla nas ważna.",
+  "SPIREFRIENDS-CRUSTY_BAGEL.title": "Chrupiący bajgiel",
+  "SPIREFRIENDS-CRUSTY_BAGEL.description": "Przekształć Uderzenie w [gold]Piłkę[/gold].",
+  "SPIREFRIENDS-CRUSTY_BAGEL.flavor": "Zaskakująco dobrze się toczy."
+}

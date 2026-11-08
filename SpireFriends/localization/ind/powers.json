@@ -1,0 +1,15 @@
+{
+  "SPIREFRIENDS-BALL_PARTY_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], Bola lainnya mendapat [blue]5[/blue] damage.",
+  "SPIREFRIENDS-BALL_PARTY_POWER.title": "Pesta Bola",
+  "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], Bola lainnya mendapat [blue]{Amount}[/blue] damage.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Belah Bolaku",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], kocok satu salinan ke tumpukan ambil rekan acak.",
+  "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], buat [blue]{Amount}[/blue] salinan identik. Kocok masing-masing ke tumpukan ambil pemain lain secara acak.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Diet Bola Seimbang",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]1[/blue] kartu.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]{Amount}[/blue] kartu.",
+  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]{Amount}[/blue] kartu dan mendapat [blue]{BonusEnergy}[/blue] energi.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Bola Baja",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat Block sebesar 1/5 damage kartu itu sendiri.",
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat Block sebesar 1/5 damage kartu itu sendiri.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+}
