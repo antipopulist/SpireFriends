@@ -1,5 +1,7 @@
 # SpireFriends
 
+[View SpireFriends on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3814226611)
+
 This mod adds relics, cards, potions, and events to spice up multiplayer games.
 
 Updated for Slay the Spire 2 v0.115.0 (public-beta).
@@ -104,4 +106,4 @@ The host can toggle individual cards, relics, potions, and events for new runs. 
 
 Supports all game languages. Some newer content currently uses English fallback.
 
-Found a bug? Post it in the [Steam Workshop comments](https://steamcommunity.com/sharedfiles/filedetails/?id=3814226611#comments) or [open an issue on GitHub](https://github.com/antipopulist/SpireFriends/issues/new).
+Found a bug? Post it in the [Steam Workshop comments](https://steamcommunity.com/sharedfiles/filedetails/?id=3814226611#comments) or [open an issue on GitHub](https://github.com/antipopulist/SpireFriends/issues).

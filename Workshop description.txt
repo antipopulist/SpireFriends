@@ -107,4 +107,4 @@ Supports all game languages. Some newer content currently uses English fallback.
 
 [url=https://github.com/antipopulist/SpireFriends]SpireFriends on GitHub[/url]
 
-Found a bug? Post it in the Steam Workshop comments or [url=https://github.com/antipopulist/SpireFriends/issues/new]open an issue on GitHub[/url].
+Found a bug? Post it in the Steam Workshop comments or [url=https://github.com/antipopulist/SpireFriends/issues]open an issue on GitHub[/url].
