@@ -1,0 +1,7 @@
+{
+  "SPIREFRIENDS-SOUL_SHARED.title": "Soul-shared",
+  "SPIREFRIENDS-SOUL_SHARED.description": "Costs [blue]1[/blue] less Energy for its owner. The first time they draw it each combat, its enchanter adds an [gold]Ethereal[/gold] copy to their hand, without the discount.",
+  "SPIREFRIENDS-SOUL_SHARED.extraCardText": "[gold]Soul-shared[/gold].",
+  "SPIREFRIENDS-SOUL_SHARED.sharedTitle": "Soul-shared with {Player}",
+  "SPIREFRIENDS-SOUL_SHARED.sharedCardText": "[gold]Soul-shared with {Player}[/gold]."
+}

@@ -13,6 +13,7 @@ internal static class BallPotionEligibility
 {
     private static void Postfix(Player player, ref IEnumerable<PotionModel> __result)
     {
+        __result = __result.Where(p => Configuration.ContentSettings.Enabled(p, player.RunState) && (p is not PowerballCocktail || Configuration.ContentSettings.HasPowers(player.RunState)));
         if (player.RunState.Players.Count < 2)
             __result = __result.Where(p => p is not SpireFriendsPotion);
     }
@@ -25,7 +26,9 @@ internal static class BallPotionSharedPoolEligibility
 {
     private static void Postfix(ref IEnumerable<PotionModel> __result)
     {
-        if (RunManager.Instance.DebugOnlyGetState()?.Players.Count == 1)
+        var run = RunManager.Instance.DebugOnlyGetState();
+        __result = __result.Where(p => Configuration.ContentSettings.Enabled(p, run) && (p is not PowerballCocktail || Configuration.ContentSettings.HasPowers(run)));
+        if (run?.Players.Count == 1)
             __result = __result.Where(p => p is not SpireFriendsPotion);
     }
 }

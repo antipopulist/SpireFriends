@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "แยกลูกบอลของฉัน",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] สับสำเนา 1 ใบเข้ากองจั่วของเพื่อนร่วมทีมแบบสุ่ม",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ให้สร้างสำเนาที่เหมือนกัน [blue]{Amount}[/blue] ใบ แล้วสับแต่ละใบเข้ากองจั่วของผู้เล่นคนอื่นแบบสุ่ม",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "อาหารสมดุลลูกบอล",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นจั่วการ์ด [blue]1[/blue] ใบ",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นคนนั้นจั่วการ์ด [blue]{Amount}[/blue] ใบ",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นคนนั้นจั่วการ์ด [blue]{Amount}[/blue] ใบ และได้รับพลังงาน [blue]{BonusEnergy}[/blue]",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "กระตุ้นลูกบอล",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับ [blue]1[/blue] พลังงาน",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับ [blue]{Amount}[/blue] พลังงาน",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับ [blue]{Amount}[/blue] พลังงาน และจั่วการ์ด [blue]{BonusDraw}[/blue] ใบ",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "ลูกบอลเหล็กกล้า",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับบล็อกเท่ากับ 1/5 ของความเสียหายของตัวการ์ดเอง",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับบล็อกเท่ากับ 1/5 ของความเสียหายของตัวการ์ดเอง\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] ผู้เล่นนั้นได้รับบล็อกเท่ากับ 1/5 ของความเสียหายของตัวการ์ดเอง\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "เลือกอะไรดี",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "เล่นการ์ดใบถัดไปอีกครั้ง",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "เล่นการ์ดใบถัดไปเพิ่มอีก [blue]{Amount}[/blue] ครั้ง",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "เทศกาล",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "หลังจั่วการ์ดคำสาปหรือสถานะ เปลี่ยนการ์ดนั้นเป็น [gold]Joy[/gold]",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "หลังจั่วการ์ดคำสาปหรือสถานะ เปลี่ยนการ์ดนั้นเป็น [gold]Joy[/gold]"
 }

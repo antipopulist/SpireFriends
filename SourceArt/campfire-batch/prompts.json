@@ -1,0 +1,31 @@
+{
+  "tool": "built-in image_gen",
+  "prompts": [
+    {
+      "name": "klink_hammer",
+      "prompt": "Create a single transparent-background inventory relic icon for Slay the Spire 2: Klink Hammer, a smooth metallic tuning hammer. Small slender all-steel tool, compact narrow cylindrical double-ended hammer head and straight slim metal handle, diagonal silhouette. Match vanilla relic simplicity: bold dark outline, 3 or 4 broad flat silver blue-gray cel-shaded planes, one clean pale highlight, readable at 64 pixels. No engraving, no ornament, no texture, no particles, no glow, no extra objects, no text, no frame. Entire tool centered with generous transparent margin. Distinct from a heavy mallet.",
+      "references": []
+    },
+    {
+      "name": "smiths_mallet",
+      "prompt": "Create a single transparent-background inventory relic icon for Slay the Spire 2: Smith's Mallet, a heavy simple metal mallet. Chunky squat rectangular steel head with subtly rounded corners, short dark brown handle. Diagonal silhouette. Match vanilla relic simplicity: thick dark outline, a few broad flat silver gray cel-shaded planes, one clean highlight. Readable at 64 pixels. No engraving, no ornament, no fine scratches, no studs, no particles, no glow, no extra objects, no text, no frame. Entire tool centered with generous transparent margin. Head substantially heavier and broader than a slender tuning hammer.",
+      "references": []
+    },
+    {
+      "name": "red_spade",
+      "prompt": "Edit the reference vanilla shovel relic icon into Red Spade. Preserve its simple chunky game icon drawing, thick dark outline and few flat shaded planes. Mirror the entire shovel horizontally across the vertical Y axis, so the D grip is at UPPER LEFT and digging blade at LOWER RIGHT. Change the blade metal from blue-gray to reddish metallic copper/crimson with a pale rose highlight and dark red shadow. Keep wooden shaft, gold collar, and blue grip accent, mirrored with the rest. Transparent background, no added detail, no text, no glow, no particles. Center whole icon with margin.",
+      "references": [
+        "C:/Users/reman/Documents/Codex/shovel-reference.png"
+      ]
+    },
+    {
+      "name": "lol_ball",
+      "prompt": "Create Slay the Spire 2 card illustration, landscape aspect ratio 1000:760. References: image1 is The Ball's angular spiky green cradle and glowing orb; image2 is Joy's pink spiral candy with purple twisted wrapper; image3 is the Fool's yellow hood, dark face, glowing pale green eyes and stitched mouth. Foreground focus: a single playful magical Ball mixed with Joy candy, a round pink-and-cream spiral candy core in the recognizable green angular Ball cradle, two simple purple wrapper flares integrated at its sides. It is flying toward viewer with clear motion. In background off-center, upper body of the yellow-hooded Fool, joyful smiling stitched mouth, green eyes, tossing the candy Ball. Keep face recognizable and not humanoid skin. Warm yellow/gold background with broad angular motion shapes. Vanilla game's bold dark contours, graphic flat cel-shaded facets, expressive simple shapes, not intricate rendering. Card art only, no text, no card frame, no UI. Ball dominates and Fool secondary.",
+      "references": [
+        "C:/Users/reman/Documents/Codex/ball-reference.png",
+        "C:/Users/reman/Documents/Codex/joy-reference.png",
+        "C:/Users/reman/Documents/Codex/fool-reference.png"
+      ]
+    }
+  ]
+}

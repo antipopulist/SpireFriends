@@ -16,7 +16,7 @@ public sealed class FaxMachine : SpireFriendsRelic
     public override RelicRarity Rarity => RelicRarity.Rare;
     public override bool ShowCounter => true;
     public override int DisplayAmount => FreeFaxUsed ? 0 : 1;
-    public override bool IsAllowed(IRunState runState) => runState.Players.Count > 1;
+    protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
 
     [SavedProperty]
     public bool FreeFaxUsed

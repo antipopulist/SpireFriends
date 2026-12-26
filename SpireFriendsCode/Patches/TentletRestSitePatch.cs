@@ -9,7 +9,7 @@ using SpireFriends.SpireFriendsCode.Relics;
 
 namespace SpireFriends.SpireFriendsCode.Patches;
 
-// Preserve free Mend and the unused free Fax when the normal action is spent.
+// Preserve unused free campfire actions when the normal action is spent.
 // Patch only the successful-choice cleanup, before completion is signaled, so
 // the local UI and every multiplayer peer see the same remaining options.
 [HarmonyPatch]
@@ -57,6 +57,20 @@ internal static class TentletRestSitePatch
                 player.Relics.OfType<FaxMachine>().Any(r => !r.FreeFaxUsed) &&
                 !choices.Contains(option.OptionId))
                 keep.Add(option);
+        }
+        // Additional charged actions follow the same once-per-campfire rule.
+        foreach (var option in options)
+        {
+            var player = (Player)OwnerGetter.Invoke(option, null)!;
+            if (player.RunState.Players.Count < 2) continue;
+            var choices = player.RunState.CurrentMapPointHistoryEntry?.GetEntry(player.NetId).RestSiteChoices;
+            if (choices is not { Count: > 0 } || choices.Contains(option.OptionId)) continue;
+            if (option is SpireFriends.SpireFriendsCode.RestSite.ForgeRestSiteOption &&
+                player.Relics.OfType<KlinkHammer>().Any(r => r.HasFreeForge)) keep.Add(option);
+            if (option is SpireFriends.SpireFriendsCode.RestSite.SmithMalletRestSiteOption &&
+                player.Relics.OfType<SmithsMallet>().Any(r => r.HasFreeSmith)) keep.Add(option);
+            if (option is SpireFriends.SpireFriendsCode.RestSite.ReplicateRestSiteOption &&
+                player.Relics.OfType<RedSpade>().Any(r => r.HasFreeReplicate)) keep.Add(option);
         }
         options.Clear();
         options.AddRange(keep);

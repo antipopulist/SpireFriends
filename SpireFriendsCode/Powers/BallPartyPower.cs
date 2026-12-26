@@ -70,6 +70,7 @@ internal static class BallPartyDamage
             return;
         }
         if (ball is DeathBall death) { death.AddDoomScaling(amount); return; }
+        if (ball is LolBall lol) { lol.AddDamageScaling(amount); return; }
         if (ball is StarBall star) { star.AddDamageScaling(amount); return; }
         ball.DynamicVars.Damage.BaseValue += amount;
         // Native downgrade restores this field, so shared damage must live here too.

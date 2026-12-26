@@ -29,6 +29,20 @@ public partial class Runner
     private static bool BorbCombatActive(ref bool __result) { __result = false; return false; }
     private void CheckBorb()
     {
+        var sprite = (Godot.Sprite2D)Activator.CreateInstance(typeof(Borb).Assembly.GetType("SpireFriends.SpireFriendsCode.Orbs.FloatingBall")!)!;
+        try
+        {
+            sprite._Ready();
+            sprite._Process(.3);
+            var start = sprite.Position;
+            for (int i = 0; i < 60; i++)
+            {
+                sprite._Process(.1);
+                Check(sprite.Position.Length() < 3 && Math.Abs(sprite.RotationDegrees) < 4.01, "Ball wobble too large");
+            }
+            Check(sprite.Position != start, "Ball did not wobble");
+        }
+        finally { sprite.Free(); }
         var harmony = new Harmony("SpireFriends.BorbTests");
         harmony.Patch(AccessTools.PropertyGetter(typeof(CombatManager), "IsOverOrEnding"), prefix: new HarmonyMethod(typeof(Runner), nameof(BorbCombatActive)));
         var channel = AccessTools.GetDeclaredMethods(typeof(OrbCmd)).Single(m => m.Name == "Channel" && !m.IsGenericMethodDefinition);

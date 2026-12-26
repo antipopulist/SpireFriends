@@ -25,9 +25,9 @@ public partial class Runner
             var card = combat.CreateCard<BallParty>(players[0]);
             Check(card.Type == CardType.Power && card.Rarity == CardRarity.Rare, "Ball Party type/rarity");
             Check(card.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Ball Party must be multiplayer-only");
-            Check(card.EnergyCost.GetResolved() == 3, "Ball Party base cost");
+            Check(card.EnergyCost.GetResolved() == 2, "Ball Party base cost");
             card.UpgradeInternal(); card.FinalizeUpgradeInternal();
-            Check(card.EnergyCost.GetResolved() == 2, "Ball Party upgraded cost");
+            Check(card.EnergyCost.GetResolved() == 1, "Ball Party upgraded cost");
             var result = (CardLocation)typeof(CardModel).GetMethod("GetResultLocationForCardPlay", BindingFlags.Instance | BindingFlags.NonPublic)!.Invoke(card, null)!;
             Check(result.pileType == PileType.None, "Ball Party must leave combat after being played");
 

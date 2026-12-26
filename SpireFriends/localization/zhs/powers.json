@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "分裂我的球",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，将一张复制品洗入随机队友的抽牌堆。",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，生成[blue]{Amount}[/blue]张完全相同的复制品。将每张复制品洗入随机一名其他玩家的抽牌堆。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "球面均衡膳食",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]1[/blue]张牌。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]{Amount}[/blue]张牌。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家抽[blue]{Amount}[/blue]张牌并获得[blue]{BonusEnergy}[/blue]点能量。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "球体刺激",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得[blue]1[/blue] 点能量。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得[blue]{Amount}[/blue] 点能量。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得[blue]{Amount}[/blue] 点能量并抽[blue]{BonusDraw}[/blue]张牌。",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "钢铁之球",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得等于该牌自身伤害的1/5的格挡。",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得等于该牌自身伤害的1/5的格挡。\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，该玩家获得等于该牌自身伤害的1/5的格挡。\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "如何抉择",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "你打出的下一张牌会再次打出。",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "你打出的下一张牌会额外打出[blue]{Amount}[/blue]次。",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "庆典",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "抽到诅咒牌或状态牌后，将其变化为[gold]喜悦[/gold]。",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "抽到诅咒牌或状态牌后，将其变化为[gold]喜悦[/gold]。"
 }

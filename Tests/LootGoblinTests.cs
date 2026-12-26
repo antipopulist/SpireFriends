@@ -28,8 +28,8 @@ public partial class Runner
             var votes = (List<TreasureRoomRelicSynchronizer.PlayerVote>)typeof(TreasureRoomRelicSynchronizer).GetField("_votes", flags)!.GetValue(sync)!;
             foreach (var _ in players) votes.Add(new());
             List<RelicPickingResult>? result = null;
-            sync.RelicsAwarded += r => result = r;
-            for (int i = 0; i < players.Length; i++) sync.OnPicked(players[i], picks[i]);
+            sync.RelicsAwarded += (r, finished) => result = r;
+            for (int i = 0; i < players.Length; i++) sync.OnPicked(players[i], picks[i], 0);
             Check(sync.CurrentRelics == null, "Voting session did not close");
             return result ?? throw new Exception("No awards event");
         }

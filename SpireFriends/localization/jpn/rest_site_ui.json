@@ -2,5 +2,19 @@
   "OPTION_SPIREFRIENDS_FAX.name": "ファックス",
   "OPTION_SPIREFRIENDS_FAX.description": "仲間のカードのコピーを自分のデッキに加える。",
   "OPTION_SPIREFRIENDS_FAX.free_description": "仲間のカードのコピーを自分のデッキに加える。今回は無料。",
-  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "コピーする仲間のカードを選択。"
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "コピーする仲間のカードを選択。",
+  "OPTION_SPIREFRIENDS_FORGE.description": "Upgrade a teammate's card.",
+  "OPTION_SPIREFRIENDS_SMITH.title": "Smith",
+  "OPTION_SPIREFRIENDS_FORGE.free_description": "Upgrade a teammate's card. Free action.",
+  "OPTION_SPIREFRIENDS_FORGE.title": "Forge",
+  "OPTION_SPIREFRIENDS_REPLICATE.description": "Copy a teammate's non-Ancient relic you do not own.",
+  "OPTION_SPIREFRIENDS_SMITH.description": "Upgrade a random card for each player.",
+  "OPTION_SPIREFRIENDS_FORGE.name": "Forge",
+  "OPTION_SPIREFRIENDS_SMITH.name": "Smith",
+  "OPTION_SPIREFRIENDS_REPLICATE.free_description": "Copy a teammate's non-Ancient relic you do not own. Free action.",
+  "OPTION_SPIREFRIENDS_FORGE.selection_prompt": "Choose a teammate's card to upgrade.",
+  "OPTION_SPIREFRIENDS_REPLICATE.selection_prompt": "Choose a relic to replicate.",
+  "OPTION_SPIREFRIENDS_REPLICATE.name": "Replicate",
+  "OPTION_SPIREFRIENDS_REPLICATE.title": "Replicate",
+  "OPTION_SPIREFRIENDS_SMITH.free_description": "Upgrade a random card for each player. Free action."
 }

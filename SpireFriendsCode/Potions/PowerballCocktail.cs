@@ -21,9 +21,8 @@ public sealed class PowerballCocktail : SpireFriendsPotion
 
     internal List<CardModel> CreateChoices(Player recipient)
     {
-        CardModel[] pool = [ModelDb.Card<BallParty>(), ModelDb.Card<SplitMyBalls>(),
-            ModelDb.Card<BallancedDiet>(), ModelDb.Card<BallsOfSteel>()];
-        return CardFactory.GetDistinctForCombat(recipient, pool, 3,
+        var pool = Configuration.ContentSettings.Powers(recipient.RunState);
+        return CardFactory.GetDistinctForCombat(recipient, pool, Math.Min(3, pool.Length),
             recipient.RunState.Rng.CombatCardGeneration).ToList();
     }
 
@@ -31,7 +30,9 @@ public sealed class PowerballCocktail : SpireFriendsPotion
     {
         AssertValidForTargetedPotion(target);
         var recipient = target!.Player!;
-        var chosen = await CardSelectCmd.FromChooseACardScreen(choiceContext, CreateChoices(recipient), recipient, canSkip: true);
+        var choices = CreateChoices(recipient);
+        if (choices.Count == 0) return;
+        var chosen = await CardSelectCmd.FromChooseACardScreen(choiceContext, choices, recipient, canSkip: true);
         if (chosen == null) return;
         chosen.SetToFreeThisTurn();
         await CardPileCmd.AddGeneratedCardToCombat(chosen, PileType.Hand, Owner);

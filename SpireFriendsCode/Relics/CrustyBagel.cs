@@ -14,7 +14,7 @@ public sealed class CrustyBagel : SpireFriendsRelic
 {
     public override RelicRarity Rarity => RelicRarity.Ancient;
     public override bool HasUponPickupEffect => true;
-    public override bool IsAllowed(IRunState runState) => runState.Players.Count > 1;
+    protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<TheBall>()];
     public override async Task AfterObtained()
     {

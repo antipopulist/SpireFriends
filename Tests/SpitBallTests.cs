@@ -33,8 +33,8 @@ public partial class Runner
         var energy = AccessTools.Method(typeof(PlayerCmd), nameof(PlayerCmd.GainEnergy));
         var block = AccessTools.Method(typeof(CreatureCmd), nameof(CreatureCmd.GainBlock), [typeof(Creature), typeof(decimal), typeof(MegaCrit.Sts2.Core.ValueProps.ValueProp), typeof(CardPlay), typeof(bool)]);
         harmony.Patch(poison, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureSpitPoison)));
-        harmony.Patch(draw, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureDietDraw)));
-        harmony.Patch(energy, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureDietEnergy)));
+        harmony.Patch(draw, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureStimulationDraw)));
+        harmony.Patch(energy, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureStimulationEnergy)));
         harmony.Patch(block, prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureSteelBlock)));
         try
         {
@@ -61,9 +61,9 @@ public partial class Runner
                 }
                 var parties = players.Select(p => Apply<BallPartyPower>(p, 5 * stacks)).ToList();
                 var splits = players.Select(p => Apply<SplitMyBallsPower>(p, stacks)).ToList();
-                var diets = players.Select(p => Apply<BallancedDietPower>(p, stacks)).ToList();
+                var diets = players.Select(p => Apply<BallStimulationPower>(p, stacks)).ToList();
                 var steels = players.Select(p => Apply<BallsOfSteelPower>(p, stacks)).ToList();
-                foreach (var d in diets) AccessTools.Method(typeof(BallancedDietPower), "AddUpgradedStack").Invoke(d, null);
+                foreach (var d in diets) AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(d, null);
                 foreach (var s in steels) AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(s, null);
                 var native = combat.CreateCard<TheBall>(players[1]);
                 var ctx = new ThrowingPlayerChoiceContext();
@@ -79,7 +79,7 @@ public partial class Runner
                     Check(location.player != actor && location.player.Creature.IsAlive && location.pileType == PileType.Draw && location.position == CardPilePosition.Random, "Spit Ball passing location");
                     recipientSequence.Add(location.player.NetId);
                     foreach (var s in steels) s.BeforeCardPlayed(play).GetAwaiter().GetResult();
-                    SpitPoisons.Clear(); SteelBlocks.Clear(); DietDraws.Clear(); DietEnergy.Clear();
+                    SpitPoisons.Clear(); SteelBlocks.Clear(); StimulationDraws.Clear(); StimulationEnergy.Clear();
                     ((Task)AccessTools.Method(typeof(SpitBall), "OnPlay").Invoke(spit, [ctx, play])!).GetAwaiter().GetResult();
                     Check(SpitPoisons.Count == 1 && SpitPoisons[0] == (target, before), $"Spit Ball applies pre-growth Poison to target: calls={SpitPoisons.Count}, expected={before}, actual={string.Join(",", SpitPoisons.Select(x => x.Amount))}");
                     foreach (var p in parties) p.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
@@ -87,7 +87,7 @@ public partial class Runner
                     Check(native.DynamicVars.Damage.BaseValue == 10 + (turn + 1) * 5 * stacks, "Spit Ball did not grow native Balls");
                     foreach (var d in diets) d.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
                     foreach (var s in steels) s.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(DietDraws.Count == 1 && DietDraws[0] == (actor, (decimal)stacks) && DietEnergy.Count == 1 && DietEnergy[0] == (actor, 1m), "Spit Ball Diet actor reward");
+                    Check(StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, 1m) && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)stacks), "Spit Ball Diet actor reward");
                     Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Floor(before / 5 + 0.5m) * stacks + 5), "Spit Ball Steel pre-growth Poison block");
                     var copies = splits.SelectMany(p => (IReadOnlyList<CardModel>)AccessTools.Method(typeof(SplitMyBallsPower), "CreateCopies").Invoke(p, [play])!).ToList();
                     Check(copies.Count == stacks && copies.All(c => c is SpitBall && c.Owner != actor && c.IsUpgraded == upgrade && c.DynamicVars.Poison.BaseValue == spit.DynamicVars.Poison.BaseValue), "Spit Ball split identity/owner/value");

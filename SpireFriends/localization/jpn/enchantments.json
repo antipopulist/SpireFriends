@@ -1,0 +1,7 @@
+{
+  "SPIREFRIENDS-SOUL_SHARED.title": "魂の共有",
+  "SPIREFRIENDS-SOUL_SHARED.description": "持ち主のエナジーコストが[blue]1[/blue]減る。各戦闘で持ち主が初めてこのカードを引くと、付与したプレイヤーの手札にコスト軽減のない[gold]エセリアル[/gold]のコピーを加える。",
+  "SPIREFRIENDS-SOUL_SHARED.extraCardText": "[gold]魂の共有[/gold].",
+  "SPIREFRIENDS-SOUL_SHARED.sharedTitle": "{Player}と魂を共有",
+  "SPIREFRIENDS-SOUL_SHARED.sharedCardText": "[gold]{Player}と魂を共有[/gold]."
+}

@@ -33,14 +33,9 @@ public partial class Runner
             var split = combat.CreateCard<SplitMyBalls>(players[0]);
             Check(split.Type == CardType.Power && split.Rarity == CardRarity.Rare, "Split type/rarity");
             Check(split.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Split must be multiplayer-only");
-            Check(split.EnergyCost.GetResolved() == 2, "Split base cost");
-            var makeBall = AccessTools.Method(typeof(SplitMyBalls), "CreateGrantedBall");
-            var normalGift = (TheBall)makeBall.Invoke(split, new object[] { combat })!;
-            Check(!normalGift.IsUpgraded && normalGift.DynamicVars["Increase"].BaseValue == 10, "Base Split must grant a normal Ball");
+            Check(split.EnergyCost.GetResolved() == 3, "Split base cost");
             split.UpgradeInternal(); split.FinalizeUpgradeInternal();
-            var upgradedGift = (TheBall)makeBall.Invoke(split, new object[] { combat })!;
-            Check(upgradedGift.IsUpgraded && upgradedGift.DynamicVars["Increase"].BaseValue == 15, "Upgraded Split must grant The Ball+");
-            Check(split.EnergyCost.GetResolved() == 2, "Split upgraded cost must stay 2");
+            Check(split.EnergyCost.GetResolved() == 2, "Split upgraded cost");
             var location = (CardLocation)AccessTools.Method(typeof(CardModel), "GetResultLocationForCardPlay").Invoke(split, null)!;
             Check(location.pileType == PileType.None, "Split must be consumed as a Power");
             var powers = players.Select(p => {

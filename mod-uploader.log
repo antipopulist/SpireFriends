@@ -1,0 +1,23 @@
+Initializing Steam
+=================
+By submitting 'SpireFriends -- Multiplayer Cards and Relics Pack' to the workshop,
+you agree to the Steam Workshop terms of service:
+https://steamcommunity.com/sharedfiles/workshoplegalagreement
+=================
+Logged in as user 'Reman'.
+Using workshop item ID 3814226611 from mod_id.txt
+Querying existing workshop item details... 
+Found 1 dependencies.
+Uploading 'SpireFriends -- Multiplayer Cards and Relics Pack' to the steam workshop with item ID 3814226611...
+Status: k_EItemUpdateStatusPreparingContent
+Status: k_EItemUpdateStatusUploadingContent
+Status: k_EItemUpdateStatusUploadingContent
+Status: k_EItemUpdateStatusUploadingContent, bytes processed: 0/2966339 (0.00%)
+Status: k_EItemUpdateStatusUploadingContent, bytes processed: 435/2966339 (0.01%)
+Status: k_EItemUpdateStatusUploadingContent, bytes processed: 101299/2966339 (3.41%)
+Status: k_EItemUpdateStatusUploadingContent, bytes processed: 1917763/2966339 (64.65%)
+Status: k_EItemUpdateStatusUploadingContent, bytes processed: 2966339/2966339 (100.00%)
+Status: k_EItemUpdateStatusInvalid
+Status: k_EItemUpdateStatusInvalid
+No modifications were made to dependencies.
+Successfully uploaded 'SpireFriends -- Multiplayer Cards and Relics Pack' to the workshop with id 3814226611! Browsing to the item in Steam.

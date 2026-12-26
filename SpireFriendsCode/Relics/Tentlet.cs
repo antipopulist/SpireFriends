@@ -11,7 +11,7 @@ public sealed class Tentlet : SpireFriendsRelic
 {
     public override RelicRarity Rarity => RelicRarity.Uncommon;
 
-    public override bool IsAllowed(IRunState runState) => runState.Players.Count > 1;
+    protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
 
     public override bool ShouldDisableRemainingRestSiteOptions(Player player)
     {

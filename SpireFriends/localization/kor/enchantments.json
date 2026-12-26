@@ -1,0 +1,7 @@
+{
+  "SPIREFRIENDS-SOUL_SHARED.title": "영혼 공유",
+  "SPIREFRIENDS-SOUL_SHARED.description": "소유자의 에너지 비용이 [blue]1[/blue] 감소합니다. 전투마다 소유자가 처음 뽑으면 부여한 플레이어의 손에 비용 감소가 없는 [gold]휘발성[/gold] 복사본을 추가합니다.",
+  "SPIREFRIENDS-SOUL_SHARED.extraCardText": "[gold]영혼 공유[/gold].",
+  "SPIREFRIENDS-SOUL_SHARED.sharedTitle": "{Player} 님과 영혼 공유",
+  "SPIREFRIENDS-SOUL_SHARED.sharedCardText": "[gold]{Player} 님과 영혼 공유[/gold]."
+}

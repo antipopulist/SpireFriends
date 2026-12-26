@@ -30,7 +30,7 @@ public sealed class BallOrb : CustomOrbModel
         root.GetNode<CanvasItem>("SpineSkeleton").Visible = false;
         root.GetNode<GpuParticles2D>("idle_particles").Visible = false;
         var texture = GD.Load<Texture2D>("res://SpireFriends/images/relics/big/the_ball_relic.png");
-        root.AddChild(new Sprite2D { Texture = texture, Scale = Vector2.One * (64f / texture.GetWidth()) });
+        root.AddChild(new FloatingBall { Texture = texture, Scale = Vector2.One * (64f / texture.GetWidth()) });
         // A separate foreground emitter keeps sparks outside the opaque Ball
         // sprite and avoids the native Dark orb's hidden particle configuration.
         var spark = new GradientTexture2D
@@ -91,3 +91,17 @@ public sealed class BallOrb : CustomOrbModel
     }
 }
 
+// Only animate the artwork. Keep the native orb slot and labels anchored.
+internal partial class FloatingBall : Sprite2D
+{
+    private double _phase;
+
+    public override void _Ready() => _phase = GetInstanceId() % 101 * Math.Tau / 101;
+
+    public override void _Process(double delta)
+    {
+        _phase = (_phase + delta * Math.Tau / 2.8) % (Math.Tau * 2);
+        Position = new Vector2(1.25f * (float)Math.Sin(_phase * 1.5), 2.5f * (float)Math.Sin(_phase));
+        Rotation = Mathf.DegToRad(4f) * (float)Math.Sin(_phase + 0.8);
+    }
+}

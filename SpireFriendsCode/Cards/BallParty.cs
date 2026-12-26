@@ -11,7 +11,7 @@ namespace SpireFriends.SpireFriendsCode.Cards;
 [Pool(typeof(ColorlessCardPool))]
 public sealed class BallParty : SpireFriendsCard
 {
-    public BallParty() : base(3, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public BallParty() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
 
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
 

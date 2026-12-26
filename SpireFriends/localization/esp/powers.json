@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Divide mis balones",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], baraja una copia en la pila de robo de un compañero al azar.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], crea [blue]{Amount}[/blue] copias idénticas. Baraja cada una en la pila de robo de otro jugador al azar.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Dieta balonceada",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], roba [blue]1[/blue] carta.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], roba [blue]{Amount}[/blue] {Amount:plural:carta|cartas}.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], roba [blue]{Amount}[/blue] {Amount:plural:carta|cartas} y gana [blue]{BonusEnergy}[/blue] de energía.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Estimulación de bolas",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], gana [blue]1[/blue] de Energía.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], gana [blue]{Amount}[/blue] de Energía.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], gana [blue]{Amount}[/blue] de Energía y roba [blue]{BonusDraw}[/blue] {BonusDraw:plural:carta|cartas}.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Bolas de acero",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], obtiene Bloqueo igual a 1/5 del daño propio de la carta.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], obtiene Bloqueo igual a 1/5 del daño propio de la carta.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], obtiene Bloqueo igual a 1/5 del daño propio de la carta.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Decisiones, decisiones",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Tu próxima carta se juega de nuevo.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Repeticiones adicionales de tu próxima carta: [blue]{Amount}[/blue].",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Festival",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "Al robar una Maldición o un Estado, transfórmalo en [gold]Júbilo[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "Al robar una Maldición o un Estado, transfórmalo en [gold]Júbilo[/gold]."
 }

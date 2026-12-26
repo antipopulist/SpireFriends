@@ -47,6 +47,21 @@ public partial class Runner
     }
     private void CheckFax()
     {
+        var poolOwner=Player.CreateForNewRun<Ironclad>(UnlockState.all,1);
+        var poolAlly=Player.CreateForNewRun<Silent>(UnlockState.all,2);
+        var poolRun=RunState.CreateForTest([poolOwner,poolAlly],seed:"FAXPOOL");
+        var sharedPool=ModelDb.RelicPool<MegaCrit.Sts2.Core.Models.RelicPools.SharedRelicPool>().GetUnlockedRelics(poolOwner.UnlockState).ToArray();
+        Check(sharedPool.Count(r=>r is FaxMachine)==1,"Fax is absent from or duplicated in the unlocked shared relic pool");
+        int firstRareHits=0;
+        for(ulong seed=0;seed<1000;seed++)
+        {
+            var bag=new RelicGrabBag();
+            bag.Populate(poolOwner,new MegaCrit.Sts2.Core.Random.Rng(seed));
+            Check(bag.Contains(ModelDb.Relic<FaxMachine>()),"Fax absent from populated reward grab bag");
+            if(bag.PullFromFront(RelicRarity.Rare,poolRun) is FaxMachine) firstRareHits++;
+        }
+        Check(firstRareHits>0,"Fax never generated through native rare reward pulls");
+        Godot.GD.Print($"PASS: Fax naturally appeared as the first Rare reward in {firstRareHits}/1000 seeded native grab bags; shared pool registration confirmed.");
         var patch = typeof(FaxMachine).Assembly.GetType("SpireFriends.SpireFriendsCode.Patches.FaxBackButton")!;
         var gate = patch.GetMethod("IsFax", BindingFlags.Static | BindingFlags.NonPublic)!;
         var cancel = patch.GetMethod("CompleteCancellation", BindingFlags.Static | BindingFlags.NonPublic)!;
@@ -73,6 +88,7 @@ public partial class Runner
         {
             var players = Enumerable.Range(1, count).Select(i => Player.CreateForNewRun<Ironclad>(UnlockState.all, (ulong)i)).ToList();
             var run = RunState.CreateForTest(players, seed: "FAX");
+            typeof(RunManager).GetProperty("CardSelectorStack")!.SetValue(RunManager.Instance, new MegaCrit.Sts2.Core.CardSelection.CardSelectorStack(run));
             var owner = players[seat];
             var ally = players[(seat + 1) % count];
             foreach (var player in players)
@@ -111,7 +127,7 @@ public partial class Runner
             };
             FaxTarget = ally; FaxTargetCalls = 0;
             var selector = new FaxSelector { Target = ally.NetId };
-            using var selectionScope = CardSelectCmd.UseSelector(selector);
+            using var selectionScope = MegaCrit.Sts2.Core.CardSelection.CardSelectorStack.SetTestSelector(selector);
             try
             {
                 NewSite();
@@ -201,7 +217,7 @@ public partial class Runner
         foreach (var lang in Directory.GetDirectories("../SpireFriends/localization"))
         {
             var json = System.Text.Json.JsonSerializer.Deserialize<Dictionary<string,string>>(File.ReadAllText(Path.Combine(lang, "rest_site_ui.json")))!;
-            Check(json.Count == 4 && json.Values.All(v => !string.IsNullOrWhiteSpace(v)), "Missing Fax campfire localization");
+            Check(new[] { "name", "description", "free_description", "selection_prompt" }.All(key => json.TryGetValue("OPTION_SPIREFRIENDS_FAX." + key, out var text) && !string.IsNullOrWhiteSpace(text)), "Missing Fax campfire localization");
         }
         Godot.GD.Print("PASS: Fax Machine: 2-4 players/all seats, real deck copies and upgrades, confirmation-time upgrade snapshots and serialized peer agreement, cancellation, free/paid actions, save/load, Tentlet, Miniature Tent, empty decks, 16 languages");
     }

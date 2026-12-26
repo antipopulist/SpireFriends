@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "ボール分裂",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、コピー1枚をランダムな味方の山札に混ぜる。",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、同じ状態のコピーを[blue]{Amount}[/blue]枚作る。各コピーを、そのプレイヤー以外のランダムな味方の山札に加えてシャッフルする。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "ボールで栄養バランス",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカードを[blue]1[/blue]枚引く。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカードを[blue]{Amount}[/blue]枚引く。",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカードを[blue]{Amount}[/blue]枚引くとともに、エナジー[blue]{BonusEnergy}[/blue]を得る。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "ボール刺激",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーは[blue]1[/blue] エナジーを得る。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーは[blue]{Amount}[/blue] エナジーを得る。",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーは[blue]{Amount}[/blue] エナジーを得る。さらにカードを[blue]{BonusDraw}[/blue]枚引く。",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "鋼鉄のボール",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカード自体のダメージの1/5に等しいブロックを得る。",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカード自体のダメージの1/5に等しいブロックを得る。\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、そのプレイヤーはカード自体のダメージの1/5に等しいブロックを得る。\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "どれにしようか",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "次のカードを再度プレイする。",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "次のカードを追加で[blue]{Amount}[/blue]回プレイする。",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "祭典",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "呪いや状態異常を引いた後、そのカードを[gold]喜び[/gold]に変化させる。",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "呪いや状態異常を引いた後、そのカードを[gold]喜び[/gold]に変化させる。"
 }

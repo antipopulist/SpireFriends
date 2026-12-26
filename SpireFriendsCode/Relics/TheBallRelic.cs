@@ -16,20 +16,22 @@ namespace SpireFriends.SpireFriendsCode.Relics;
 [Pool(typeof(SharedRelicPool))]
 public sealed class TheBallRelic : SpireFriendsRelic
 {
-    public override RelicRarity Rarity => RelicRarity.Rare;
-    public override bool IsAllowed(IRunState runState) => runState.Players.Count > 1;
+    public override RelicRarity Rarity => RelicRarity.Uncommon;
+    protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
 
     public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
     {
         if (player != Owner || Owner.PlayerCombatState?.TurnNumber != 1 || !Owner.Creature.IsAlive) return;
+        var card = CreateOpeningPower(combatState);
+        if (card == null) return;
         Flash();
-        await CardPileCmd.AddGeneratedCardToCombat(CreateOpeningPower(combatState), PileType.Hand, Owner);
+        await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner);
     }
 
-    internal CardModel CreateOpeningPower(ICombatState combatState)
+    internal CardModel? CreateOpeningPower(ICombatState combatState)
     {
-        CardModel[] pool = [ModelDb.Card<BallParty>(), ModelDb.Card<SplitMyBalls>(),
-            ModelDb.Card<BallancedDiet>(), ModelDb.Card<BallsOfSteel>()];
+        var pool = Configuration.ContentSettings.Powers(Owner.RunState);
+        if (pool.Length == 0) return null;
         // One equally weighted draw using the game's synchronized combat RNG.
         var card = combatState.CreateCard(Owner.RunState.Rng.CombatCardGeneration.NextItem(pool)!, Owner);
         card.EnergyCost.SetThisTurn(0);

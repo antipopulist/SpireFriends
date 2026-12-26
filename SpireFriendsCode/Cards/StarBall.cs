@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.ValueProps;
+using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace SpireFriends.SpireFriendsCode.Cards;
 
@@ -39,6 +40,10 @@ public sealed class StarBall : SpireFriendsCard
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
         SpendStars(ResolveStarXValue());
+        // Replays share a payment. X bonuses affect damage but were never spent.
+        int refund = cardPlay.Resources.StarsSpent / 2;
+        if (cardPlay.IsFirstInSeries && refund > 0)
+            await PowerCmd.Apply<StarNextTurnPower>(choiceContext, cardPlay.Player.Creature, refund, cardPlay.Player.Creature, this);
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, cardPlay)
             .Targeting(cardPlay.Target).WithHitFx("vfx/vfx_starry_impact").Execute(choiceContext);
         AddDamageScaling(DynamicVars["Increase"].BaseValue);

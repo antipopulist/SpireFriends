@@ -11,8 +11,8 @@ namespace SpireFriends.SpireFriendsCode.Cards;
 /// This will generate a class that extends this one.
 /// You can also just create the class manually; just make sure to inherit from this class.
 /// </summary>
-public abstract class SpireFriendsCard(int cost, CardType type, CardRarity rarity, TargetType target) :
-    CustomCardModel(cost, type, rarity, target)
+public abstract class SpireFriendsCard(int cost, CardType type, CardRarity rarity, TargetType target, bool showInLibrary = true) :
+    CustomCardModel(cost, type, rarity, target, showInCardLibrary: showInLibrary)
 {
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)

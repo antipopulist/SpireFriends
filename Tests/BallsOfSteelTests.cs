@@ -52,7 +52,7 @@ public partial class Runner
                     var power = (BallsOfSteelPower)ModelDb.Power<BallsOfSteelPower>().ToMutable();
                     power.ApplyInternal(p.Creature, normal + upgraded, silent: true);
                     for (int n = 0; n < upgraded; n++) AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(power, null);
-                    Check(!power.IsVisible, "Steel icon should be replaced by card text");
+                    Check(!power.IsVisible, "Steel recipient should not have a caster icon");
                     return power;
                 }).ToList();
                 foreach (var actor in players)
@@ -83,7 +83,8 @@ public partial class Runner
                 var clone = (BallsOfSteelPower)powers[0].MutableClone();
                 AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(clone, null);
                 Check(powers[0].DynamicVars["BonusBlock"].BaseValue == 5 * upgraded, "Cloned Steel shared bonus state");
-                foreach (var canonical in new PowerModel[] { ModelDb.Power<BallPartyPower>(), ModelDb.Power<SplitMyBallsPower>() })
+                foreach (var applied in powers) applied.RemoveInternal();
+                foreach (var canonical in new PowerModel[] { ModelDb.Power<BallPartyPower>(), ModelDb.Power<SplitMyBallsPower>(), ModelDb.Power<BallsOfSteelPower>(), ModelDb.Power<BallStimulationPower>() })
                 {
                     var host = (CasterVisibleTeamPower)canonical.ToMutable();
                     var ally = (CasterVisibleTeamPower)canonical.ToMutable();

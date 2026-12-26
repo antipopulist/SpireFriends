@@ -30,8 +30,8 @@ public partial class Runner
         try
         {
             var seen = new Dictionary<Type, int>();
-            var expectedCosts = new Dictionary<Type, int> { [typeof(BallParty)] = 3, [typeof(SplitMyBalls)] = 2,
-                [typeof(BallancedDiet)] = 2, [typeof(BallsOfSteel)] = 1 };
+            var expectedCosts = new Dictionary<Type, int> { [typeof(BallParty)] = 2, [typeof(SplitMyBalls)] = 3,
+                [typeof(BallStimulation)] = 2, [typeof(BallsOfSteel)] = 1 };
             foreach (int count in new[] { 2, 3, 4 })
             for (int seed = 0; seed < 32; seed++)
             {
@@ -45,7 +45,7 @@ public partial class Runner
                     var relics = players.Select(p => {
                         var relic = (TheBallRelic)ModelDb.Relic<TheBallRelic>().ToMutable();
                         p.AddRelicInternal(relic);
-                        Check(relic.Rarity == RelicRarity.Rare && relic.IsAllowed(run), "Ball relic rarity or multiplayer eligibility");
+                        Check(relic.Rarity == RelicRarity.Uncommon && relic.IsAllowed(run), "Ball relic rarity or multiplayer eligibility");
                         return relic;
                     }).ToList();
                     BallRelicGrants.Clear();

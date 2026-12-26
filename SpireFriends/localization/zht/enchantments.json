@@ -1,0 +1,7 @@
+{
+  "SPIREFRIENDS-SOUL_SHARED.title": "靈魂共享",
+  "SPIREFRIENDS-SOUL_SHARED.description": "持有者使用時少消耗[blue]1[/blue]點能量。每場戰鬥中持有者第一次抽到此牌時，附魔者將一張沒有費用減免的[gold]虛無[/gold]複製加入手牌。",
+  "SPIREFRIENDS-SOUL_SHARED.extraCardText": "[gold]靈魂共享[/gold].",
+  "SPIREFRIENDS-SOUL_SHARED.sharedTitle": "與{Player}靈魂共享",
+  "SPIREFRIENDS-SOUL_SHARED.sharedCardText": "[gold]與{Player}靈魂共享[/gold]."
+}

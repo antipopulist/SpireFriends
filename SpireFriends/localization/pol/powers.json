@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Podziel moje piłki",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], wtasuj kopię do stosu dobierania losowego sojusznika.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], utwórz identyczne kopie: [blue]{Amount}[/blue]. Każdą wtasuj do stosu dobierania losowego innego gracza.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Kulista dieta",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], dobiera karty: [blue]1[/blue].",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], dobiera karty: [blue]{Amount}[/blue].",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], dobiera karty: [blue]{Amount}[/blue], a także zyskuje energię: [blue]{BonusEnergy}[/blue].",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Stymulacja kul",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje [blue]1[/blue] energii.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje [blue]{Amount}[/blue] energii.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje [blue]{Amount}[/blue] energii i dobiera karty: [blue]{BonusDraw}[/blue].",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Stalowe kule",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje Blok równy 1/5 własnych obrażeń tej karty.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje Blok równy 1/5 własnych obrażeń tej karty.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], zyskuje Blok równy 1/5 własnych obrażeń tej karty.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Trudny wybór",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Twoja następna karta zostanie zagrana ponownie.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Dodatkowe zagrania następnej karty: [blue]{Amount}[/blue].",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Festiwal",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "Po dobraniu Klątwy lub Statusu przekształć tę kartę w [gold]Radość[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "Po dobraniu Klątwy lub Statusu przekształć tę kartę w [gold]Radość[/gold]."
 }

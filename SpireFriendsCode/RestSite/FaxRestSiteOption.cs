@@ -16,6 +16,8 @@ public sealed partial class FaxRestSiteOption : CustomRestSiteOption
     private readonly IReadOnlyList<CardModel> _cards;
     public override string OptionId => Id;
     public override string CustomIconPath => "res://SpireFriends/images/relics/big/fax_machine.png";
+    public override Task DoLocalPostSelectVfx(System.Threading.CancellationToken ct = default) => CampfireSounds.Fax(ct);
+    public override Task DoRemotePostSelectVfx() => CampfireSounds.Fax();
     public override bool IsEnabled => _cards.Count > 0 && Machine != null;
     private FaxMachine? Machine => Owner.Relics.OfType<FaxMachine>().FirstOrDefault();
     public override LocString Description => new("rest_site_ui",

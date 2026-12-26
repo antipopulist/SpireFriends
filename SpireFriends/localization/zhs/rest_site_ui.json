@@ -2,5 +2,19 @@
   "OPTION_SPIREFRIENDS_FAX.name": "传真",
   "OPTION_SPIREFRIENDS_FAX.description": "选择一张队友的牌，将其复制到你的牌组中。",
   "OPTION_SPIREFRIENDS_FAX.free_description": "选择一张队友的牌，将其复制到你的牌组中。本次传真免费。",
-  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "选择一张队友的牌进行复制。"
+  "OPTION_SPIREFRIENDS_FAX.selection_prompt": "选择一张队友的牌进行复制。",
+  "OPTION_SPIREFRIENDS_FORGE.description": "Upgrade a teammate's card.",
+  "OPTION_SPIREFRIENDS_SMITH.title": "Smith",
+  "OPTION_SPIREFRIENDS_FORGE.free_description": "Upgrade a teammate's card. Free action.",
+  "OPTION_SPIREFRIENDS_FORGE.title": "Forge",
+  "OPTION_SPIREFRIENDS_REPLICATE.description": "Copy a teammate's non-Ancient relic you do not own.",
+  "OPTION_SPIREFRIENDS_SMITH.description": "Upgrade a random card for each player.",
+  "OPTION_SPIREFRIENDS_FORGE.name": "Forge",
+  "OPTION_SPIREFRIENDS_SMITH.name": "Smith",
+  "OPTION_SPIREFRIENDS_REPLICATE.free_description": "Copy a teammate's non-Ancient relic you do not own. Free action.",
+  "OPTION_SPIREFRIENDS_FORGE.selection_prompt": "Choose a teammate's card to upgrade.",
+  "OPTION_SPIREFRIENDS_REPLICATE.selection_prompt": "Choose a relic to replicate.",
+  "OPTION_SPIREFRIENDS_REPLICATE.name": "Replicate",
+  "OPTION_SPIREFRIENDS_REPLICATE.title": "Replicate",
+  "OPTION_SPIREFRIENDS_SMITH.free_description": "Upgrade a random card for each player. Free action."
 }

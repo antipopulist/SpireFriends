@@ -82,16 +82,16 @@ Append `Deck` to add a card to the issuing player's permanent deck. `upgrade N` 
 
 Validation: 22,651 headless regression checks passed, including 2/3/4 players, 1/2/3 copy stacks, seeded recipients, actor exclusion after original ownership changes, native clone damage/upgrades, Ball Party credit inheritance, dead recipients, and leader death. These checks exercise copy creation and hooks; a live multiplayer run is still needed to check network synchronization, draw-pile animation and the initial card-grant UI.
 
-## Ballanced Diet (v0.7.0)
+## Ball Stimulation (v0.7.0)
 
-Rare colorless multiplayer Power. Costs 2 energy before and after upgrading. Gives its user The Ball (The Ball+ when upgraded). For the rest of combat, anyone who plays The Ball draws 1 card per Ballanced Diet stack and gains 1 energy per upgraded stack. Mixed normal/upgraded copies track draw and energy separately. The effect is tracked by a hidden per-player power. The Ball's combat description displays the current draw and energy bonuses; only the actor's instance triggers, using CardPlay.Player rather than the Ball's current owner. Native draw and energy commands retain the game's normal restrictions and modifiers. Its dedicated artwork combines The Ball with the cyan heartbeat motif and purple background from Adrenaline.
+Rare colorless multiplayer Power. Costs 2 energy before and after upgrading. Gives its user The Ball (The Ball+ when upgraded). For the rest of combat, anyone who plays The Ball draws 1 card per Ball Stimulation stack and gains 1 energy per upgraded stack. Mixed normal/upgraded copies track draw and energy separately. The effect is tracked by a hidden per-player power. The Ball's combat description displays the current draw and energy bonuses; only the actor's instance triggers, using CardPlay.Player rather than the Ball's current owner. Native draw and energy commands retain the game's normal restrictions and modifiers. Its dedicated artwork combines The Ball with the cyan heartbeat motif and purple background from Adrenaline.
 
-Spawn during combat with `card SPIREFRIENDS-BALLANCED_DIET`. Append `Deck` for the issuing player's permanent deck; `upgrade N` upgrades a hand card at zero-based position N.
+Spawn during combat with `card SPIREFRIENDS-BALL_STIMULATION`. Append `Deck` for the issuing player's permanent deck; `upgrade N` upgrades a hand card at zero-based position N.
 
 Validation: 23,563 headless checks passed. New tests capture the native draw/energy command calls to verify amounts and player routing across 2-4 players and mixed stack counts, plus generated Ball upgrades, cost, Power consumption, repeat plays, non-Ball exclusion, and independent cloned state. Live multiplayer testing is still required for actual draw/energy execution, UI and synchronization.
 
 
-Version 0.7.1 hides Ballanced Diet's buff icon and appends localized draw/energy lines to combat copies of The Ball. Descriptions read the current owner's live power amounts, so generated/cloned cards need no saved text and deck/collection cards stay unchanged. In-hand cards refresh when the Power's stacks change or it is removed. 23,592 headless checks passed, including native description formatting in all 16 languages and unchanged effect routing.
+Version 0.7.1 hides Ball Stimulation's buff icon and appends localized draw/energy lines to combat copies of The Ball. Descriptions read the current owner's live power amounts, so generated/cloned cards need no saved text and deck/collection cards stay unchanged. In-hand cards refresh when the Power's stacks change or it is removed. 23,592 headless checks passed, including native description formatting in all 16 languages and unchanged effect routing.
 
 ## Fax Machine (v0.16.0)
 
@@ -123,3 +123,41 @@ potion SPIREFRIENDS-BALL_IN_A_JAR
 potion SPIREFRIENDS-POWERBALL_COCKTAIL
 relic add SPIREFRIENDS-CRUSTY_BAGEL
 ```
+
+Version 0.17.1 changes Crusty Bagel to transform one eligible Basic Strike into an unupgraded The Ball using the native transform command. Deck size stays unchanged. With no eligible Strike, nothing is added. This supersedes its previous add-to-deck effect. All 16 descriptions updated; 34,311 integration checks passed, including original removal and no-Strike behavior.
+
+
+## Ancient Ball relics (v0.18.0)
+Family Jewels joins Tezcatara pool 2. On pickup it transforms every transformable Basic Strike into Cannon Ball (Ironclad), Spit Ball (Silent), Borb (Defect), Death Ball (Necrobinder), Star Ball (Regent), or The Ball (other characters). Uses the native transform command; replacements start unupgraded and deck size is unchanged.
+Package Enhancement joins Orobas pool 1. Select three transformable deck cards (or all available if fewer), then each becomes a uniformly random upgraded Ball Party, Split My Balls, Ball Stimulation or Balls of Steel. Duplicates are possible. Uses synchronized native deck selection and the owner's seeded transformation RNG. Both relics are Ancient and multiplayer-only; all 16 languages and transparent icons/outlines included.
+34,882 headless checks passed. New coverage includes all five character mappings, fallback branch, 2-4 players, native deck replacements, selection, no-Strikes/short-deck behavior, upgrades, deterministic Power rolls, owner isolation, serialization, exact Ancient pools and solo exclusion. The headless Ancient fixture substitutes display text and lacks native icon resources; live picker, visuals and network testing remain.
+Console: relic add SPIREFRIENDS-FAMILY_JEWELS / relic add SPIREFRIENDS-PACKAGE_ENHANCEMENT
+
+
+Version 0.18.1: Family Jewels requires at least three transformable Basic Strikes in the receiving player's deck to enter Tezcatara pool 2, matching the native Goopy reward's three-eligible-card threshold. Compendium remains visible without a player. 34,906 checks passed, including 0-5 Strikes across 1-4 players and exclusion of non-Basic Strike cards from the threshold.
+
+
+## Loot Oni (v0.19.0)
+Uncommon, multiplayer only. Adds one shared chest option per owner. Choose two different relics: the first is an uncontested copy; the second uses normal chest voting. Loot Goblin also guarantees the second choice. Skipping after the first choice keeps that copy. Choices reset at each chest.
+
+Test with `relic add SPIREFRIENDS-LOOT_ONI` before opening a chest. Check both shared and different choices, skipping after the first, Loot Goblin together with Loot Oni, and multiple Oni owners (five to eight options). Labels identify free copies and the local pick number. The icon is temporary.
+
+Validation: 77,888 headless checks passed, including two-to-four player Oni/Goblin combinations, extra-option generation, duplicate clicks, skipping, consolation awards and chest reset. All 16 localization tables and exported textures validated. Live chest layout/network testing remains necessary.
+
+## v0.19.1 — game v0.113.0 compatibility
+Updated relic eligibility hooks, chest synchronizer/run-state fields, indexed chest awards and layouts, card selector stacks, and Ancient/Neow relic option factories. Native multi-round chests retain leftover options; uncontested copies do not remove a display twice. Full headless suite: 78,558 checks passed.
+
+
+## v0.20.1 — game v0.114.0 compatibility
+Updated Loot Goblin awards, Loot Oni Undo and vote handling, and Relic Potluck setup for the game's round-indexed chest protocol. Stale votes are discarded and future votes retain native buffering. Rebuilt against v0.114.0. Headless validation: all mod Harmony patches applied and 83,614 checks passed, including round-aware Undo packet serialization and multi-round rewards.
+
+
+## v0.20.2 — Neow reward fix
+Neow ignores the SpireFriends content-settings snapshot when choosing her normal introduction and rewards. Actual custom-run modifiers retain their native behavior; host settings remain saved and synchronized. Verified solo and 2–4-player rewards, seeded results, exclusions, and genuine modifier rewards; 85,423 automated checks passed. Local reserved build updated; Workshop not uploaded.
+
+
+Workshop publishing: use ../SpireFriends-Workshop/Upload-SpireFriends.ps1. Always retain minBranch and maxBranch as public-beta in workshop.json. Verify the newest release's branch mapping after upload; an older tagged release can otherwise remain the version Steam delivers.
+
+## v0.22.2 — game v0.115.0 compatibility
+Fixed the EventSynchronizer.Events return-type change that caused MissingMethodException in normal relic pickup and chest entry as well as Relic Potluck. Event access now resolves the public property at runtime and uses IEnumerable. Rebuilt against v0.115.0; 85,690 headless checks pass, including empty-event and active-Potluck pickup tracking. Fixed build installed locally; Workshop not uploaded.
+

@@ -9,5 +9,5 @@ namespace SpireFriends.SpireFriendsCode.Relics;
 public sealed class LootGoblin : SpireFriendsRelic
 {
     public override RelicRarity Rarity => RelicRarity.Common;
-    public override bool IsAllowed(IRunState runState) => runState.Players.Count > 1;
+    protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
 }

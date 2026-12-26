@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Belah Bolaku",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], kocok satu salinan ke tumpukan ambil rekan acak.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], buat [blue]{Amount}[/blue] salinan identik. Kocok masing-masing ke tumpukan ambil pemain lain secara acak.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Diet Bola Seimbang",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]1[/blue] kartu.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]{Amount}[/blue] kartu.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mengambil [blue]{Amount}[/blue] kartu dan mendapat [blue]{BonusEnergy}[/blue] energi.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Stimulasi Bola",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat [blue]1[/blue] Energi.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat [blue]{Amount}[/blue] Energi.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat [blue]{Amount}[/blue] Energi dan mengambil [blue]{BonusDraw}[/blue] kartu.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Bola Baja",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat Block sebesar 1/5 damage kartu itu sendiri.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat Block sebesar 1/5 damage kartu itu sendiri.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], pemain itu mendapat Block sebesar 1/5 damage kartu itu sendiri.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Pilihan, Pilihan",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Kartu berikutnya dimainkan lagi.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Kartu berikutnya dimainkan [blue]{Amount}[/blue] kali lagi.",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Festival",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "Setelah menarik Kutukan atau Status, ubah kartu itu menjadi [gold]Riang[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "Setelah menarik Kutukan atau Status, ubah kartu itu menjadi [gold]Riang[/gold]."
 }

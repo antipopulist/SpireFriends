@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Split My Balls",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, shuffle a copy into a random teammate's draw pile.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, create identical copies and shuffle each into a random other player's draw pile.\nCopies per play: [blue]{Amount}[/blue].",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Ballanced Diet",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they draw [blue]1[/blue] card.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they draw [blue]{Amount}[/blue] {Amount:plural:card|cards}.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they draw [blue]{Amount}[/blue] {Amount:plural:card|cards} and gain [blue]{BonusEnergy}[/blue] energy.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Ball Stimulation",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain [blue]1[/blue] Energy.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain [blue]{Amount}[/blue] Energy.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain [blue]{Amount}[/blue] Energy and draw [blue]{BonusDraw}[/blue] {BonusDraw:plural:card|cards}.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Balls of Steel",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain Block equal to 1/5 of its own damage.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain Block equal to 1/5 of its own damage.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, they gain Block equal to 1/5 of its own damage.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Choices, Choices",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Your next card is played again.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Extra plays for your next card: [blue]{Amount}[/blue].",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Festival",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "After you draw a Curse or Status, transform it into [gold]Joy[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "After you draw a Curse or Status, transform it into [gold]Joy[/gold]."
 }

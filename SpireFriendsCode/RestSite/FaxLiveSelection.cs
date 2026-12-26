@@ -28,7 +28,7 @@ public sealed partial class FaxRestSiteOption
 
     private async Task<CardModel?> SelectFaxCard(IReadOnlyList<CardModel> cards, CardSelectorPrefs prefs)
     {
-        if (CardSelectCmd.Selector is { } selector)
+        if (RunManager.Instance.CardSelectorStack.GetSelector(Owner) is { } selector)
             return FreezeCard((await selector.GetSelectedCards(cards, 1, 1)).FirstOrDefault());
 
         var sync = RunManager.Instance.PlayerChoiceSynchronizer;

@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Teile meine Bälle",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, mische eine Kopie in den Nachziehstapel eines zufälligen Mitspielers.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erstelle [blue]{Amount}[/blue] identische Kopien. Mische jede in den Nachziehstapel eines zufälligen anderen Spielers.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Ballaststoffreiche Kost",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, zieht diese Person [blue]1[/blue] Karte.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, zieht diese Person [blue]{Amount}[/blue] {Amount:plural:Karte|Karten}.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, zieht diese Person [blue]{Amount}[/blue] {Amount:plural:Karte|Karten} und erhält [blue]{BonusEnergy}[/blue] Energie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Ballstimulation",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person [blue]1[/blue] Energie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person [blue]{Amount}[/blue] Energie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person [blue]{Amount}[/blue] Energie und zieht [blue]{BonusDraw}[/blue] {BonusDraw:plural:Karte|Karten}.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Stahlkugeln",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person Block in Höhe von 1/5 des eigenen Schadens der Karte.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person Block in Höhe von 1/5 des eigenen Schadens der Karte.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhält diese Person Block in Höhe von 1/5 des eigenen Schadens der Karte.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Die Qual der Wahl",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Deine nächste Karte wird erneut gespielt.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Zusätzliche Ausspielungen deiner nächsten Karte: [blue]{Amount}[/blue].",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Fest",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "Wenn du einen Fluch oder eine Statuskarte ziehst, verwandle die Karte in [gold]Freude[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "Wenn du einen Fluch oder eine Statuskarte ziehst, verwandle die Karte in [gold]Freude[/gold]."
 }

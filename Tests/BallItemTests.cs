@@ -25,6 +25,7 @@ using SpireFriends.SpireFriendsCode.Relics;
 
 public partial class Runner
 {
+    private static bool BallItemPlaceholderText(ref string __result) { __result = "Test tooltip"; return false; }
     private static bool SkipBallItemEventLocVars() => false;
     private static bool SkipBallItemRelicTips(ref IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> __result)
     {
@@ -45,8 +46,10 @@ public partial class Runner
     private void CheckBallItems()
     {
         var harmony = new Harmony("SpireFriends.BallItemTests");
+        harmony.Patch(AccessTools.Method(typeof(LocString), "GetFormattedText", Type.EmptyTypes), prefix: new HarmonyMethod(typeof(Runner), nameof(BallItemPlaceholderText)));
         // This suite checks event choices, not tooltip rendering or localization assets.
         harmony.Patch(AccessTools.PropertyGetter(typeof(RelicModel), "HoverTipsExcludingRelic"), prefix: new HarmonyMethod(typeof(Runner), nameof(SkipBallItemRelicTips)));
+        harmony.Patch(AccessTools.PropertyGetter(typeof(RelicModel), "HoverTips"), prefix: new HarmonyMethod(typeof(Runner), nameof(SkipBallItemRelicTips)));
         harmony.Patch(AccessTools.Method(typeof(EventOption), "AddLocVars"), prefix: new HarmonyMethod(typeof(Runner), nameof(SkipBallItemEventLocVars)));
         var locInstance = AccessTools.Property(typeof(LocManager), nameof(LocManager.Instance));
         var previousLoc = locInstance.GetValue(null);
@@ -59,9 +62,9 @@ public partial class Runner
         harmony.Patch(AccessTools.Method(typeof(CardCmd), "AutoPlay"), prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureBorbPlay)));
         harmony.Patch(AccessTools.Method(typeof(CardPileCmd), "AddGeneratedCardToCombat"), prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureBallRelicGrant)));
         var expected = new Dictionary<Type,int> {
-            [typeof(SpireFriends.SpireFriendsCode.Cards.BallParty)] = 3,
-            [typeof(SpireFriends.SpireFriendsCode.Cards.SplitMyBalls)] = 2,
-            [typeof(SpireFriends.SpireFriendsCode.Cards.BallancedDiet)] = 2,
+            [typeof(SpireFriends.SpireFriendsCode.Cards.BallParty)] = 2,
+            [typeof(SpireFriends.SpireFriendsCode.Cards.SplitMyBalls)] = 3,
+            [typeof(SpireFriends.SpireFriendsCode.Cards.BallStimulation)] = 2,
             [typeof(SpireFriends.SpireFriendsCode.Cards.BallsOfSteel)] = 1 };
         try
         {
@@ -69,6 +72,7 @@ public partial class Runner
             {
                 var players = Enumerable.Range(1,count).Select(i => Player.CreateForNewRun<Ironclad>(UnlockState.all,(ulong)i)).ToList();
                 var run = RunState.CreateForTest(players, seed: "BALLITEMS");
+            typeof(RunManager).GetProperty("CardSelectorStack")!.SetValue(RunManager.Instance, new MegaCrit.Sts2.Core.CardSelection.CardSelectorStack(run));
                 var combat = new CombatState(runState: run);
                 foreach(var p in players) { combat.AddPlayer(p); p.ResetCombatState(); }
                 var enemy = new Creature((MonsterModel)ModelDb.Monster<FuzzyWurmCrawler>().ToMutable(), CombatSide.Enemy, null);
@@ -92,7 +96,7 @@ public partial class Runner
                     foreach(int pick in new[]{-1,0,1,2})
                     {
                         var selector = new CocktailSelector(pick);
-                        using var selection = CardSelectCmd.UseSelector(selector);
+                        using var selection = MegaCrit.Sts2.Core.CardSelection.CardSelectorStack.SetTestSelector(selector);
                         BallRelicGrants.Clear();
                         ((Task)AccessTools.Method(typeof(PowerballCocktail),"OnUse").Invoke(cocktail,[new ThrowingPlayerChoiceContext(),recipient.Creature])!).GetAwaiter().GetResult();
                         Check(selector.Offered.Count == 3 && selector.Offered.Select(c=>c.Id).Distinct().Count()==3, "Cocktail offered duplicates or wrong count");
@@ -139,12 +143,14 @@ public partial class Runner
                 }
             }
             Check(seen.Count==4,"Cocktail failed to cover all four Ball Powers");
+            CheckAncientBallRelics(); CheckNeowContentSettings();
             bool offeredBagel=false;
             foreach(int count in new[]{1,2,3,4})
             for(int seed=0;seed<32;seed++)
             {
                 var players=Enumerable.Range(1,count).Select(i=>Player.CreateForNewRun<Ironclad>(UnlockState.all,(ulong)i)).ToList();
                 var run=RunState.CreateForTest(players,seed:"BAGEL"+seed);
+            typeof(RunManager).GetProperty("CardSelectorStack")!.SetValue(RunManager.Instance, new MegaCrit.Sts2.Core.CardSelection.CardSelectorStack(run));
                 var neow=(Neow)ModelDb.Event<Neow>().ToMutable();
                 AccessTools.Property(typeof(EventModel),"Owner").SetValue(neow,players[0]);
                 AccessTools.Property(typeof(EventModel),"Rng").SetValue(neow,new Rng((uint)seed));

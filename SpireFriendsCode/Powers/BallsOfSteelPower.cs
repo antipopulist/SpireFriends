@@ -12,11 +12,10 @@ using SpireFriends.SpireFriendsCode.Patches;
 
 namespace SpireFriends.SpireFriendsCode.Powers;
 
-public sealed class BallsOfSteelPower : SpireFriendsPower
+public sealed class BallsOfSteelPower : CasterVisibleTeamPower
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
-    protected override bool IsVisibleInternal => false;
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("BonusBlock", 0m)];
     protected override object InitInternalData() => new Dictionary<CardPlay, decimal>();
 
@@ -28,7 +27,8 @@ public sealed class BallsOfSteelPower : SpireFriendsPower
     {
         AssertMutable();
         DynamicVars["BonusBlock"].BaseValue += 5;
-        BallancedDietCardText.RefreshHand(Owner?.Player);
+        InvokeDisplayAmountChanged();
+        BallStimulationCardText.RefreshHand(Owner?.Player);
     }
 
     public override Task BeforeCardPlayed(CardPlay cardPlay)
@@ -48,13 +48,13 @@ public sealed class BallsOfSteelPower : SpireFriendsPower
 
     public override Task AfterPowerAmountChanged(PlayerChoiceContext choiceContext, PowerModel power, decimal amount, Creature? applier, CardModel? cardSource)
     {
-        if (ReferenceEquals(power, this)) BallancedDietCardText.RefreshHand(Owner?.Player);
-        return Task.CompletedTask;
+        if (ReferenceEquals(power, this)) BallStimulationCardText.RefreshHand(Owner?.Player);
+        return base.AfterPowerAmountChanged(choiceContext, power, amount, applier, cardSource);
     }
 
     public override Task AfterRemoved(Creature oldOwner)
     {
-        BallancedDietCardText.RefreshHand(oldOwner.Player);
+        BallStimulationCardText.RefreshHand(oldOwner.Player);
         return Task.CompletedTask;
     }
 }

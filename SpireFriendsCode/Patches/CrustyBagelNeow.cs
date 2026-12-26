@@ -13,10 +13,11 @@ internal static class CrustyBagelNeow
 {
     private static void Postfix(Neow __instance, ref IEnumerable<EventOption> __result)
     {
+        if (!Configuration.ContentSettings.Enabled(typeof(CrustyBagel), __instance.Owner?.RunState)) return;
         var make = AccessTools.Method(typeof(AncientEventModel), "RelicOption",
-            [typeof(RelicModel), typeof(string), typeof(string)]);
+            [typeof(RelicModel), typeof(string)]);
         var option = (EventOption)make.Invoke(__instance,
-            [ModelDb.Relic<CrustyBagel>().ToMutable(), "INITIAL", "NEOW.pages.DONE.POSITIVE.description"])!;
+            [ModelDb.Relic<CrustyBagel>().ToMutable(), "INITIAL"])!;
         __result = __result.Append(option);
     }
 }

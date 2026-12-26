@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "Divise mes boules",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], mélangez une copie à la pioche d’un coéquipier aléatoire.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], créez [blue]{Amount}[/blue] copies identiques. Mélangez chacune dans la pioche d'un autre joueur aléatoire.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "Régime boule-équilibré",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il pioche [blue]1[/blue] carte.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il pioche [blue]{Amount}[/blue] {Amount:plural:carte|cartes}.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il pioche [blue]{Amount}[/blue] {Amount:plural:carte|cartes} et gagne [blue]{BonusEnergy}[/blue] énergie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "Stimulation des boules",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne [blue]1[/blue] d’énergie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne [blue]{Amount}[/blue] d’énergie.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne [blue]{Amount}[/blue] d’énergie et pioche [blue]{BonusDraw}[/blue] {BonusDraw:plural:carte|cartes}.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "Boules d’acier",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne du Blocage égal à 1/5 des dégâts propres à la carte.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne du Blocage égal à 1/5 des dégâts propres à la carte.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], il gagne du Blocage égal à 1/5 des dégâts propres à la carte.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "Que choisir ?",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "Votre prochaine carte est rejouée.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "Votre prochaine carte est rejouée [blue]{Amount}[/blue] fois.",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "Fête",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "Après avoir pioché une Malédiction ou un Statut, transformez cette carte en [gold]Joie[/gold].",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "Après avoir pioché une Malédiction ou un Statut, transformez cette carte en [gold]Joie[/gold]."
 }

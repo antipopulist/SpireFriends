@@ -1,4 +1,6 @@
-This mod adds a few relics and cards to spice up multiplayer games.
+This mod adds relics, cards, potions, and events to spice up multiplayer games.
+
+Updated for Slay the Spire 2 v0.115.0 (public-beta).
 
 [h2]Relics[/h2]
 [list]
@@ -8,18 +10,44 @@ Every other combat, your card rewards contain an additional multiplayer card, wh
 Mend is now a free action at campfires.
 [*][b]Loot Goblin — Common[/b]
 Gain double Gold from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.
-[*][b]The Ball — Rare[/b]
+[*][b]Loot Oni — Uncommon[/b]
+Chests contain an additional relic. Choose 2 different relics. Your first choice is uncontested. With Loot Goblin, both choices are uncontested.
+[*][b]Klink Hammer — Common[/b]
+You can Forge at campfires to Upgrade a teammate's card. Your first 2 uses are free, once per campfire.
+[*][b]Smith's Mallet — Uncommon[/b]
+You can Smith at campfires to Upgrade a random card in each player's deck. Your first 2 uses are free, once per campfire.
+[*][b]Red Spade — Rare[/b]
+You can Replicate at campfires to gain a copy of a teammate's non-Ancient relic that you don't own. Your first use is free.
+[*][b]The Ball — Uncommon[/b]
 At the start of each combat, add a random Ball Power to your hand. It costs 0 this turn.
+[*][b]Fax Machine — Rare[/b]
+You can Fax at campfires to copy a teammate's card. Your first Fax is free.
+[*][b]Square Watermelon — Shop[/b]
+Enchant a teammate's card with Soul-shared. It costs its owner 1 less Energy. The first time they draw it each combat, you receive an Ethereal copy in your hand without the discount.
+[*][b]Twisted Twig — Uncommon[/b]
+Mimic 1. Each turn, add an Ethereal copy of a random card your allies drew to your hand.
+[*][b]Broken Branch — Ancient (Orobas)[/b]
+Mimic 2. Each turn, add Ethereal copies of 2 random cards your allies drew to your hand.
+[*][b]Corrupted Cucumber — Ancient (Tezcatara)[/b]
+While you have a living ally, gain 1 Energy at the start of each turn, draw 3 fewer cards, and Mimic 5.
+[*][b]Crusty Bagel — Ancient (Neow)[/b]
+Transform a Strike into The Ball.
+[*][b]Family Jewels — Ancient (Tezcatara)[/b]
+Transform all Strikes into your character's Ball card.
+[*][b]Package Enhancement — Ancient (Orobas)[/b]
+Transform 2 cards into random Ball Powers.
+[*][b]Sleeve Ace — Ancient (Orobas)[/b]
+Add your character's Ancient multiplayer card to your deck. Only the six standard characters can receive this relic.
 [/list]
 
 [h2]Cards[/h2]
 [list]
-[*][b]Ball Party — Rare Colorless Power | 3(2) Energy[/b]
+[*][b]Ball Party — Rare Colorless Power | 2(1) Energy[/b]
 Add The Ball to each player's hand. Whenever anyone plays a "Ball" Attack, other Balls gain 5 damage this combat.
-[*][b]Split My Balls — Rare Colorless Power | 2 Energy[/b]
-Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, shuffle an identical copy into a random other player's draw pile.
-[*][b]Ballanced Diet — Rare Colorless Power | 2 Energy[/b]
-Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they draw 1 card (and gain 1 energy).
+[*][b]Split My Balls — Rare Colorless Power | 3(2) Energy[/b]
+Whenever anyone plays a "Ball" Attack, shuffle an identical copy into a random other player's draw pile.
+[*][b]Ball Stimulation — Rare Colorless Power | 2 Energy[/b]
+Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they gain 1 Energy (and draw 1 card).
 [*][b]Balls of Steel — Uncommon Colorless Power | 1 Energy[/b]
 Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they gain Block equal to (5 plus) one fifth of its own damage.
 [*][b]Cannon Ball — Uncommon Ironclad Skill | 1 Energy[/b]
@@ -27,16 +55,54 @@ Create The Ball(+). Exhaust a random Attack from your hand and add its damage to
 [*][b]Spit Ball — Uncommon Silent Attack | 1 Energy[/b]
 Apply 5 Poison. Increase this card's Poison by 5(10) this combat and shuffle it into a random teammate's draw pile.
 [*][b]Star Ball — Uncommon Regent Attack | 1 Energy + X Stars[/b]
-Starts at 5 damage and gains 5(10) damage per play. Stars spent add 2X damage and X scaling this combat. After playing, shuffle it into a random teammate's draw pile.
+Starts at 5 damage and gains 5(10) damage per play. Stars spent add 2X damage and X scaling this combat. At the start of your next turn, regain half the Stars spent, rounded down. After playing, shuffle it into a random teammate's draw pile.
 [*][b]Death Ball — Uncommon Necrobinder Attack | 1 Energy[/b]
 Apply 15 Doom. Increase this card's Doom by 15(20) this combat and shuffle it into a random teammate's draw pile.
 [*][b]Borb (Ball Orb) — Uncommon Defect Skill | 1 Energy[/b]
 Channel 1 Ball Orb. Exhaust (removed when upgraded).
 Ball Orb accumulates 2 charge at the end of each turn, increased by Focus. On evoke, play The Ball with 2 extra damage and 1 extra scaling per charge.
+[*][b]LOL Ball — Uncommon Fool Attack | 1 Energy[/b]
+Deal 5 damage. Increase this card's damage by 5(10) this combat and shuffle it into a random teammate's draw pile. Add Joy to that teammate's hand.
 [*][b]Team Medic — Uncommon Colorless Skill | 0 Energy[/b]
 Heal another player for 6(8) HP. Exhaust.
 [/list]
 
-All of STS2's languages are supported.
+[h2]Ancient Cards[/h2]
+These Skills come from Sleeve Ace and Exhaust when played.
+[list]
+[*][b]Shield Wall — Ironclad | 3(2) Energy[/b]
+All players keep their Block between turns for the rest of combat.
+[*][b]Heart Attack — Silent | 0 Energy[/b]
+Add Adrenaline(+) to each player's hand and another copy to their discard pile.
+[*][b]Team Time Warp — Defect | 4(3) Energy[/b]
+All players take an extra turn.
+[*][b]Choices, Choices — Regent | 0 Energy + 3 Stars[/b]
+Each player's next card plays 2(3) times.
+[*][b]Demesne Expansion — Necrobinder | 1 Energy[/b]
+Add Demesne(+) with Sown to each player's hand.
+[*][b]Grand Festival — Fool | 1(0) Energy[/b]
+Add Joy to each player's hand and discard pile. All players gain Festival, which transforms Curses and Status cards into Joy when drawn.
+[/list]
+
+[h2]Potions[/h2]
+[list]
+[*][b]Ball in a Jar — Common[/b]
+Play The Ball.
+[*][b]Powerball Cocktail — Uncommon[/b]
+Choose 1 of 3 Ball Powers to add to your hand. It costs 0 this turn.
+[/list]
+
+[h2]Events[/h2]
+[list]
+[*][b]Bloody Ball Mall — Any act[/b]
+Trade a random card for The Ball, or pay 8 HP and trade a random card for your character's upgraded Ball card. If no variant is available, get The Ball+ instead. Pay HP to reroll the requested cards, or reject their Faustian bargain.
+[*][b]Relic Potluck — Acts 2 and 3[/b]
+Everyone contributes a relic, then chooses from the pool with normal chest contests. Contributing a one-off or charged relic costs 14 HP and renews its effects for the recipient. Ancient and wax relics cannot be contributed.
+[/list]
+
+[h2]Host Settings[/h2]
+The host can toggle individual cards, relics, potions, and events for new runs. Sleeve Ace controls access to all six Ancient cards. Disabled content is removed from future offers. Items already owned and cards required by other effects are preserved.
+
+Supports all game languages. Some newer content currently uses English fallback.
 
 New cards/relics coming maybe!

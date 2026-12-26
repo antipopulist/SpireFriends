@@ -41,7 +41,7 @@ public sealed class FriendlyFrog : SpireFriendsRelic
         }
     }
 
-    public override bool IsAllowed(IRunState runState) =>
+    protected override bool IsAllowedInternal(IRunState runState) =>
         runState.Players.Count > 1 && ModelDb.Relic<LastingCandy>().IsAllowed(runState);
 
     // Run after ordinary reward modifiers, including Lasting Candy, so the

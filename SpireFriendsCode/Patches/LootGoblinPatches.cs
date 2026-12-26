@@ -28,37 +28,48 @@ public static class LootGoblinRules
     public sealed class CopyResult : RelicPickingResult { }
 
     public static bool HasGoblin(Player player) =>
-        player.RunState.Players.Count > 1 && player.Relics.OfType<LootGoblin>().Any();
+        !SpireFriends.SpireFriendsCode.Events.RelicPotluck.IsTrading(player.RunState) && player.RunState.Players.Count > 1 && player.Relics.OfType<LootGoblin>().Any();
 
     public static List<RelicPickingResult> Resolve(IReadOnlyList<Player> players,
-        IReadOnlyList<RelicModel> relics, IReadOnlyList<TreasureRoomRelicSynchronizer.PlayerVote> votes, Rng rng)
+        IReadOnlyList<RelicModel> relics, IReadOnlyList<TreasureRoomRelicSynchronizer.PlayerVote> votes, Rng rng, IReadOnlyDictionary<ulong, int>? firstPicks = null)
     {
         var results = new List<RelicPickingResult>();
-        var unclaimed = new List<RelicModel>();
+        var unclaimed = new List<int>();
         var moves = Enum.GetValues<RelicPickingFightMove>();
         for (int index = 0; index < relics.Count; index++)
         {
             var voters = players.Where((p, slot) => votes[slot].index == index).ToList();
-            if (voters.Count == 0) { unclaimed.Add(relics[index]); continue; }
+            if (voters.Count == 0) { unclaimed.Add(index); continue; }
             var goblins = voters.Where(HasGoblin).ToList();
             var contestants = voters.Where(p => !HasGoblin(p)).ToList();
             // With no ordinary contestant, one goblin takes the original.
             if (contestants.Count == 0) { contestants.Add(goblins[0]); goblins.RemoveAt(0); }
             results.Add(contestants.Count == 1
-                ? new RelicPickingResult { type = RelicPickingResultType.OnlyOnePlayerVoted, relic = relics[index], player = contestants[0] }
-                : RelicPickingResult.GenerateRelicFight(contestants, relics[index], () => rng.NextItem(moves)));
+                ? new RelicPickingResult { type = RelicPickingResultType.OnlyOnePlayerVoted, relic = relics[index], relicIndex = index, player = contestants[0] }
+                : RelicPickingResult.GenerateRelicFight(contestants, relics[index], index, () => rng.NextItem(moves)));
             foreach (var goblin in goblins)
-                results.Add(new CopyResult { type = RelicPickingResultType.OnlyOnePlayerVoted, relic = relics[index], player = goblin });
+                results.Add(new CopyResult { type = RelicPickingResultType.OnlyOnePlayerVoted, relic = relics[index], relicIndex = index, player = goblin });
         }
         // Winners of a copy are already satisfied and never receive consolation.
         var losers = players.Where((p, slot) => !results.Any(r => r.player == p) &&
             !(votes[slot].voteReceived && !votes[slot].index.HasValue)).ToList();
         unclaimed.StableShuffle(rng);
-        for (int i = 0; i < unclaimed.Count; i++)
-            results.Add(new RelicPickingResult { relic = unclaimed[i], player = i < losers.Count ? losers[i] : null,
-                type = i < losers.Count ? RelicPickingResultType.ConsolationPrize : RelicPickingResultType.Skipped });
+        foreach (var relicIndex in unclaimed)
+        {
+            var recipient = losers.FirstOrDefault(p => firstPicks == null || !firstPicks.TryGetValue(p.NetId, out int first) || first != relicIndex);
+            if (recipient != null) losers.Remove(recipient);
+            results.Add(new RelicPickingResult { relic = relics[relicIndex], relicIndex = relicIndex, player = recipient,
+                type = recipient != null ? RelicPickingResultType.ConsolationPrize : RelicPickingResultType.Skipped });
+        }
+        if (firstPicks != null)
+            foreach (var player in players)
+                if (firstPicks.TryGetValue(player.NetId, out int first))
+                    results.Add(new CopyResult { relic = relics[first], relicIndex = first, player = player, type = RelicPickingResultType.OnlyOnePlayerVoted });
         return results;
     }
+
+    public static List<RelicPickingResult>.Enumerator RemovalEnumerator(List<RelicPickingResult> results) =>
+        results.Where(r => r is not CopyResult).DistinctBy(r => r.relicIndex).OrderByDescending(r => r.relicIndex).ToList().GetEnumerator();
 
     public static List<RelicPickingResult>.Enumerator VisualEnumerator(List<RelicPickingResult> results) =>
         results.Where(r => r is not CopyResult).ToList().GetEnumerator();
@@ -67,13 +78,18 @@ public static class LootGoblinRules
 [HarmonyPatch(typeof(TreasureRoomRelicSynchronizer), "AwardRelics")]
 internal static class LootGoblinAwardsPatch
 {
-    private static bool Prefix(TreasureRoomRelicSynchronizer __instance, IPlayerCollection ____playerCollection,
-        List<RelicModel> ____currentRelics, List<TreasureRoomRelicSynchronizer.PlayerVote> ____votes, Rng ____rng)
+    private static bool Prefix(TreasureRoomRelicSynchronizer __instance, IRunState ____runState,
+        List<RelicModel> ____currentRelics, List<TreasureRoomRelicSynchronizer.PlayerVote> ____votes, Rng ____rng, int ____rounds, int ____currentRound)
     {
-        if (!____playerCollection.Players.Any(LootGoblinRules.HasGoblin)) return true;
-        var results = LootGoblinRules.Resolve(____playerCollection.Players, ____currentRelics, ____votes, ____rng);
-        var handler = (Action<List<RelicPickingResult>>?)AccessTools.Field(typeof(TreasureRoomRelicSynchronizer), "RelicsAwarded").GetValue(__instance);
-        handler?.Invoke(results);
+        var oni = LootOniRules.State(__instance);
+        if (!____runState.Players.Any(LootGoblinRules.HasGoblin) && oni.Owners.Count == 0) return true;
+        var results = LootGoblinRules.Resolve(____runState.Players, ____currentRelics, ____votes, ____rng, oni.FirstPicks);
+        bool finished = ____currentRound >= ____rounds - 1;
+        if (!finished) results.RemoveAll(r => r.type == RelicPickingResultType.Skipped);
+        foreach (int index in results.Where(r => r is not LootGoblinRules.CopyResult).Select(r => r.relicIndex).Distinct().OrderByDescending(i => i)) ____currentRelics.RemoveAt(index);
+        var handler = (Action<List<RelicPickingResult>, bool>?)AccessTools.Field(typeof(TreasureRoomRelicSynchronizer), "RelicsAwarded").GetValue(__instance);
+        handler?.Invoke(results, finished);
+        if (!finished) { oni.FirstPicks.Clear(); oni.Owners.Clear(); foreach (var vote in ____votes) { vote.index = null; vote.voteReceived = false; } }
         return false;
     }
 }
@@ -83,7 +99,7 @@ internal static class LootGoblinGoldPatch
 {
     private static bool Prefix(OneOffSynchronizer __instance, Player player, ref Task<int> __result)
     {
-        if (!LootGoblinRules.HasGoblin(player)) return true;
+        if (!LootGoblinRules.HasGoblin(player) || player.RunState.GameMode == MegaCrit.Sts2.Core.Runs.GameMode.Blitz) return true;
         __result = GiveChestGold(__instance, player);
         return false;
     }
@@ -93,7 +109,7 @@ internal static class LootGoblinGoldPatch
         if (!Hook.ShouldGenerateTreasure(player.RunState, player)) return 0;
         double roll = player.PlayerRng.Rewards.NextInt(42, 53);
         if (AscensionHelper.HasAscension(AscensionLevel.Poverty))
-            roll *= AscensionHelper.PovertyAscensionGoldMultiplier;
+            roll *= (double)AscensionHelper.povertyAscensionGoldMultiplier;
         int gold = (int)roll * 2;
         await PlayerCmd.GainGold(gold, player);
         // Quest gold is not chest gold; preserve its separate native behavior.
@@ -114,10 +130,12 @@ internal static class LootGoblinAwardAnimationPatch
         var code = instructions.ToList();
         var enumerate = AccessTools.Method(typeof(List<RelicPickingResult>), "GetEnumerator");
         var matches = code.Where(i => i.Calls(enumerate)).ToList();
-        if (matches.Count != 2) throw new InvalidOperationException("Loot Goblin: relic animation layout changed.");
+        if (matches.Count != 3) throw new InvalidOperationException("Loot Goblin: relic animation layout changed.");
         // First enumeration animates, second awards EVERY result through RelicCmd.
         matches[0].opcode = OpCodes.Call;
         matches[0].operand = AccessTools.Method(typeof(LootGoblinRules), nameof(LootGoblinRules.VisualEnumerator));
+        matches[2].opcode = OpCodes.Call;
+        matches[2].operand = AccessTools.Method(typeof(LootGoblinRules), nameof(LootGoblinRules.RemovalEnumerator));
         return code;
     }
 }
@@ -147,6 +165,7 @@ internal static class LootGoblinVoteLabelPatch
                 label.AddThemeConstantOverride("outline_size", 5);
                 holder.AddChild(label);
             }
+            if (LootOniRules.State(sync).Owners.Count > 0) { label.Position = new Vector2(-57, 140); label.Size = new Vector2(250, 65); }
             var names = goblins.Select(p => "P" + (____runState.GetPlayerSlotIndex(p) + 1));
             var notice = new LocString("relics", "SPIREFRIENDS-LOOT_GOBLIN.copy_notice");
             notice.Add("Players", string.Join(", ", names));
@@ -155,3 +174,4 @@ internal static class LootGoblinVoteLabelPatch
         }
     }
 }
+

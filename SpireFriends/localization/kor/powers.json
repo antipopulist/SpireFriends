@@ -5,11 +5,17 @@
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.title": "내 공을 나눠 줘",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.description": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 복사본 1장을 무작위 팀원의 뽑을 카드 더미에 섞습니다.",
   "SPIREFRIENDS-SPLIT_MY_BALLS_POWER.smartDescription": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 동일한 복사본을 [blue]{Amount}[/blue]장 만듭니다. 각 복사본을 사용한 플레이어를 제외한 무작위 플레이어의 뽑을 카드 더미에 섞어 넣습니다.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.title": "공평한 식단",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.description": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드를 [blue]1[/blue]장 뽑습니다.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescription": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드를 [blue]{Amount}[/blue]장 뽑습니다.",
-  "SPIREFRIENDS-BALLANCED_DIET_POWER.smartDescriptionUpgraded": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드를 [blue]{Amount}[/blue]장 뽑습니다. 또한 에너지를 [blue]{BonusEnergy}[/blue] 얻습니다.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.title": "볼 자극",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.description": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 [blue]1[/blue] 에너지를 얻습니다.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescription": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 [blue]{Amount}[/blue] 에너지를 얻습니다.",
+  "SPIREFRIENDS-BALL_STIMULATION_POWER.smartDescriptionUpgraded": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 [blue]{Amount}[/blue] 에너지를 얻습니다. 또한 카드를 [blue]{BonusDraw}[/blue]장 뽑습니다.",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.title": "강철 공",
   "SPIREFRIENDS-BALLS_OF_STEEL_POWER.description": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드 자체 피해량의 1/5만큼 방어도를 얻습니다.",
-  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드 자체 피해량의 1/5만큼 방어도를 얻습니다.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue]."
+  "SPIREFRIENDS-BALLS_OF_STEEL_POWER.smartDescription": "누군가 [gold]“Ball”[/gold] 공격 카드를 사용할 때마다, 그 플레이어는 카드 자체 피해량의 1/5만큼 방어도를 얻습니다.\n× [blue]{Amount}[/blue]; + [blue]{BonusBlock}[/blue].",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.title": "선택의 연속",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.description": "다음 카드를 한 번 더 사용합니다.",
+  "SPIREFRIENDS-CHOICES_CHOICES_POWER.smartDescription": "다음 카드를 [blue]{Amount}[/blue]번 더 사용합니다.",
+  "SPIREFRIENDS-FESTIVAL_POWER.title": "축제",
+  "SPIREFRIENDS-FESTIVAL_POWER.description": "저주나 상태이상 카드를 뽑으면 [gold]기쁨[/gold]으로 변화시킵니다.",
+  "SPIREFRIENDS-FESTIVAL_POWER.smartDescription": "저주나 상태이상 카드를 뽑으면 [gold]기쁨[/gold]으로 변화시킵니다."
 }
