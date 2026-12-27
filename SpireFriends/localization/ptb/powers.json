@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Laço com Osty",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Quando o jogador que criou o laço [gold]Invocar[/gold], você invoca a mesma quantidade.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Quando o jogador que criou o laço [gold]Invocar[/gold], você invoca a mesma quantidade.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Imitar",
+  "SPIREFRIENDS-MIMIC_POWER.description": "A cada turno, adicione cópias Etéreas de cartas aleatórias compradas pelos seus aliados.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Imitar[/gold] [blue]{Amount}[/blue]\nA cada turno, adicione cópias Etéreas de cartas aleatórias compradas pelos seus aliados.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Quando alguém joga um Ataque [gold]“Ball”[/gold], as outras Bolas ganham [blue]5[/blue] de dano.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Festa da Bola",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Quando alguém joga um Ataque [gold]“Ball”[/gold], as outras Bolas ganham [blue]{Amount}[/blue] de dano.",

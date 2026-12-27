@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Więź z Ostym",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Gdy gracz, który cię połączył, [gold]przywołuje[/gold], przywołujesz tyle samo.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Gdy gracz, który cię połączył, [gold]przywołuje[/gold], przywołujesz tyle samo.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Naśladowanie",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Co turę dodaj Eteryczne kopie losowych kart dobranych przez sojuszników.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Naśladowanie[/gold] [blue]{Amount}[/blue]\nCo turę dodaj Eteryczne kopie losowych kart dobranych przez sojuszników.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], inne piłki zyskują [blue]5[/blue] obrażeń.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Impreza z piłką",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Gdy ktoś zagra Atak [gold]„Ball”[/gold], inne piłki zyskują [blue]{Amount}[/blue] obrażeń.",

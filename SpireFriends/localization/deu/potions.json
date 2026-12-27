@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "Die Klaue",
+  "SPIREFRIENDS-THE_CLAW.description": "Verursache [blue]{Damage}[/blue] Schaden. Stiehl bis zu [blue]{Steal}[/blue] Stapel einer Stärkung. Bei inkompatiblen Stärkungen erhältst du stattdessen [blue]{Steal}[/blue] [gold]Dornen[/gold].",
+  "SPIREFRIENDS-THE_CLAW.user": "Du",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Omnimimiktrank",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Wähle eine Karte, die ein Verbündeter in diesem Zug gezogen hat. Nimm eine [gold]ätherische[/gold] Kopie auf die Hand. Sie ist in diesem Zug kostenlos.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Wähle eine Karte, die ein Verbündeter in diesem Zug gezogen hat.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Nachahmungstrank",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Erhalte [gold]Nachahmen[/gold] [blue]2[/blue] für den Rest des Kampfes.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Ball im Glas",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Spiele [gold]Der Ball[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Powerball-Cocktail",

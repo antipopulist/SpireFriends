@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "갈고리 발톱",
+  "SPIREFRIENDS-THE_CLAW.description": "피해를 [blue]{Damage}[/blue] 줍니다. 버프를 최대 [blue]{Steal}[/blue]중첩 훔칩니다. 호환되지 않으면 대신 [gold]가시[/gold]를 [blue]{Steal}[/blue] 얻습니다.",
+  "SPIREFRIENDS-THE_CLAW.user": "나",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "만능 모방 포션",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "이번 턴에 아군이 뽑은 카드 1장을 선택합니다. [gold]휘발성[/gold] 복사본을 손에 추가합니다. 이번 턴에는 비용 없이 사용할 수 있습니다.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "이번 턴에 아군이 뽑은 카드 1장을 선택합니다.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "모방 포션",
+  "SPIREFRIENDS-MIMIC_POTION.description": "이번 전투 동안 [gold]모방[/gold] [blue]2[/blue]을 얻습니다.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "병 속의 공",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "[gold]공[/gold]을 사용합니다.",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "파워볼 칵테일",

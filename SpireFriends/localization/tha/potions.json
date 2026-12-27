@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "กรงเล็บ",
+  "SPIREFRIENDS-THE_CLAW.description": "สร้างความเสียหาย [blue]{Damage}[/blue] หน่วย ขโมยบัฟสูงสุด [blue]{Steal}[/blue] ชั้น หากใช้ไม่ได้ รับ [gold]หนาม[/gold] [blue]{Steal}[/blue] ชั้นแทน",
+  "SPIREFRIENDS-THE_CLAW.user": "คุณ",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "ยาลอกเลียนสารพัด",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "เลือกการ์ดที่เพื่อนร่วมทีมจั่วในเทิร์นนี้ 1 ใบ เพิ่มสำเนา[gold]เลือนหาย[/gold]ลงในมือ เล่นได้ฟรีในเทิร์นนี้",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "เลือกการ์ดที่เพื่อนร่วมทีมจั่วในเทิร์นนี้ 1 ใบ",
+  "SPIREFRIENDS-MIMIC_POTION.title": "ยาลอกเลียนแบบ",
+  "SPIREFRIENDS-MIMIC_POTION.description": "ได้รับ [gold]เลียนแบบ[/gold] [blue]2[/blue] จนจบการต่อสู้",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "ลูกบอลในโหล",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "เล่น[gold]ลูกบอล[/gold]",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "ค็อกเทลพาวเวอร์บอล",

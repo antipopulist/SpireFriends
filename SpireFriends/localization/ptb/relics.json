@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martíni",
+  "SPIREFRIENDS-MARTINI.description": "Ganhe [blue]1[/blue] espaço para Poção. Sempre que usar uma Poção em si, todos os seus aliados também recebem o efeito.",
+  "SPIREFRIENDS-MARTINI.flavor": "Uma taça. Quatro canudos.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Goblin do Saque (Morango)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Ganhe o dobro de [gold]Ouro[/gold] dos baús. Quando outros jogadores escolherem a mesma relíquia do baú que você, receba sua própria cópia sem disputar a escolha deles.\nO Goblin do Saque pede desculpas pelo atraso. Ele trouxe este morango para compensar!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Peguei a minha metade de cada pilha.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni do Saque (Pera)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Baús contêm uma relíquia adicional. Escolha [blue]2[/blue] relíquias diferentes. Sua primeira escolha não disputa com as dos seus aliados.\nA Oni do Saque pede desculpas pelo atraso. Ela trouxe esta pera para compensar!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Uma pra mim e outra pra minha outra mão.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Ás na Manga",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Ao pegar, adicione {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|uma carta multijogador [gold]Ancestral[/gold]} ao seu Baralho.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Adicione {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|uma carta multijogador [gold]Ancestral[/gold]} ao seu Baralho.",

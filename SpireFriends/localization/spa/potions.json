@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "La Garra",
+  "SPIREFRIENDS-THE_CLAW.description": "Inflige [blue]{Damage}[/blue] de daño. Roba hasta [blue]{Steal}[/blue] acumulaciones de un beneficio. Si es incompatible, obtén [blue]{Steal}[/blue] [gold]Espinas[/gold] en su lugar.",
+  "SPIREFRIENDS-THE_CLAW.user": "Tú",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Poción de imitación total",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Elige una carta que un aliado haya robado este turno. Agrega una copia [gold]etérea[/gold] a tu mano. Jugarla es gratis este turno.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Elige una carta que un aliado haya robado este turno.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Poción de imitación",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Obtén [gold]Imitar[/gold] [blue]2[/blue] durante el resto del combate.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Pelota en un frasco",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Juega [gold]La Pelota[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Cóctel Powerball",

@@ -21,6 +21,17 @@ using SpireFriends.SpireFriendsCode.RestSite;
 
 public partial class Runner
 {
+    private void CheckCampfireSounds()
+    {
+        var sounds = typeof(FaxRestSiteOption).Assembly.GetType("SpireFriends.SpireFriendsCode.RestSite.CampfireSounds")!;
+        object Value(string name) => sounds.GetField(name, BindingFlags.Static | BindingFlags.NonPublic)!.GetRawConstantValue()!;
+        Check((float)Value("HammerPitch") > 1 && (float)Value("MalletPitch") < 1, "Campfire pitch directions");
+        if (Environment.GetEnvironmentVariable("SPIREFRIENDS_TEST_PACK") == null) return;
+        var fax = Godot.GD.Load<Godot.AudioStreamWav>((string)Value("Printer"));
+        Check(fax != null && fax.GetLength() is >= 1 and <= 2 && fax.LoopMode == Godot.AudioStreamWav.LoopModeEnum.Disabled,
+            "Packaged Fax Machine should print once for 1-2 seconds");
+    }
+
     private sealed class FaxSelector : ICardSelector
     {
         public bool Cancel;

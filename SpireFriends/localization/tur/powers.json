@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Osty Bağı",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Seni bağlayan oyuncu [gold]Çağırma[/gold] yaptığında sen de aynı miktarda çağırırsın.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Seni bağlayan oyuncu [gold]Çağırma[/gold] yaptığında sen de aynı miktarda çağırırsın.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Taklit",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Her tur müttefiklerinin çektiği rastgele kartların Geçici kopyalarını eline ekle.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Taklit[/gold] [blue]{Amount}[/blue]\nHer tur müttefiklerinin çektiği rastgele kartların Geçici kopyalarını eline ekle.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, diğer Toplar [blue]5[/blue] hasar kazanır.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Top Partisi",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Biri bir [gold]“Ball”[/gold] Saldırısı oynadığında, diğer Toplar [blue]{Amount}[/blue] hasar kazanır.",

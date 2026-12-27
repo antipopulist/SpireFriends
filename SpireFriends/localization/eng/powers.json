@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Ostybound",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Whenever the player who linked you [gold]Summons[/gold], you [gold]Summon[/gold] the same amount.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Whenever the player who linked you [gold]Summons[/gold], you [gold]Summon[/gold] the same amount.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Mimic",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Add random Ethereal copies of cards your allies drew each turn.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Mimic[/gold] [blue]{Amount}[/blue]\nAdd random Ethereal copies of cards your allies drew each turn.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Ball Party",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, other Balls gain [blue]5[/blue] damage.",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Whenever anyone plays a [gold]“Ball”[/gold] Attack, other Balls gain [blue]{Amount}[/blue] damage.",

@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Zyskujesz [blue]1[/blue] miejsce na miksturę. Gdy używasz mikstury na sobie, jej efekt obejmuje też wszystkich sojuszników.",
+  "SPIREFRIENDS-MARTINI.flavor": "Jeden kieliszek. Cztery słomki.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Goblin łupieżca (Truskawka)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Otrzymujesz dwa razy więcej [gold]Złota[/gold] ze skrzyń. Gdy inni wybiorą ten sam artefakt ze skrzyni co ty, dostajesz własną kopię bez rywalizowania z nimi o ich wybór.\nGoblin łupieżca przeprasza za spóźnienie. Na przeprosiny przyniósł tę truskawkę!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Z obu stosów wziąłem swoją połowę.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni łupów (Gruszka)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Skrzynie zawierają dodatkowy relikt. Wybierz [blue]2[/blue] różne relikty. Twój pierwszy wybór nie rywalizuje z wyborami sojuszników.\nOni łupów przeprasza za spóźnienie. Na przeprosiny przyniosła tę gruszkę!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Jeden dla mnie, drugi dla mojej drugiej ręki.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "As w rękawie",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Po podniesieniu dodaj {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]pradawną[/gold] kartę wieloosobową} do talii.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Dodaj {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]pradawną[/gold] kartę wieloosobową} do talii.",

@@ -4,17 +4,18 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Cards;
 
 namespace SpireFriends.SpireFriendsCode.Cards;
 
-// Register with the Fool for the native console and visuals. Excluded from
-// normal rewards by CardContentEligibility. Granted by Sleeve Ace.
-[Pool(typeof(FoolCardPool))]
+// Sleeve Ace grants this event card. Keep it out of character draws such as Dusty Tome.
+[Pool(typeof(EventCardPool))]
 public sealed class GrandFestival : SpireFriendsCard
 {
     public GrandFestival() : base(1, CardType.Skill, CardRarity.Ancient, TargetType.Self, false) { }
+    public override CardPoolModel Pool => ModelDb.CardPool<FoolCardPool>();
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Joy>(), HoverTipFactory.FromPower<FestivalPower>()];

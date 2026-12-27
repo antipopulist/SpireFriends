@@ -3,17 +3,18 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace SpireFriends.SpireFriendsCode.Cards;
 
-// Register with the Ironclad for the native console and visuals. Excluded from
-// normal rewards by CardContentEligibility. Granted by Sleeve Ace.
-[Pool(typeof(IroncladCardPool))]
+// Sleeve Ace grants this event card. Keep it out of character draws such as Dusty Tome.
+[Pool(typeof(EventCardPool))]
 public sealed class ShieldWall : SpireFriendsCard
 {
     public ShieldWall() : base(3, CardType.Skill, CardRarity.Ancient, TargetType.Self, false) { }
+    public override CardPoolModel Pool => ModelDb.CardPool<IroncladCardPool>();
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Static(StaticHoverTip.Block)];

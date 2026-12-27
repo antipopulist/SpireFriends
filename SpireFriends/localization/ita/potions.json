@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "L’Artiglio",
+  "SPIREFRIENDS-THE_CLAW.description": "Infliggi [blue]{Damage}[/blue] danni. Ruba fino a [blue]{Steal}[/blue] accumuli di un bonus. Se incompatibile, ottieni invece [blue]{Steal}[/blue] [gold]Spine[/gold].",
+  "SPIREFRIENDS-THE_CLAW.user": "Tu",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Pozione di imitazione totale",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Scegli una carta pescata da un alleato in questo turno. Aggiungi una copia [gold]Eterea[/gold] alla tua mano. Puoi giocarla gratis in questo turno.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Scegli una carta pescata da un alleato in questo turno.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Pozione di imitazione",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Ottieni [gold]Imitazione[/gold] [blue]2[/blue] per il resto del combattimento.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Palla in barattolo",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Gioca [gold]La Palla[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Cocktail Powerball",

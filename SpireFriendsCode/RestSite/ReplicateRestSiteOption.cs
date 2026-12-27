@@ -33,7 +33,7 @@ public sealed partial class ReplicateRestSiteOption : CustomRestSiteOption
     internal static bool CanCopy(Player recipient, RelicModel relic) => !relic.IsCanonical &&
         relic.Owner != null && relic.Owner != recipient && recipient.RunState.Players.Contains(relic.Owner) &&
         relic.Owner.Relics.Contains(relic) && relic.Rarity != RelicRarity.Ancient &&
-        !recipient.Relics.Any(owned => owned.Id == relic.Id);
+        !recipient.Relics.Any(owned => LateLoot.SameRelic(owned, relic));
     internal static RelicModel[] EligibleRelics(Player recipient, Player teammate) =>
         teammate.Relics.Where(r => CanCopy(recipient, r)).ToArray();
     private bool CanReplicateFrom(Player? player) => player != null && player != Owner && EligibleRelics(Owner, player).Length > 0;

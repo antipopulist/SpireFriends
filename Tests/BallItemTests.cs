@@ -55,6 +55,7 @@ public partial class Runner
         var previousLoc = locInstance.GetValue(null);
         var loc = (LocManager)RuntimeHelpers.GetUninitializedObject(typeof(LocManager));
         AccessTools.Field(typeof(LocManager), "_tables").SetValue(loc, new Dictionary<string, LocTable> {
+            ["cards"] = new LocTable("cards", ModelDb.AllCards.ToDictionary(c=>c.Id.Entry+".description",c=>"Test card")),
             ["ancients"] = new LocTable("ancients", new Dictionary<string,string>()),
             ["events"] = new LocTable("events", new Dictionary<string,string>()),
             ["relics"] = new LocTable("relics", new Dictionary<string,string>()) });
@@ -110,6 +111,15 @@ public partial class Runner
                             grant.Card.EnergyCost.EndOfTurnCleanup();
                             Check(grant.Card.EnergyCost.GetResolved()==expected[grant.Card.GetType()], "Cocktail cost reduction persisted next turn");
                         }
+                    }
+                    using (MegaCrit.Sts2.Core.CardSelection.CardSelectorStack.SetTestSelector(new CocktailSelector(0)))
+                    {
+                        var martini = RelicCmd.Obtain<Martini>(owner).GetAwaiter().GetResult();
+                        BallRelicGrants.Clear();
+                        martini.AfterPotionUsed(cocktail, owner.Creature).GetAwaiter().GetResult();
+                        Check(BallRelicGrants.Select(g => g.Card.Owner).SequenceEqual(players.Where(p => p != owner)),
+                            "Shared Cocktail should grant one choice per teammate in run order");
+                        BallRelicGrants.Clear();
                     }
                     var bagel = (CrustyBagel)ModelDb.Relic<CrustyBagel>().ToMutable(); owner.AddRelicInternal(bagel);
                     var strike = owner.Deck.Cards.FirstOrDefault(c => c.Rarity == CardRarity.Basic && c.Tags.Contains(CardTag.Strike)) ?? owner.RunState.CreateCard<StrikeIronclad>(owner);

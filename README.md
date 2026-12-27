@@ -7,15 +7,14 @@ This mod adds relics, cards, potions, and events to spice up multiplayer games.
 Updated for Slay the Spire 2 v0.115.0 (public-beta).
 
 ## Relics
-
 - **Friendly Frog — Uncommon**<br>
-  Every other combat, your card rewards contain an additional multiplayer card, which can be colorless.
+  Every other combat, get an extra multiplayer card choice, possibly colorless.
 - **Tentlet — Uncommon**<br>
   Mend is now a free action at campfires.
 - **Loot Goblin — Common**<br>
-  Gain double Gold from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.
+  Gain double Gold from chests. Take an uncontested copy of your chest pick. If acquired at or after the final chest, becomes Strawberry Goblin (+7 Max HP).
 - **Loot Oni — Uncommon**<br>
-  Chests contain an additional relic. Choose 2 different relics. Your first choice is uncontested. With Loot Goblin, both choices are uncontested.
+  Chests contain an additional relic. Choose 2 different relics. Your first choice is uncontested. With Loot Goblin, both choices are uncontested. If acquired at or after the final chest, becomes Pear Oni (+10 Max HP).
 - **Klink Hammer — Common**<br>
   You can Forge at campfires to Upgrade a teammate's card. Your first 2 uses are free, once per campfire.
 - **Smith's Mallet — Uncommon**<br>
@@ -41,10 +40,11 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
 - **Package Enhancement — Ancient (Orobas)**<br>
   Transform 2 cards into random Ball Powers.
 - **Sleeve Ace — Ancient (Orobas)**<br>
-  Add your character's Ancient multiplayer card to your deck. Only the six standard characters can receive this relic.
+  Add your character's Ancient multiplayer card to your deck. Standard characters only.
+- **Martini — Uncommon**<br>
+  Gain a potion slot. Potions you use on yourself also affect your teammates.
 
 ## Cards
-
 - **Ball Party — Rare Colorless Power | 2(1) Energy**<br>
   Add The Ball to each player's hand. Whenever anyone plays a "Ball" Attack, other Balls gain 5 damage this combat.
 - **Split My Balls — Rare Colorless Power | 3(2) Energy**<br>
@@ -58,7 +58,7 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
 - **Spit Ball — Uncommon Silent Attack | 1 Energy**<br>
   Apply 5 Poison. Increase this card's Poison by 5(10) this combat and shuffle it into a random teammate's draw pile.
 - **Star Ball — Uncommon Regent Attack | 1 Energy + X Stars**<br>
-  Starts at 5 damage and gains 5(10) damage per play. Stars spent add 2X damage and X scaling this combat. At the start of your next turn, regain half the Stars spent, rounded down. After playing, shuffle it into a random teammate's draw pile.
+  Deal 5 + 2X damage. Gain 5(10) + X damage per play. Pass to a random ally's draw pile. Recover half the Stars next turn, rounded down.
 - **Death Ball — Uncommon Necrobinder Attack | 1 Energy**<br>
   Apply 15 Doom. Increase this card's Doom by 15(20) this combat and shuffle it into a random teammate's draw pile.
 - **Borb (Ball Orb) — Uncommon Defect Skill | 1 Energy**<br>
@@ -68,11 +68,23 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
   Deal 5 damage. Increase this card's damage by 5(10) this combat and shuffle it into a random teammate's draw pile. Add Joy to that teammate's hand.
 - **Team Medic — Uncommon Colorless Skill | 0 Energy**<br>
   Heal another player for 6(8) HP. Exhaust.
+- **Minor Team Buff — Uncommon Colorless Power | 1 Energy**<br>
+  Everyone gains 1 Strength, Dexterity and Focus. Upgrades to Innate.
+- **Lead by Example — Rare Colorless Skill | 1 Energy**<br>
+  A teammate also plays your next 2(3) Powers. Exhaust.
+- **Sleight of Hand — Rare Colorless Attack | 2 Energy**<br>
+  Steal up to 2(3) stacks of a buff for a teammate. Deal 10 damage. Exhaust.
+- **Evasion Tank — Rare Silent Power | 2 Energy**<br>
+  Gain 2(3) Dexterity. Attacks deal 50% more damage to you and 50% less to allies.
+- **Ostybound — Uncommon Necrobinder Power | 1 Energy**<br>
+  Whenever you Summon, a chosen teammate Summons the same amount. Upgrades to Innate.
+- **Greater Reflect — Uncommon Regent Skill | 2 Energy + 4 Stars**<br>
+  Everyone gains 15(20) Block and Reflect for 1 turn.
+- **Trash Compactor — Uncommon Defect Skill | 1(0) Energy**<br>
+  Exhaust Statuses and Curses except Frantic Escape from a teammate's hand, draw and discard piles. Add that many Dazed to your discard pile.
 
 ## Ancient Cards
-
 These Skills come from Sleeve Ace and Exhaust when played.
-
 - **Shield Wall — Ironclad | 3(2) Energy**<br>
   All players keep their Block between turns for the rest of combat.
 - **Heart Attack — Silent | 0 Energy**<br>
@@ -87,22 +99,27 @@ These Skills come from Sleeve Ace and Exhaust when played.
   Add Joy to each player's hand and discard pile. All players gain Festival, which transforms Curses and Status cards into Joy when drawn.
 
 ## Potions
-
 - **Ball in a Jar — Common**<br>
   Play The Ball.
 - **Powerball Cocktail — Uncommon**<br>
   Choose 1 of 3 Ball Powers to add to your hand. It costs 0 this turn.
+- **Mimic Potion — Uncommon**<br>
+  Gain Mimic 2 for the rest of combat.
+- **Omnimimic Potion — Uncommon**<br>
+  Choose a card an ally drew this turn. Gain an Ethereal copy, free this turn.
+- **The Claw — Rare**<br>
+  Deal 10 damage. Steal up to 3 stacks of a buff for yourself.
+
+Sleight of Hand and The Claw grant Thorns for incompatible buffs. Protected mechanics cannot be stolen.
 
 ## Events
-
 - **Bloody Ball Mall — Any act**<br>
-  Trade a random card for The Ball, or pay 8 HP and trade a random card for your character's upgraded Ball card. If no variant is available, get The Ball+ instead. Pay HP to reroll the requested cards, or reject their Faustian bargain.
+  Trade a random card for The Ball. Add 8 HP to the price for your upgraded class Ball (or The Ball+). Reroll for HP or walk away.
 - **Relic Potluck — Acts 2 and 3**<br>
-  Everyone contributes a relic, then chooses from the pool with normal chest contests. Contributing a one-off or charged relic costs 14 HP and renews its effects for the recipient. Ancient and wax relics cannot be contributed.
+  Trade one relic each using chest rules. Offering a one-off or charged relic costs 14 HP and refreshes it. No Ancient or wax relics.
 
 ## Host Settings
-
-The host can toggle individual cards, relics, potions, and events for new runs. Sleeve Ace controls access to all six Ancient cards. Disabled content is removed from future offers. Items already owned and cards required by other effects are preserved.
+Hosts can toggle content for new runs. Sleeve Ace controls all six Ancient cards. Toggles affect future offers. Owned items and required cards still work.
 
 Supports all game languages. Some newer content currently uses English fallback.
 

@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Obtén [blue]1[/blue] espacio para pociones. Cuando uses una poción en ti, tus compañeros también recibirán su efecto.",
+  "SPIREFRIENDS-MARTINI.flavor": "Una copa. Cuatro pajitas.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Duende del botín (Fresa)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Obtienes el doble de [gold]oro[/gold] de los cofres. Si otros eligen la misma reliquia del cofre que tú, recibes tu propia copia sin competir con ellos por ella.\nEl Duende del botín se disculpa por llegar tarde. ¡Te ha traído esta fresa para compensarlo!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Me llevé mi mitad de cada montón.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni del botín (Pera)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Los cofres contienen una reliquia adicional. Elige [blue]2[/blue] reliquias distintas. Tu primera elección no compite con las de tus compañeros.\nLa Oni del botín se disculpa por llegar tarde. ¡Te ha traído esta pera para compensarlo!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Una para mí y otra para mi otra mano.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "As en la manga",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Al recogerla, añade {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|una carta multijugador [gold]ancestral[/gold]} a tu mazo.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Añade {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|una carta multijugador [gold]ancestral[/gold]} a tu mazo.",

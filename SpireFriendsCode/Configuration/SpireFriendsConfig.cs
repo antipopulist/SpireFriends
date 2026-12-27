@@ -11,11 +11,18 @@ public sealed class SpireFriendsConfig : SimpleModConfig
     public static bool SplitMyBalls { get; set; } = true;
     public static bool BallStimulation { get; set; } = true;
     public static bool BallsOfSteel { get; set; } = true;
+    public static bool MinorTeamBuff { get; set; } = true;
+    public static bool LeadByExample { get; set; } = true;
+    public static bool SleightOfHand { get; set; } = true;
     public static bool TeamMedic { get; set; } = true;
+    public static bool EvasionTank { get; set; } = true;
     public static bool SpitBall { get; set; } = true;
     public static bool CannonBall { get; set; } = true;
+    public static bool GreaterReflect { get; set; } = true;
     public static bool StarBall { get; set; } = true;
+    public static bool Ostybound { get; set; } = true;
     public static bool DeathBall { get; set; } = true;
+    public static bool TrashCompactor { get; set; } = true;
     public static bool Borb { get; set; } = true;
     public static bool LolBall { get; set; } = true;
     [ConfigSection("Relics")]
@@ -25,6 +32,7 @@ public sealed class SpireFriendsConfig : SimpleModConfig
     public static bool BrokenBranch { get; set; } = true;
     public static bool CorruptedCucumber { get; set; } = true;
     public static bool Tentlet { get; set; } = true;
+    public static bool Martini { get; set; } = true;
     public static bool LootGoblin { get; set; } = true;
     public static bool LootOni { get; set; } = true;
     public static bool TheBallRelic { get; set; } = true;
@@ -40,7 +48,10 @@ public sealed class SpireFriendsConfig : SimpleModConfig
     public static bool BloodyBallMall { get; set; } = true;
     public static bool RelicPotluck { get; set; } = true;
     [ConfigSection("Potions")]
+    public static bool TheClaw { get; set; } = true;
     public static bool BallInAJar { get; set; } = true;
+    public static bool OmnimimicPotion { get; set; } = true;
+    public static bool MimicPotion { get; set; } = true;
     public static bool PowerballCocktail { get; set; } = true;
 
     internal static readonly PropertyInfo[] Toggles = typeof(SpireFriendsConfig)

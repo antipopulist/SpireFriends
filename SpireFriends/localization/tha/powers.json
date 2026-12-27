@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "สายสัมพันธ์ออสตี้",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "เมื่อผู้เล่นที่สร้างสายสัมพันธ์กับคุณ[gold]อัญเชิญ[/gold] คุณจะอัญเชิญในจำนวนเท่ากัน",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "เมื่อผู้เล่นที่สร้างสายสัมพันธ์กับคุณ[gold]อัญเชิญ[/gold] คุณจะอัญเชิญในจำนวนเท่ากัน",
+  "SPIREFRIENDS-MIMIC_POWER.title": "เลียนแบบ",
+  "SPIREFRIENDS-MIMIC_POWER.description": "แต่ละเทิร์น เพิ่มสำเนาเลือนหายของการ์ดสุ่มที่เพื่อนร่วมทีมจั่ว",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]เลียนแบบ[/gold] [blue]{Amount}[/blue]\nแต่ละเทิร์น เพิ่มสำเนาเลือนหายของการ์ดสุ่มที่เพื่อนร่วมทีมจั่ว",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] บอลใบอื่นจะมีความเสียหายเพิ่มขึ้น [blue]5[/blue] หน่วย",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "ปาร์ตี้ลูกบอล",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "เมื่อใครเล่นการ์ดโจมตี [gold]“Ball”[/gold] บอลใบอื่นจะมีความเสียหายเพิ่มขึ้น [blue]{Amount}[/blue] หน่วย",

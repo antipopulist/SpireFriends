@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "Коготь",
+  "SPIREFRIENDS-THE_CLAW.description": "Нанесите [blue]{Damage}[/blue] ед. урона. Украдите до [blue]{Steal}[/blue] зарядов усиления. Если оно несовместимо, получите вместо него [blue]{Steal}[/blue] ед. [gold]Шипов[/gold].",
+  "SPIREFRIENDS-THE_CLAW.user": "Вы",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Зелье всеподражания",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Выберите карту, которую союзник взял в этот ход. Добавьте её [gold]эфирную[/gold] копию в руку. В этот ход её можно разыграть бесплатно.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Выберите карту, которую союзник взял в этот ход.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Зелье подражания",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Получите [gold]Подражание[/gold] [blue]2[/blue] до конца боя.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Мяч в банке",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Сыграйте [gold]Мяч[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Коктейль «Пауэрбол»",

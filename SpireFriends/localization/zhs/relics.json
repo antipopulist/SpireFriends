@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "马提尼",
+  "SPIREFRIENDS-MARTINI.description": "获得[blue]1[/blue]个药水栏位。每当你对自己使用药水时，所有队友也会获得该药水的效果。",
+  "SPIREFRIENDS-MARTINI.flavor": "一只杯子，四根吸管。",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "贪财地精 (草莓)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "从宝箱获得的[gold]金币[/gold]翻倍。其他玩家与你选择同一件宝箱遗物时，你会获得自己的副本，无需与他们争夺。\n贪财地精很抱歉没能早点到。他带来了这颗草莓作为补偿！",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "两堆我都只拿了属于我的那一半。",
+  "SPIREFRIENDS-PEAR_ONI.title": "战利品鬼 (梨)",
+  "SPIREFRIENDS-PEAR_ONI.description": "宝箱额外包含1件遗物。你可以选择[blue]2[/blue]件不同的遗物。第一次选择不会与队友争夺。\n战利品鬼很抱歉没能早点到。她带来了这个梨作为补偿！",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "一个归我，另一个归我的另一只手。",
   "SPIREFRIENDS-SLEEVE_ACE.title": "袖中王牌",
   "SPIREFRIENDS-SLEEVE_ACE.description": "拾起时，将{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|一张[gold]远古[/gold]多人模式卡牌}加入牌组。",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "将{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|一张[gold]远古[/gold]多人模式卡牌}加入牌组。",

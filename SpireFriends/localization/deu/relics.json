@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Erhalte [blue]1[/blue] Trankplatz. Wenn du einen Trank auf dich selbst anwendest, wirkt er auch auf alle deine Mitspieler.",
+  "SPIREFRIENDS-MARTINI.flavor": "Ein Glas. Vier Strohhalme.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Beutegoblin (Erdbeere)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Erhalte doppelt so viel [gold]Gold[/gold] aus Truhen. Wählen andere dasselbe Truhenrelikt wie du, erhältst du ein eigenes Exemplar, ohne um ihre Wahl zu kämpfen.\nBeutegoblin entschuldigt sich für die Verspätung. Als Wiedergutmachung hat er diese Erdbeere mitgebracht!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Ich hab mir von beiden Haufen meine Hälfte genommen.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Beute-Oni (Birne)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Truhen enthalten ein zusätzliches Relikt. Wähle [blue]2[/blue] verschiedene Relikte. Deine erste Wahl konkurriert nicht mit der deiner Mitspieler.\nBeute-Oni entschuldigt sich für die Verspätung. Als Wiedergutmachung hat sie diese Birne mitgebracht!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Eins für mich und eins für meine andere Hand.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Ärmelass",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Füge beim Aufheben {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|eine [gold]uralte[/gold] Mehrspielerkarte} deinem Deck hinzu.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Füge {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|eine [gold]uralte[/gold] Mehrspielerkarte} deinem Deck hinzu.",

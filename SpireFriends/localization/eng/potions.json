@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "The Claw",
+  "SPIREFRIENDS-THE_CLAW.description": "Deal [blue]{Damage}[/blue] damage. Steal up to [blue]{Steal}[/blue] stacks of a buff. Incompatible buffs grant [blue]{Steal}[/blue] [gold]Thorns[/gold] instead.",
+  "SPIREFRIENDS-THE_CLAW.user": "You",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Omnimimic Potion",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Choose a card an ally drew this turn. Add an [gold]Ethereal[/gold] copy to your hand. It’s free to play this turn.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Choose a card an ally drew this turn.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Mimic Potion",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Gain [gold]Mimic[/gold] [blue]2[/blue] for the rest of combat.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Ball in a Jar",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Play [gold]The Ball[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Powerball Cocktail",

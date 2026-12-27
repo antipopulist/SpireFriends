@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "利爪",
+  "SPIREFRIENDS-THE_CLAW.description": "造成[blue]{Damage}[/blue]点伤害。窃取最多[blue]{Steal}[/blue]层增益。若增益不兼容，改为获得[blue]{Steal}[/blue]层[gold]荆棘[/gold]。",
+  "SPIREFRIENDS-THE_CLAW.user": "你",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "万象模仿药水",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "选择一张队友本回合抽到的牌。将一张具有[gold]虚无[/gold]的复制品加入手牌。本回合可免费打出。",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "选择一张队友本回合抽到的牌。",
+  "SPIREFRIENDS-MIMIC_POTION.title": "模仿药水",
+  "SPIREFRIENDS-MIMIC_POTION.description": "本场战斗中获得[gold]模仿[/gold][blue]2[/blue]。",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "罐中球",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "打出[gold]球[/gold]。",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "能量球鸡尾酒",

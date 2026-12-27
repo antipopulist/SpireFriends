@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Мартини",
+  "SPIREFRIENDS-MARTINI.description": "Получите [blue]1[/blue] ячейку для зелий. Когда вы применяете зелье к себе, его эффект получают и все ваши союзники.",
+  "SPIREFRIENDS-MARTINI.flavor": "Один бокал. Четыре трубочки.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Гоблин-барахольщик (Клубника)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Получайте вдвое больше [gold]золота[/gold] из сундуков. Если другие игроки выбирают ту же реликвию из сундука, что и вы, получите свою копию, не участвуя в споре за их выбор.\nГоблин-барахольщик извиняется за опоздание. Он принёс эту клубнику в знак примирения!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Я взял свою половину из обеих куч.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Они добычи (Груша)",
+  "SPIREFRIENDS-PEAR_ONI.description": "В сундуках появляется дополнительная реликвия. Выберите [blue]2[/blue] разные реликвии. Первый выбор не оспаривает выбор союзников.\nОни добычи извиняется за опоздание. Она принесла эту грушу в знак примирения!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Одна мне, вторая моей другой руке.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Туз в рукаве",
   "SPIREFRIENDS-SLEEVE_ACE.description": "При получении добавьте в колоду {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]древнюю[/gold] карту для совместной игры}.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Добавьте в колоду {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]древнюю[/gold] карту для совместной игры}.",

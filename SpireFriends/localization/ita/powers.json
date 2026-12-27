@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Legame con Osty",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Quando chi ti ha legato [gold]Evoca[/gold], evochi la stessa quantità.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Quando chi ti ha legato [gold]Evoca[/gold], evochi la stessa quantità.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Imitazione",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Ogni turno, aggiungi copie Eteree di carte casuali pescate dai tuoi alleati.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Imitazione[/gold] [blue]{Amount}[/blue]\nOgni turno, aggiungi copie Eteree di carte casuali pescate dai tuoi alleati.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], le altre Palle ottengono [blue]5[/blue] danni.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Festa della palla",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Quando qualcuno gioca un Attacco [gold]“Ball”[/gold], le altre Palle ottengono [blue]{Amount}[/blue] danni.",

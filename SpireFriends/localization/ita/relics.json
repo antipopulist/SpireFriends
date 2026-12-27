@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Ottieni [blue]1[/blue] spazio per pozioni. Ogni volta che usi una pozione su di te, anche tutti i tuoi compagni ne ricevono l'effetto.",
+  "SPIREFRIENDS-MARTINI.flavor": "Un bicchiere. Quattro cannucce.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Goblin del Bottino (Fragola)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Ottieni il doppio dell'[gold]Oro[/gold] dai forzieri. Se altri scelgono la tua stessa reliquia del forziere, ricevi una copia tutta tua senza contendere loro la scelta.\nIl Goblin del Bottino si scusa per il ritardo. Ha portato questa fragola per farsi perdonare!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Ho preso la mia metà da entrambe le pile.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni del bottino (Pera)",
+  "SPIREFRIENDS-PEAR_ONI.description": "I forzieri contengono una reliquia aggiuntiva. Scegli [blue]2[/blue] reliquie diverse. La tua prima scelta non contende la reliquia ai compagni.\nL’Oni del bottino si scusa per il ritardo. Ha portato questa pera per farsi perdonare!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Una per me e una per l’altra mano.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Asso nella manica",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Alla raccolta, aggiungi {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|una carta multigiocatore [gold]antica[/gold]} al mazzo.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Aggiungi {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|una carta multigiocatore [gold]antica[/gold]} al mazzo.",

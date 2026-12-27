@@ -40,6 +40,24 @@ public partial class Runner
         try {
         var characters = new CharacterModel[] { ModelDb.Character<Ironclad>(), ModelDb.Character<Silent>(), ModelDb.Character<Defect>(), ModelDb.Character<Necrobinder>(), ModelDb.Character<Regent>(), ModelDb.Character<Fool>() };
         var aces = new Type[] { typeof(ShieldWall), typeof(HeartAttack), typeof(TeamTimeWarp), typeof(DemesneExpansion), typeof(ChoicesChoices), typeof(GrandFestival) };
+        var events = ModelDb.CardPool<MegaCrit.Sts2.Core.Models.CardPools.EventCardPool>();
+        for (int i=0; i<characters.Length; i++)
+        {
+            var player = Player.CreateForNewRun(characters[i], UnlockState.all, 1);
+            var ally = Player.CreateForNewRun<Ironclad>(UnlockState.all, 2);
+            IRunState tomeRun = RunState.CreateForTest([player,ally],seed:"DUSTY");
+            var pool = characters[i].CardPool;
+            var ace = ModelDb.GetById<CardModel>(ModelDb.GetId(aces[i]));
+            Check(ace.Pool == pool && ace.VisualCardPool == pool, "Sleeve Ace lost character identity");
+            Check(events.AllCards.Contains(ace) && ModelDb.AllCards.Contains(ace), "Sleeve Ace missing from event pool or console");
+            Check(!pool.GetUnlockedCards(player.UnlockState,tomeRun.CardMultiplayerConstraint).Contains(ace), "Sleeve Ace in Dusty Tome pool");
+            var tome = (MegaCrit.Sts2.Core.Models.Relics.DustyTome)ModelDb.Relic<MegaCrit.Sts2.Core.Models.Relics.DustyTome>().ToMutable();
+            for(int roll=0;roll<32;roll++)
+            {
+                tome.SetupForPlayer(player);
+                Check(tome.AncientCard != null && tome.AncientCard != ace.Id, "Invalid Dusty Tome offer");
+            }
+        }
         var expected = new Type[] { typeof(CannonBall), typeof(SpitBall), typeof(Borb), typeof(DeathBall), typeof(StarBall), typeof(LolBall) };
         foreach(int count in new[]{2,3,4})
         for(int index=0;index<characters.Length;index++)

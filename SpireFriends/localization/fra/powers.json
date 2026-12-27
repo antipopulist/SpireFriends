@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Liés par Osty",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Quand le joueur qui vous a lié [gold]Invoque[/gold], vous invoquez autant que lui.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Quand le joueur qui vous a lié [gold]Invoque[/gold], vous invoquez autant que lui.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Imitation",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Chaque tour, ajoutez des copies Éthérées de cartes aléatoires piochées par vos alliés.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Imitation[/gold] [blue]{Amount}[/blue]\nChaque tour, ajoutez des copies Éthérées de cartes aléatoires piochées par vos alliés.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], les autres boules gagnent [blue]5[/blue] dégâts.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Fête de la boule",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Quand un joueur joue une Attaque [gold]« Ball »[/gold], les autres boules gagnent [blue]{Amount}[/blue] dégâts.",

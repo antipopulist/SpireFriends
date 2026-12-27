@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "鉤爪",
+  "SPIREFRIENDS-THE_CLAW.description": "[blue]{Damage}[/blue]ダメージを与える。バフを最大[blue]{Steal}[/blue]スタック奪う。獲得できない場合、代わりに[gold]トゲ[/gold]を[blue]{Steal}[/blue]得る。",
+  "SPIREFRIENDS-THE_CLAW.user": "自分",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "万能模倣ポーション",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "このターンに味方が引いたカードを1枚選ぶ。[gold]エセリアル[/gold]のコピーを手札に加える。このターンはコストなしで使用できる。",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "このターンに味方が引いたカードを1枚選ぶ。",
+  "SPIREFRIENDS-MIMIC_POTION.title": "模倣ポーション",
+  "SPIREFRIENDS-MIMIC_POTION.description": "この戦闘中、[gold]模倣[/gold][blue]2[/blue]を得る。",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "瓶入りボール",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "[gold]ボール[/gold]をプレイする。",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "パワーボール・カクテル",

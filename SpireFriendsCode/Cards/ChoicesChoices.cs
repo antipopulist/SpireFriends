@@ -3,17 +3,18 @@ using SpireFriends.SpireFriendsCode.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
 
 
 namespace SpireFriends.SpireFriendsCode.Cards;
 
-// Register with the Regent for the native console and visuals. Excluded from
-// normal rewards by CardContentEligibility. Granted by Sleeve Ace.
-[Pool(typeof(RegentCardPool))]
+// Sleeve Ace grants this event card. Keep it out of character draws such as Dusty Tome.
+[Pool(typeof(EventCardPool))]
 public sealed class ChoicesChoices : SpireFriendsCard
 {
     public ChoicesChoices() : base(0, CardType.Skill, CardRarity.Ancient, TargetType.Self, false) { }
+    public override CardPoolModel Pool => ModelDb.CardPool<RegentCardPool>();
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
     public override int CanonicalStarCost => 3;

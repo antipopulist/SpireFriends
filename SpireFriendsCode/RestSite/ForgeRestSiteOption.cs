@@ -17,8 +17,8 @@ namespace SpireFriends.SpireFriendsCode.RestSite;
 public sealed partial class ForgeRestSiteOption : CustomRestSiteOption
 {
     public override IEnumerable<string> AssetPaths => base.AssetPaths.Append(MegaCrit.Sts2.Core.Audio.Debug.TmpSfx.GetPath(MegaCrit.Sts2.Core.Audio.Debug.TmpSfx.cardSmith));
-    public override Task DoLocalPostSelectVfx(System.Threading.CancellationToken ct = default) => CampfireSounds.Smith(1, ct);
-    public override Task DoRemotePostSelectVfx() => CampfireSounds.Smith(1);
+    public override Task DoLocalPostSelectVfx(System.Threading.CancellationToken ct = default) => CampfireSounds.Forge(ct);
+    public override Task DoRemotePostSelectVfx() => CampfireSounds.Forge();
     public const string Id = "SPIREFRIENDS_FORGE";
     public override string OptionId => Id;
     public override string CustomIconPath => "res://SpireFriends/images/forge.tres";

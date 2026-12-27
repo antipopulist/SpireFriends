@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Dapatkan [blue]1[/blue] slot Ramuan. Setiap kali kamu menggunakan Ramuan pada diri sendiri, semua rekan tim juga menerima efeknya.",
+  "SPIREFRIENDS-MARTINI.flavor": "Satu gelas. Empat sedotan.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Goblin Jarahan (Stroberi)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Dapatkan dua kali lipat [gold]Emas[/gold] dari peti. Jika pemain lain memilih pusaka peti yang sama denganmu, kamu mendapat salinan sendiri tanpa memperebutkan pilihan mereka.\nGoblin Jarahan minta maaf karena terlambat. Dia membawa stroberi ini sebagai gantinya!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "Aku ambil separuh bagianku dari kedua tumpukan.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni Jarahan (Pir)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Peti berisi satu relik tambahan. Pilih [blue]2[/blue] relik berbeda. Pilihan pertamamu tidak diperebutkan dengan rekan tim.\nOni Jarahan minta maaf karena terlambat. Dia membawa pir ini sebagai gantinya!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Satu untukku dan satu untuk tanganku yang lain.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "As di Lengan",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Saat diambil, tambahkan {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|kartu multipemain [gold]Kuno[/gold]} ke Dek.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Tambahkan {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|kartu multipemain [gold]Kuno[/gold]} ke Dek.",

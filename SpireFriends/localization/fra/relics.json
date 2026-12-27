@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Gagnez [blue]1[/blue] emplacement de potion. Chaque fois que vous utilisez une potion sur vous, tous vos coéquipiers bénéficient aussi de son effet.",
+  "SPIREFRIENDS-MARTINI.flavor": "Un verre. Quatre pailles.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Gobelin du butin (Fraise)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Recevez deux fois plus d'[gold]Or[/gold] dans les coffres. Si d'autres joueurs choisissent la même relique du coffre que vous, vous recevez votre propre exemplaire sans leur disputer le leur.\nLe Gobelin du butin s’excuse de son retard. Il a apporté cette fraise pour se faire pardonner !",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "J’ai pris ma moitié sur les deux tas.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Oni du butin (Poire)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Les coffres contiennent une relique supplémentaire. Choisissez [blue]2[/blue] reliques différentes. Votre premier choix n'entre pas en concurrence avec celui de vos coéquipiers.\nL’Oni du butin s’excuse de son retard. Elle a apporté cette poire pour se faire pardonner !",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Une pour moi et une pour mon autre main.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "As dans la manche",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Lors du ramassage, ajoutez {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|une carte multijoueur [gold]antique[/gold]} à votre deck.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Ajoutez {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|une carte multijoueur [gold]antique[/gold]} à votre deck.",

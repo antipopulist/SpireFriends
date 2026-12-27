@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "奥斯提之绊",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "每当与你建立羁绊的玩家[gold]召唤[/gold]时，你也[gold]召唤[/gold]相同的数值。",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "每当与你建立羁绊的玩家[gold]召唤[/gold]时，你也[gold]召唤[/gold]相同的数值。",
+  "SPIREFRIENDS-MIMIC_POWER.title": "模仿",
+  "SPIREFRIENDS-MIMIC_POWER.description": "每回合随机选择队友抽到的牌，将其虚无复制加入手牌。",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]模仿[/gold][blue]{Amount}[/blue]\n每回合随机选择队友抽到的牌，将其虚无复制加入手牌。",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "每当有人打出[gold]“Ball”[/gold]攻击牌，其他球牌的伤害增加[blue]5[/blue]。",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "魔球派对",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "每当有人打出[gold]“Ball”[/gold]攻击牌，其他球牌的伤害增加[blue]{Amount}[/blue]。",

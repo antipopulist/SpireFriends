@@ -21,6 +21,13 @@ internal static class TeamPowerIcons
         Containers.Add(creature, new WeakReference<NPowerContainer>(__instance));
     }
 
+    internal static NPower? FindIcon(PowerModel power)
+    {
+        if (!Containers.TryGetValue(power.Owner, out var weak) || !weak.TryGetTarget(out var container)
+            || !GodotObject.IsInstanceValid(container)) return null;
+        return Nodes(container).FirstOrDefault(n => GodotObject.IsInstanceValid(n) && n.IsVisibleInTree() && n.Model == power);
+    }
+
     internal static void EnsureIcon(PowerModel power)
     {
         // Native containers only create icons for newly applied powers. A hidden

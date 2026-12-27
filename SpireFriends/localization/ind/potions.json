@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "Cakar",
+  "SPIREFRIENDS-THE_CLAW.description": "Berikan [blue]{Damage}[/blue] kerusakan. Curi hingga [blue]{Steal}[/blue] tumpuk buff. Jika tidak kompatibel, dapatkan [blue]{Steal}[/blue] [gold]Duri[/gold] sebagai gantinya.",
+  "SPIREFRIENDS-THE_CLAW.user": "Kamu",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Ramuan Peniru Segala",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Pilih kartu yang ditarik sekutu pada giliran ini. Tambahkan salinan [gold]Ethereal[/gold] ke tanganmu. Kartu itu gratis dimainkan pada giliran ini.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Pilih kartu yang ditarik sekutu pada giliran ini.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Ramuan Peniru",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Dapatkan [gold]Tiru[/gold] [blue]2[/blue] hingga akhir pertempuran.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Bola dalam Stoples",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Mainkan [gold]Bola[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Koktail Powerball",

@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Ikatan Osty",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Setiap kali pemain yang mengikatmu [gold]Memanggil[/gold], kamu juga memanggil sebanyak itu.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Setiap kali pemain yang mengikatmu [gold]Memanggil[/gold], kamu juga memanggil sebanyak itu.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Tiru",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Tiap giliran, tambahkan salinan Ethereal dari kartu acak yang ditarik rekanmu.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Tiru[/gold] [blue]{Amount}[/blue]\nTiap giliran, tambahkan salinan Ethereal dari kartu acak yang ditarik rekanmu.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], Bola lainnya mendapat [blue]5[/blue] damage.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Pesta Bola",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Saat siapa pun memainkan Attack [gold]“Ball”[/gold], Bola lainnya mendapat [blue]{Amount}[/blue] damage.",

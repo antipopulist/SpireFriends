@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "[blue]1[/blue] İksir yuvası kazan. Kendine İksir kullandığında tüm takım arkadaşların da etkisinden yararlanır.",
+  "SPIREFRIENDS-MARTINI.flavor": "Bir bardak. Dört pipet.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Ganimet Goblini (Çilek)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Sandıklardan iki kat [gold]Altın[/gold] kazan. Başkaları sandıktan seninle aynı kalıntıyı seçerse, onlarla yarışmadan kendi kopyanı alırsın.\nGanimet Goblini geç kaldığı için özür diliyor. Telafi etmek için bu çileği getirdi!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "İki yığından da kendi yarımı aldım.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Ganimet Onisi (Armut)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Sandıklar fazladan bir yadigâr içerir. [blue]2[/blue] farklı yadigâr seç. İlk seçimin takım arkadaşlarınla rekabete girmez.\nGanimet Onisi geç kaldığı için özür diliyor. Telafi etmek için bu armudu getirdi!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "Biri bana, biri diğer elime.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Koldaki As",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Aldığında Destene {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]Kadim[/gold] bir çok oyunculu kartı} ekle.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Destene {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|[gold]Kadim[/gold] bir çok oyunculu kartı} ekle.",

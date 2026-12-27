@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "Martini",
+  "SPIREFRIENDS-MARTINI.description": "Gain [blue]1[/blue] Potion slot. Whenever you use a Potion on yourself, all your teammates also receive its effect.",
+  "SPIREFRIENDS-MARTINI.flavor": "One glass. Four straws.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "Loot Goblin (Strawberry)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "Gain double [gold]Gold[/gold] from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.\nLoot Goblin apologizes that he couldn't arrive sooner. He brought this strawberry to make up for it!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "I took my half from both piles.",
+  "SPIREFRIENDS-PEAR_ONI.title": "Loot Oni (Pear)",
+  "SPIREFRIENDS-PEAR_ONI.description": "Chests contain an additional relic. Choose [blue]2[/blue] different relics. Your first choice does not contest your teammates.\nLoot Oni apologizes that she couldn't arrive sooner. She brought this pear to make up for it!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "One for me and one for my other hand.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "Sleeve Ace",
   "SPIREFRIENDS-SLEEVE_ACE.description": "Upon pickup, add {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|an [gold]Ancient[/gold] multiplayer card} to your Deck.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "Add {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|an [gold]Ancient[/gold] multiplayer card} to your Deck.",

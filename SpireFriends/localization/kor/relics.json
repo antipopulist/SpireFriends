@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "마티니",
+  "SPIREFRIENDS-MARTINI.description": "포션 슬롯을 [blue]1[/blue]개 얻습니다. 자신에게 포션을 사용할 때마다 모든 팀원도 그 효과를 받습니다.",
+  "SPIREFRIENDS-MARTINI.flavor": "잔은 하나. 빨대는 네 개.",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "전리품 고블린 (딸기)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "상자에서 얻는 [gold]골드[/gold]가 2배가 됩니다. 다른 플레이어가 같은 상자 유물을 선택하면, 그들과 경쟁하지 않고 자신의 복사본을 얻습니다.\n전리품 고블린이 늦어서 미안하다며 사과의 뜻으로 딸기를 가져왔습니다!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "두 더미에서 내 몫인 절반씩 챙겼어.",
+  "SPIREFRIENDS-PEAR_ONI.title": "전리품 오니 (배)",
+  "SPIREFRIENDS-PEAR_ONI.description": "상자에 유물이 하나 더 들어 있습니다. 서로 다른 유물을 [blue]2[/blue]개 선택합니다. 첫 번째 선택은 팀원과 경쟁하지 않습니다.\n전리품 오니가 늦어서 미안하다며 사과의 뜻으로 배를 가져왔습니다!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "하나는 내 거, 하나는 내 다른 손 거.",
   "SPIREFRIENDS-SLEEVE_ACE.title": "소매 속 에이스",
   "SPIREFRIENDS-SLEEVE_ACE.description": "획득 시 덱에 {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold] 카드 1장|[gold]고대[/gold] 멀티플레이 카드 1장}을 추가합니다.",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "덱에 {AncientCard.StringValue:cond:[gold]{AncientCard}[/gold] 카드 1장|[gold]고대[/gold] 멀티플레이 카드 1장}을 추가합니다.",

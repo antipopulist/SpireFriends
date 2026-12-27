@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "オスティの絆",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "絆を結んだ相手が[gold]召喚[/gold]するたび、自分も同じ量を[gold]召喚[/gold]する。",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "絆を結んだ相手が[gold]召喚[/gold]するたび、自分も同じ量を[gold]召喚[/gold]する。",
+  "SPIREFRIENDS-MIMIC_POWER.title": "模倣",
+  "SPIREFRIENDS-MIMIC_POWER.description": "毎ターン、味方が引いたカードをランダムに選び、エセリアルのコピーを手札に加える。",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]模倣[/gold][blue]{Amount}[/blue]\n毎ターン、味方が引いたカードをランダムに選び、エセリアルのコピーを手札に加える。",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、他のボールのダメージが[blue]5[/blue]増える。",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "ボールパーティー",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "誰かが[gold]「Ball」[/gold]アタックをプレイするたび、他のボールのダメージが[blue]{Amount}[/blue]増える。",

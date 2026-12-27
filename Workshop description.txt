@@ -5,13 +5,13 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
 [h2]Relics[/h2]
 [list]
 [*][b]Friendly Frog — Uncommon[/b]
-Every other combat, your card rewards contain an additional multiplayer card, which can be colorless.
+Every other combat, get an extra multiplayer card choice, possibly colorless.
 [*][b]Tentlet — Uncommon[/b]
 Mend is now a free action at campfires.
 [*][b]Loot Goblin — Common[/b]
-Gain double Gold from chests. When others choose the same chest relic as you, gain your own copy without contesting their choice.
+Gain double Gold from chests. Take an uncontested copy of your chest pick. If acquired at or after the final chest, becomes Strawberry Goblin (+7 Max HP).
 [*][b]Loot Oni — Uncommon[/b]
-Chests contain an additional relic. Choose 2 different relics. Your first choice is uncontested. With Loot Goblin, both choices are uncontested.
+Chests contain an additional relic. Choose 2 different relics. Your first choice is uncontested. With Loot Goblin, both choices are uncontested. If acquired at or after the final chest, becomes Pear Oni (+10 Max HP).
 [*][b]Klink Hammer — Common[/b]
 You can Forge at campfires to Upgrade a teammate's card. Your first 2 uses are free, once per campfire.
 [*][b]Smith's Mallet — Uncommon[/b]
@@ -37,7 +37,9 @@ Transform all Strikes into your character's Ball card.
 [*][b]Package Enhancement — Ancient (Orobas)[/b]
 Transform 2 cards into random Ball Powers.
 [*][b]Sleeve Ace — Ancient (Orobas)[/b]
-Add your character's Ancient multiplayer card to your deck. Only the six standard characters can receive this relic.
+Add your character's Ancient multiplayer card to your deck. Standard characters only.
+[*][b]Martini — Uncommon[/b]
+Gain a potion slot. Potions you use on yourself also affect your teammates.
 [/list]
 
 [h2]Cards[/h2]
@@ -55,7 +57,7 @@ Create The Ball(+). Exhaust a random Attack from your hand and add its damage to
 [*][b]Spit Ball — Uncommon Silent Attack | 1 Energy[/b]
 Apply 5 Poison. Increase this card's Poison by 5(10) this combat and shuffle it into a random teammate's draw pile.
 [*][b]Star Ball — Uncommon Regent Attack | 1 Energy + X Stars[/b]
-Starts at 5 damage and gains 5(10) damage per play. Stars spent add 2X damage and X scaling this combat. At the start of your next turn, regain half the Stars spent, rounded down. After playing, shuffle it into a random teammate's draw pile.
+Deal 5 + 2X damage. Gain 5(10) + X damage per play. Pass to a random ally's draw pile. Recover half the Stars next turn, rounded down.
 [*][b]Death Ball — Uncommon Necrobinder Attack | 1 Energy[/b]
 Apply 15 Doom. Increase this card's Doom by 15(20) this combat and shuffle it into a random teammate's draw pile.
 [*][b]Borb (Ball Orb) — Uncommon Defect Skill | 1 Energy[/b]
@@ -65,6 +67,20 @@ Ball Orb accumulates 2 charge at the end of each turn, increased by Focus. On ev
 Deal 5 damage. Increase this card's damage by 5(10) this combat and shuffle it into a random teammate's draw pile. Add Joy to that teammate's hand.
 [*][b]Team Medic — Uncommon Colorless Skill | 0 Energy[/b]
 Heal another player for 6(8) HP. Exhaust.
+[*][b]Minor Team Buff — Uncommon Colorless Power | 1 Energy[/b]
+Everyone gains 1 Strength, Dexterity and Focus. Upgrades to Innate.
+[*][b]Lead by Example — Rare Colorless Skill | 1 Energy[/b]
+A teammate also plays your next 2(3) Powers. Exhaust.
+[*][b]Sleight of Hand — Rare Colorless Attack | 2 Energy[/b]
+Steal up to 2(3) stacks of a buff for a teammate. Deal 10 damage. Exhaust.
+[*][b]Evasion Tank — Rare Silent Power | 2 Energy[/b]
+Gain 2(3) Dexterity. Attacks deal 50% more damage to you and 50% less to allies.
+[*][b]Ostybound — Uncommon Necrobinder Power | 1 Energy[/b]
+Whenever you Summon, a chosen teammate Summons the same amount. Upgrades to Innate.
+[*][b]Greater Reflect — Uncommon Regent Skill | 2 Energy + 4 Stars[/b]
+Everyone gains 15(20) Block and Reflect for 1 turn.
+[*][b]Trash Compactor — Uncommon Defect Skill | 1(0) Energy[/b]
+Exhaust Statuses and Curses except Frantic Escape from a teammate's hand, draw and discard piles. Add that many Dazed to your discard pile.
 [/list]
 
 [h2]Ancient Cards[/h2]
@@ -90,18 +106,26 @@ Add Joy to each player's hand and discard pile. All players gain Festival, which
 Play The Ball.
 [*][b]Powerball Cocktail — Uncommon[/b]
 Choose 1 of 3 Ball Powers to add to your hand. It costs 0 this turn.
+[*][b]Mimic Potion — Uncommon[/b]
+Gain Mimic 2 for the rest of combat.
+[*][b]Omnimimic Potion — Uncommon[/b]
+Choose a card an ally drew this turn. Gain an Ethereal copy, free this turn.
+[*][b]The Claw — Rare[/b]
+Deal 10 damage. Steal up to 3 stacks of a buff for yourself.
 [/list]
+
+Sleight of Hand and The Claw grant Thorns for incompatible buffs. Protected mechanics cannot be stolen.
 
 [h2]Events[/h2]
 [list]
 [*][b]Bloody Ball Mall — Any act[/b]
-Trade a random card for The Ball, or pay 8 HP and trade a random card for your character's upgraded Ball card. If no variant is available, get The Ball+ instead. Pay HP to reroll the requested cards, or reject their Faustian bargain.
+Trade a random card for The Ball. Add 8 HP to the price for your upgraded class Ball (or The Ball+). Reroll for HP or walk away.
 [*][b]Relic Potluck — Acts 2 and 3[/b]
-Everyone contributes a relic, then chooses from the pool with normal chest contests. Contributing a one-off or charged relic costs 14 HP and renews its effects for the recipient. Ancient and wax relics cannot be contributed.
+Trade one relic each using chest rules. Offering a one-off or charged relic costs 14 HP and refreshes it. No Ancient or wax relics.
 [/list]
 
 [h2]Host Settings[/h2]
-The host can toggle individual cards, relics, potions, and events for new runs. Sleeve Ace controls access to all six Ancient cards. Disabled content is removed from future offers. Items already owned and cards required by other effects are preserved.
+Hosts can toggle content for new runs. Sleeve Ace controls all six Ancient cards. Toggles affect future offers. Owned items and required cards still work.
 
 Supports all game languages. Some newer content currently uses English fallback.
 

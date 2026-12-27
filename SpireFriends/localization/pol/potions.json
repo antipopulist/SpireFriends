@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "Szpon",
+  "SPIREFRIENDS-THE_CLAW.description": "Zadaj [blue]{Damage}[/blue] pkt. obrażeń. Ukradnij do [blue]{Steal}[/blue] poziomów wzmocnienia. Jeśli jest niezgodne, zamiast tego zyskaj [blue]{Steal}[/blue] pkt. [gold]Cierni[/gold].",
+  "SPIREFRIENDS-THE_CLAW.user": "Ty",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Mikstura wszechnaśladownictwa",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Wybierz kartę dobraną przez sojusznika w tej turze. Dodaj jej [gold]eteryczną[/gold] kopię do ręki. W tej turze możesz ją zagrać za darmo.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Wybierz kartę dobraną przez sojusznika w tej turze.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Mikstura naśladowania",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Zyskaj [gold]Naśladowanie[/gold] [blue]2[/blue] do końca walki.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Piłka w słoiku",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Zagraj [gold]Piłkę[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Koktajl Powerball",

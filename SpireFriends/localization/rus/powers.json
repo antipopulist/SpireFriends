@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Связь с Ости",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Когда связавший вас игрок совершает [gold]Призыв[/gold], вы совершаете такой же [gold]Призыв[/gold].",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Когда связавший вас игрок совершает [gold]Призыв[/gold], вы совершаете такой же [gold]Призыв[/gold].",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Подражание",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Каждый ход добавляйте Бесплотные копии случайных карт, взятых союзниками.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Подражание[/gold] [blue]{Amount}[/blue]\nКаждый ход добавляйте Бесплотные копии случайных карт, взятых союзниками.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], другие мячи получают [blue]5[/blue] урона.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Вечеринка с мячом",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Когда кто-либо играет Атаку [gold]«Ball»[/gold], другие мячи получают [blue]{Amount}[/blue] урона.",

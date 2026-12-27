@@ -31,8 +31,8 @@ public partial class Runner
             Player.CreateForNewRun<Silent>(UnlockState.all, 2)], modifiers: modifiers, seed: "CONTENTCONFIG");
         try
         {
-            Check(toggles.Length == 32, "Missing content config toggles");
-            var contentTypes = config.Assembly.GetTypes().Where(t => !t.IsAbstract && t != typeof(TeamTimeWarp) && t != typeof(ShieldWall) && t != typeof(HeartAttack) && t != typeof(ChoicesChoices) && t != typeof(DemesneExpansion) && t != typeof(GrandFestival) &&
+            Check(toggles.Length == 43, "Missing content config toggles");
+            var contentTypes = config.Assembly.GetTypes().Where(t => !t.IsAbstract && t != typeof(StrawberryGoblin) && t != typeof(PearOni) && t != typeof(TeamTimeWarp) && t != typeof(ShieldWall) && t != typeof(HeartAttack) && t != typeof(ChoicesChoices) && t != typeof(DemesneExpansion) && t != typeof(GrandFestival) &&
                 (typeof(SpireFriendsCard).IsAssignableFrom(t) || typeof(SpireFriendsRelic).IsAssignableFrom(t) ||
                  typeof(SpireFriendsPotion).IsAssignableFrom(t) || (typeof(EventModel).IsAssignableFrom(t)))).ToArray();
             Check(contentTypes.Length == toggles.Length && contentTypes.All(t => toggles.Any(p => p.Name == t.Name)),
@@ -45,9 +45,20 @@ public partial class Runner
             var onRun = Run(host);
             var offRun = Run(allOff);
             Check(Allowed(ModelDb.Card<BallParty>(), onRun), "Changing preferences changed an existing run");
+            Check(!ModelDb.Card<GreaterReflect>().IsAllowedInRun(offRun), "Disabled Greater Reflect still eligible");
+            Check(!ModelDb.Card<LeadByExample>().IsAllowedInRun(offRun), "Disabled Lead by Example still eligible");
+            Check(!ModelDb.Card<TrashCompactor>().IsAllowedInRun(offRun), "Disabled Trash Compactor still eligible");
+            Check(!ModelDb.Card<SleightOfHand>().IsAllowedInRun(offRun), "Disabled Sleight of Hand still eligible");
+            Check(!ModelDb.Card<Ostybound>().IsAllowedInRun(offRun), "Disabled Ostybound still eligible");
+            Check(!ModelDb.Card<EvasionTank>().IsAllowedInRun(offRun), "Disabled Evasion Tank still eligible");
+            Check(!ModelDb.Card<MinorTeamBuff>().IsAllowedInRun(offRun), "Disabled Minor Team Buff still eligible");
             Check(!ModelDb.Card<BallParty>().IsAllowedInRun(offRun), "Disabled card still eligible");
+            Check(!ModelDb.Relic<Martini>().IsAllowed(offRun), "Disabled Martini still eligible");
             Check(!ModelDb.Relic<LootOni>().IsAllowed(offRun), "Disabled relic still eligible");
             Check(!ModelDb.Event<BloodyBallMall>().IsAllowed(offRun), "Disabled event still eligible");
+            Check(!Allowed(ModelDb.Potion<OmnimimicPotion>(), offRun), "Disabled Omnimimic Potion still eligible");
+            Check(!Allowed(ModelDb.Potion<TheClaw>(), offRun), "Disabled Claw still eligible");
+            Check(!Allowed(ModelDb.Potion<MimicPotion>(), offRun), "Disabled Mimic Potion still eligible");
             Check(!Allowed(ModelDb.Potion<BallInAJar>(), offRun), "Disabled potion still eligible");
             Check(ModelDb.Card<TheBall>().IsAllowedInRun(offRun), "Vanilla Ball disabled by mod config");
             Check(Allowed(ModelDb.Card<BallParty>(), Run([])), "Pre-existing saves should remain all-on");
@@ -83,7 +94,7 @@ public partial class Runner
                 foreach(var other in contentTypes.Where(t => t != type))
                     Check((bool)typedEnabled.Invoke(null,[other,run])!, "Toggle affected a different model");
             }
-            Godot.GD.Print("PASS: 32 content toggles, immutable host policy, network/save snapshot, old-save defaults, eligibility and empty Power pools.");
+            Godot.GD.Print("PASS: 42 content toggles, immutable host policy, network/save snapshot, old-save defaults, eligibility and empty Power pools.");
         }
         finally { for(int i=0;i<toggles.Length;i++) toggles[i].SetValue(null,originals[i]); }
     }

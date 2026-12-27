@@ -22,6 +22,8 @@ internal static class ContentSettings
     internal static bool Enabled(AbstractModel model, IRunState? run) => Enabled(model.GetType(), run);
     internal static bool Enabled(Type type, IRunState? run)
     {
+        if (type == typeof(StrawberryGoblin)) type = typeof(LootGoblin);
+        if (type == typeof(PearOni)) type = typeof(LootOni);
         if (type.Assembly != typeof(SpireFriendsContentSettings).Assembly) return true;
         var snapshot = run?.Modifiers.OfType<SpireFriendsContentSettings>().FirstOrDefault();
         // Pre-existing saves have no snapshot: preserve their original all-on behavior.

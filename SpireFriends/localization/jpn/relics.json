@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "マティーニ",
+  "SPIREFRIENDS-MARTINI.description": "ポーションスロットを[blue]1[/blue]つ得る。自分にポーションを使うたび、味方全員もその効果を得る。",
+  "SPIREFRIENDS-MARTINI.flavor": "グラスは1つ。ストローは4本。",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "お宝ゴブリン (イチゴ)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "宝箱から得る[gold]ゴールド[/gold]が2倍になる。他のプレイヤーと同じ宝箱のレリックを選んだ場合、争奪戦に参加せず、自分用のコピーを獲得する。\nお宝ゴブリンは遅れてごめんと、お詫びにイチゴを持ってきた！",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "両方の山から自分の取り分の半分をもらったよ。",
+  "SPIREFRIENDS-PEAR_ONI.title": "お宝の鬼 (ナシ)",
+  "SPIREFRIENDS-PEAR_ONI.description": "宝箱にレリックが1個追加される。異なるレリックを[blue]2[/blue]個選べる。最初の選択は仲間との取り合いにならない。\nお宝の鬼は遅れてごめんと、お詫びにナシを持ってきた！",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "片手にひとつ。両方とも私の手。",
   "SPIREFRIENDS-SLEEVE_ACE.title": "袖のエース",
   "SPIREFRIENDS-SLEEVE_ACE.description": "入手時、デッキに{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|マルチプレイ用の[gold]古代[/gold]カード}を加える。",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "デッキに{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|マルチプレイ用の[gold]古代[/gold]カード}を加える。",

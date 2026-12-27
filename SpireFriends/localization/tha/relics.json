@@ -1,4 +1,13 @@
 {
+  "SPIREFRIENDS-MARTINI.title": "มาร์ตินี",
+  "SPIREFRIENDS-MARTINI.description": "ได้รับช่องยาปรุงเพิ่ม [blue]1[/blue] ช่อง เมื่อใดก็ตามที่ใช้ยาปรุงกับตัวเอง เพื่อนร่วมทีมทุกคนจะได้รับผลของยาด้วย",
+  "SPIREFRIENDS-MARTINI.flavor": "หนึ่งแก้ว สี่หลอด",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.title": "ก็อบลินนักตุน (สตรอว์เบอร์รี)",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.description": "ได้รับ[gold]ทอง[/gold]จากหีบเป็นสองเท่า เมื่อผู้เล่นอื่นเลือกเครื่องรางชิ้นเดียวกับคุณจากหีบ คุณจะได้รับสำเนาของตัวเองโดยไม่ต้องแย่งชิงกับพวกเขา\nก็อบลินนักตุนขอโทษที่มาช้า เขาเอาสตรอว์เบอร์รีลูกนี้มาฝากแทนคำขอโทษ!",
+  "SPIREFRIENDS-STRAWBERRY_GOBLIN.flavor": "ฉันเอาส่วนของฉันมาครึ่งหนึ่งจากทั้งสองกองเลย",
+  "SPIREFRIENDS-PEAR_ONI.title": "โอนิสมบัติ (ลูกแพร์)",
+  "SPIREFRIENDS-PEAR_ONI.description": "หีบมีวัตถุโบราณเพิ่มอีกหนึ่งชิ้น เลือกวัตถุโบราณต่างกัน [blue]2[/blue] ชิ้น ตัวเลือกแรกของคุณจะไม่แย่งกับเพื่อนร่วมทีม\nโอนิสมบัติขอโทษที่มาช้า เธอเอาลูกแพร์ลูกนี้มาฝากแทนคำขอโทษ!",
+  "SPIREFRIENDS-PEAR_ONI.flavor": "ชิ้นหนึ่งของฉัน อีกชิ้นของมืออีกข้างของฉัน",
   "SPIREFRIENDS-SLEEVE_ACE.title": "ไพ่เอซในแขนเสื้อ",
   "SPIREFRIENDS-SLEEVE_ACE.description": "เมื่อได้รับ เพิ่ม{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|การ์ดผู้เล่นหลายคนระดับ[gold]โบราณ[/gold]}ลงในกองการ์ด",
   "SPIREFRIENDS-SLEEVE_ACE.eventDescription": "เพิ่ม{AncientCard.StringValue:cond:[gold]{AncientCard}[/gold]|การ์ดผู้เล่นหลายคนระดับ[gold]โบราณ[/gold]}ลงในกองการ์ด",

@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "An Osty gebunden",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Wenn der verbundene Spieler [gold]beschwört[/gold], beschwörst du genauso viel.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Wenn der verbundene Spieler [gold]beschwört[/gold], beschwörst du genauso viel.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Nachahmen",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Erhalte jeden Zug Ätherische Kopien zufälliger Karten, die deine Verbündeten gezogen haben.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Nachahmen[/gold] [blue]{Amount}[/blue]\nErhalte jeden Zug Ätherische Kopien zufälliger Karten, die deine Verbündeten gezogen haben.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhalten andere Bälle [blue]5[/blue] Schaden dazu.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Ballparty",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Wenn jemand einen [gold]„Ball“[/gold]-Angriff spielt, erhalten andere Bälle [blue]{Amount}[/blue] Schaden dazu.",

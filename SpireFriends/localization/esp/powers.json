@@ -1,4 +1,10 @@
 {
+  "SPIREFRIENDS-OSTYBOUND_POWER.title": "Vínculo con Osty",
+  "SPIREFRIENDS-OSTYBOUND_POWER.description": "Cuando el aliado que te vinculó [gold]invoca[/gold], invocas la misma cantidad.",
+  "SPIREFRIENDS-OSTYBOUND_POWER.smartDescription": "Cuando el aliado que te vinculó [gold]invoca[/gold], invocas la misma cantidad.",
+  "SPIREFRIENDS-MIMIC_POWER.title": "Imitar",
+  "SPIREFRIENDS-MIMIC_POWER.description": "Cada turno, añade copias Etéreas de cartas al azar que hayan robado tus aliados.",
+  "SPIREFRIENDS-MIMIC_POWER.smartDescription": "[gold]Imitar[/gold] [blue]{Amount}[/blue]\nCada turno, añade copias Etéreas de cartas al azar que hayan robado tus aliados.",
   "SPIREFRIENDS-BALL_PARTY_POWER.description": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], las otras bolas ganan [blue]5[/blue] de daño.",
   "SPIREFRIENDS-BALL_PARTY_POWER.title": "Fiesta de balones",
   "SPIREFRIENDS-BALL_PARTY_POWER.smartDescription": "Cuando alguien juega un Ataque [gold]«Ball»[/gold], las otras bolas ganan [blue]{Amount}[/blue] de daño.",

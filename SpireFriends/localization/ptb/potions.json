@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "A Garra",
+  "SPIREFRIENDS-THE_CLAW.description": "Cause [blue]{Damage}[/blue] de dano. Roube até [blue]{Steal}[/blue] acúmulos de um efeito positivo. Se for incompatível, ganhe [blue]{Steal}[/blue] [gold]Espinhos[/gold] em vez disso.",
+  "SPIREFRIENDS-THE_CLAW.user": "Você",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Poção de Imitação Total",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Escolha uma carta que um aliado comprou neste turno. Adicione uma cópia [gold]Etérea[/gold] à sua mão. Ela é grátis neste turno.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Escolha uma carta que um aliado comprou neste turno.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Poção de Imitação",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Ganhe [gold]Imitar[/gold] [blue]2[/blue] pelo resto do combate.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Bola no Pote",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "Jogue [gold]A Bola[/gold].",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Coquetel Powerball",

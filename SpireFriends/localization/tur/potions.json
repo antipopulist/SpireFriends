@@ -1,4 +1,12 @@
 {
+  "SPIREFRIENDS-THE_CLAW.title": "Pençe",
+  "SPIREFRIENDS-THE_CLAW.description": "[blue]{Damage}[/blue] hasar ver. Bir güçlendirmeden en fazla [blue]{Steal}[/blue] yük çal. Uyumsuzsa onun yerine [blue]{Steal}[/blue] [gold]Diken[/gold] kazan.",
+  "SPIREFRIENDS-THE_CLAW.user": "Sen",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.title": "Tam Taklit İksiri",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.description": "Bir takım arkadaşının bu tur çektiği bir kartı seç. Kartın [gold]Geçici[/gold] bir kopyasını eline ekle. Bu tur ücretsiz oynanır.",
+  "SPIREFRIENDS-OMNIMIMIC_POTION.selectionScreenPrompt": "Bir takım arkadaşının bu tur çektiği bir kartı seç.",
+  "SPIREFRIENDS-MIMIC_POTION.title": "Taklit İksiri",
+  "SPIREFRIENDS-MIMIC_POTION.description": "Savaşın sonuna kadar [gold]Taklit[/gold] [blue]2[/blue] kazan.",
   "SPIREFRIENDS-BALL_IN_A_JAR.title": "Kavanozda Top",
   "SPIREFRIENDS-BALL_IN_A_JAR.description": "[gold]Top[/gold] oyna.",
   "SPIREFRIENDS-POWERBALL_COCKTAIL.title": "Powerball Kokteyli",
