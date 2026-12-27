@@ -46,9 +46,8 @@ public partial class Runner
                 var splits = players.Select(p => Apply<SplitMyBallsPower>(p, 2)).ToList();
                 var diets = players.Select(p => Apply<BallStimulationPower>(p, 1)).ToList();
                 var steels = players.Select(p => Apply<BallsOfSteelPower>(p, 1)).ToList();
-                foreach (var d in diets) AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(d, null);
                 var native = combat.CreateCard<TheBall>(players[1]);
-                decimal expectedDamage = 5, growth = upgraded ? 10 : 5;
+                decimal expectedDamage = 5, growth = upgraded ? 5 : 3;
                 var ctx = new ThrowingPlayerChoiceContext();
                 for (int turn = 0; turn < 3; turn++)
                 {
@@ -74,7 +73,7 @@ public partial class Runner
                     StimulationDraws.Clear(); StimulationEnergy.Clear(); SteelBlocks.Clear();
                     foreach (var d in diets) d.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
                     foreach (var s in steels) s.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, 1m) && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, 1m), "LOL Ball Diet");
+                    Check(StimulationDraws.Count == 0 && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, 1m), "LOL Ball Diet");
                     Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Round(StarAttackDamage / 5m, 0, MidpointRounding.AwayFromZero)), "LOL Ball Steel");
                     var copies = splits.SelectMany(p => (IReadOnlyList<CardModel>)AccessTools.Method(typeof(SplitMyBallsPower), "CreateCopies").Invoke(p, [play])!).ToList();
                     Check(copies.Count == 2 && copies.All(c => c is LolBall && c.Owner != actor && c.IsUpgraded == upgraded && c.DynamicVars.Damage.BaseValue == expectedDamage), "LOL Ball Split copies");
@@ -84,7 +83,7 @@ public partial class Runner
                     ball.RemoveFromCurrentPile(silent: true); ball.GiveToAnotherPlayer(location.player); location.player.PlayerCombatState!.Hand.AddInternal(ball);
                 }
                 Check(native.DynamicVars.Damage.BaseValue == 25, "LOL Ball did not trigger Party on native Balls");
-                if (upgraded) { ball.DowngradeInternal(); Check(ball.DynamicVars.Damage.BaseValue == expectedDamage && ball.DynamicVars["Increase"].BaseValue == 5, "LOL Ball downgrade loses earned damage"); }
+                if (upgraded) { ball.DowngradeInternal(); Check(ball.DynamicVars.Damage.BaseValue == expectedDamage && ball.DynamicVars["Increase"].BaseValue == 3, "LOL Ball downgrade loses earned damage"); }
                 foreach (var p in players.Where(p => p != ball.Owner)) p.Creature.SetCurrentHpInternal(0);
                 var fallback = (CardLocation)AccessTools.Method(typeof(LolBall), "GetResultLocationForCardPlay").Invoke(ball, null)!;
                 Check(fallback.player == ball.Owner && fallback.pileType == PileType.Discard && AccessTools.Field(typeof(LolBall), "_passRecipient").GetValue(ball) == null, "LOL Ball no-alive-teammate fallback");

@@ -54,7 +54,7 @@ public partial class Runner
                 Check(spit.Type == CardType.Attack && spit.Rarity == CardRarity.Uncommon && spit.EnergyCost.GetResolved() == 1, "Death Ball stats");
                 Check(spit.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Death Ball multiplayer-only");
                 Check(typeof(DeathBall).GetCustomAttributes(false).Any(a => a.GetType().Name.Contains("Pool")), "Death Ball pool registration");
-                Check(spit.DynamicVars.Doom.BaseValue == 15 && spit.DynamicVars["Increase"].BaseValue == (upgrade ? 20 : 15), "Death Ball starting Doom/upgrade");
+                Check(spit.DynamicVars.Doom.BaseValue == 10 && spit.DynamicVars["Increase"].BaseValue == (upgrade ? 15 : 10), "Death Ball starting Doom/upgrade");
                 T Apply<T>(Player p, int amount) where T : PowerModel
                 {
                     var power = (T)ModelDb.Power<T>().ToMutable(); power.ApplyInternal(p.Creature, amount, silent: true); return power;
@@ -63,7 +63,6 @@ public partial class Runner
                 var splits = players.Select(p => Apply<SplitMyBallsPower>(p, stacks)).ToList();
                 var diets = players.Select(p => Apply<BallStimulationPower>(p, stacks)).ToList();
                 var steels = players.Select(p => Apply<BallsOfSteelPower>(p, stacks)).ToList();
-                foreach (var d in diets) AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(d, null);
                 foreach (var s in steels) AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(s, null);
                 var native = combat.CreateCard<TheBall>(players[1]);
                 var ctx = new ThrowingPlayerChoiceContext();
@@ -83,12 +82,12 @@ public partial class Runner
                     ((Task)AccessTools.Method(typeof(DeathBall), "OnPlay").Invoke(spit, [ctx, play])!).GetAwaiter().GetResult();
                     Check(DeathDooms.Count == 1 && DeathDooms[0] == (target, before), $"Death Ball applies pre-growth Doom to target: calls={DeathDooms.Count}, expected={before}, actual={string.Join(",", DeathDooms.Select(x => x.Amount))}");
                     foreach (var p in parties) p.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(spit.DynamicVars.Doom.BaseValue == before + (upgrade ? 20 : 15), "Played Death Ball must only get its own growth");
+                    Check(spit.DynamicVars.Doom.BaseValue == before + (upgrade ? 15 : 10), "Played Death Ball must only get its own growth");
                     Check(native.DynamicVars.Damage.BaseValue == 10 + (turn + 1) * 5 * stacks, "Death Ball did not grow native Balls");
                     foreach (var d in diets) d.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
                     foreach (var s in steels) s.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, 1m) && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)stacks), "Death Ball Diet actor reward");
-                    Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Floor(before / 5 + 0.5m) * stacks + 5), "Death Ball Steel pre-growth Doom block");
+                    Check(StimulationDraws.Count == 0 && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)stacks), "Death Ball Diet actor reward");
+                    Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Floor(before / 5 + 0.5m) * stacks + 3), "Death Ball Steel pre-growth Doom block");
                     var copies = splits.SelectMany(p => (IReadOnlyList<CardModel>)AccessTools.Method(typeof(SplitMyBallsPower), "CreateCopies").Invoke(p, [play])!).ToList();
                     Check(copies.Count == stacks && copies.All(c => c is DeathBall && c.Owner != actor && c.IsUpgraded == upgrade && c.DynamicVars.Doom.BaseValue == spit.DynamicVars.Doom.BaseValue), "Death Ball split identity/owner/value");
                     foreach (var copy in copies) foreach (var party in parties) party.AfterCardEnteredCombat(copy).GetAwaiter().GetResult();
@@ -101,14 +100,14 @@ public partial class Runner
                 string sequence = string.Join(",", recipientSequence);
                 if (repeat == 0) sequences[key] = sequence; else Check(sequences[key] == sequence, "Death Ball RNG not deterministic");
                 decimal grown = spit.DynamicVars.Doom.BaseValue;
-                if (upgrade) { spit.DowngradeInternal(); Check(spit.DynamicVars.Doom.BaseValue == grown && spit.DynamicVars["Increase"].BaseValue == 15, "Downgrade lost Doom growth"); }
+                if (upgrade) { spit.DowngradeInternal(); Check(spit.DynamicVars.Doom.BaseValue == grown && spit.DynamicVars["Increase"].BaseValue == 10, "Downgrade lost Doom growth"); }
                 var nativePlay = new CardPlay { Card = native, Player = native.Owner, Target = null, ResultPile = PileType.Draw,
                     Resources = default, IsAutoPlay = false, PlayIndex = 0, PlayCount = 1 };
                 foreach (var p in parties) p.AfterCardPlayed(ctx, nativePlay).GetAwaiter().GetResult();
                 Check(spit.DynamicVars.Doom.BaseValue == grown + 5 * stacks, "Native Ball must grow Death Ball Doom");
                 var fresh = combat.CreateCard<DeathBall>(players[0]);
                 foreach (var p in parties) p.AfterCardEnteredCombat(fresh).GetAwaiter().GetResult();
-                Check(fresh.DynamicVars.Doom.BaseValue == 15 + 20 * stacks, "New Death Ball catches up shared growth");
+                Check(fresh.DynamicVars.Doom.BaseValue == 10 + 20 * stacks, "New Death Ball catches up shared growth");
                 foreach (var p in players.Where(p => p != spit.Owner)) p.Creature.SetCurrentHpInternal(0);
                 var fallback = (CardLocation)AccessTools.Method(typeof(DeathBall), "GetResultLocationForCardPlay").Invoke(spit, null)!;
                 Check(fallback.pileType == PileType.Discard && fallback.player == spit.Owner, "No living teammate fallback");
@@ -118,6 +117,6 @@ public partial class Runner
         {
             foreach (var method in new[] { poison, draw, energy, block }) harmony.Unpatch(method, HarmonyPatchType.Prefix, harmony.Id);
         }
-        Godot.GD.Print("PASS: Death Ball: 2-4 players, 15/15(20) Doom, passing, all four powers, stacks, mixed Ball types, clones, downgrade, dead allies, and deterministic RNG");
+        Godot.GD.Print("PASS: Death Ball: 2-4 players, 10/10(15) Doom, passing, all four powers, stacks, mixed Ball types, clones, downgrade, dead allies, and deterministic RNG");
     }
 }

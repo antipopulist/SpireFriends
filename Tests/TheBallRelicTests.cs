@@ -30,8 +30,8 @@ public partial class Runner
         try
         {
             var seen = new Dictionary<Type, int>();
-            var expectedCosts = new Dictionary<Type, int> { [typeof(BallParty)] = 2, [typeof(SplitMyBalls)] = 3,
-                [typeof(BallStimulation)] = 2, [typeof(BallsOfSteel)] = 1 };
+            var expectedCosts = new Dictionary<Type, int> { [typeof(BallParty)] = 3, [typeof(SplitMyBalls)] = 3,
+                [typeof(BallStimulation)] = 3, [typeof(BallsOfSteel)] = 1 };
             foreach (int count in new[] { 2, 3, 4 })
             for (int seed = 0; seed < 32; seed++)
             {

@@ -6,6 +6,8 @@ This mod adds relics, cards, potions, and events to spice up multiplayer games.
 
 Updated for Slay the Spire 2 v0.115.0 (public-beta).
 
+[Read the v1.1.0 patch notes](CHANGELOG.md)
+
 ## Relics
 - **Friendly Frog — Uncommon**<br>
   Every other combat, get an extra multiplayer card choice, possibly colorless.
@@ -45,27 +47,27 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
   Gain a potion slot. Potions you use on yourself also affect your teammates.
 
 ## Cards
-- **Ball Party — Rare Colorless Power | 2(1) Energy**<br>
+- **Ball Party — Rare Colorless Power | 3(2) Energy**<br>
   Add The Ball to each player's hand. Whenever anyone plays a "Ball" Attack, other Balls gain 5 damage this combat.
-- **Split My Balls — Rare Colorless Power | 3(2) Energy**<br>
-  Whenever anyone plays a "Ball" Attack, shuffle an identical copy into a random other player's draw pile.
-- **Ball Stimulation — Rare Colorless Power | 2 Energy**<br>
-  Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they gain 1 Energy (and draw 1 card).
+- **Split My Balls — Rare Colorless Power | 3 Energy**<br>
+  Whenever anyone plays a "Ball" Attack, shuffle another identical copy into a random teammate's draw pile. Ethereal (removed on upgrade).
+- **Ball Stimulation — Rare Colorless Power | 3(2) Energy**<br>
+  Whenever anyone plays a "Ball" Attack, they gain 1 Energy.
 - **Balls of Steel — Uncommon Colorless Power | 1 Energy**<br>
-  Add The Ball(+) to your hand. Whenever anyone plays a "Ball" Attack, they gain Block equal to (5 plus) one fifth of its own damage.
-- **Cannon Ball — Uncommon Ironclad Skill | 1 Energy**<br>
-  Create The Ball(+). Exhaust a random Attack from your hand and add its damage to the Ball. Play the Ball. Exhaust.
+  Whenever anyone plays a "Ball" Attack, they gain Block equal to (3 plus) one fifth of its own damage.
+- **Cannon Ball — Uncommon Ironclad Attack | 1 Energy**<br>
+  Start at 5(10) damage. Exhaust a random Attack from your hand and add its damage for this combat. Hit, then shuffle this into a random ally's draw pile.
 - **Spit Ball — Uncommon Silent Attack | 1 Energy**<br>
-  Apply 5 Poison. Increase this card's Poison by 5(10) this combat and shuffle it into a random teammate's draw pile.
+  Apply 5 Poison. Increase this card's Poison by 3(5) this combat and shuffle it into a random teammate's draw pile.
 - **Star Ball — Uncommon Regent Attack | 1 Energy + X Stars**<br>
   Deal 5 + 2X damage. Gain 5(10) + X damage per play. Pass to a random ally's draw pile. Recover half the Stars next turn, rounded down.
 - **Death Ball — Uncommon Necrobinder Attack | 1 Energy**<br>
-  Apply 15 Doom. Increase this card's Doom by 15(20) this combat and shuffle it into a random teammate's draw pile.
+  Apply 10 Doom. Increase this card's Doom by 10(15) this combat and shuffle it into a random teammate's draw pile.
 - **Borb (Ball Orb) — Uncommon Defect Skill | 1 Energy**<br>
   Channel 1 Ball Orb. Exhaust (removed when upgraded).
   Ball Orb accumulates 2 charge at the end of each turn, increased by Focus. On evoke, play The Ball with 2 extra damage and 1 extra scaling per charge.
 - **LOL Ball — Uncommon Fool Attack | 1 Energy**<br>
-  Deal 5 damage. Increase this card's damage by 5(10) this combat and shuffle it into a random teammate's draw pile. Add Joy to that teammate's hand.
+  Deal 5 damage. Increase this card's damage by 3(5) this combat and shuffle it into a random teammate's draw pile. Add Joy to that teammate's hand.
 - **Team Medic — Uncommon Colorless Skill | 0 Energy**<br>
   Heal another player for 6(8) HP. Exhaust.
 - **Minor Team Buff — Uncommon Colorless Power | 1 Energy**<br>
@@ -113,8 +115,8 @@ These Skills come from Sleeve Ace and Exhaust when played.
 Sleight of Hand and The Claw grant Thorns for incompatible buffs. Protected mechanics cannot be stolen.
 
 ## Events
-- **Bloody Ball Mall — Any act**<br>
-  Trade a random card for The Ball. Add 8 HP to the price for your upgraded class Ball (or The Ball+). Reroll for HP or walk away.
+- **Bloody Ball Mall — Acts 2 and 3**<br>
+  Trade a random card for your character's Ball (or The Ball), or trade a random card and 14 HP for The Ball+. Reroll for HP or walk away.
 - **Relic Potluck — Acts 2 and 3**<br>
   Trade one relic each using chest rules. Offering a one-off or charged relic costs 14 HP and refreshes it. No Ancient or wax relics.
 

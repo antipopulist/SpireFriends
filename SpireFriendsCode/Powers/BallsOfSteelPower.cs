@@ -26,9 +26,16 @@ public sealed class BallsOfSteelPower : CasterVisibleTeamPower
     internal void AddUpgradedStack()
     {
         AssertMutable();
-        DynamicVars["BonusBlock"].BaseValue += 5;
+        DynamicVars["BonusBlock"].BaseValue += 3;
         InvokeDisplayAmountChanged();
         BallStimulationCardText.RefreshHand(Owner?.Player);
+    }
+
+    // Cannon Ball learns the random fuel value during OnPlay, after the normal snapshot.
+    internal void UpdateCannonBlock(CardPlay play)
+    {
+        var snapshots = GetInternalData<Dictionary<CardPlay, decimal>>();
+        if (snapshots.ContainsKey(play)) snapshots[play] = BlockFor(play.Card);
     }
 
     public override Task BeforeCardPlayed(CardPlay cardPlay)

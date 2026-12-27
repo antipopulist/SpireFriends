@@ -38,13 +38,6 @@ internal static class BallStimulationCardText
             var gain = new LocString("cards", "SPIREFRIENDS-BALL_STIMULATION.ballEnergy");
             gain.Add(new MegaCrit.Sts2.Core.Localization.DynamicVars.EnergyVar(power.Amount) { ColorPrefix = MegaCrit.Sts2.Core.Helpers.EnergyIconHelper.GetPrefix(card) });
             text = gain.GetFormattedText();
-            int cards = (int)power.DynamicVars["BonusDraw"].BaseValue;
-            if (cards > 0)
-            {
-                var draw = new LocString("cards", "SPIREFRIENDS-BALL_STIMULATION.ballDraw");
-                draw.Add("Cards", cards);
-                text += "\n" + draw.GetFormattedText();
-            }
         }
         var steel = card.Owner.Creature.GetPower<BallsOfSteelPower>();
         if (steel != null && steel.Amount > 0)

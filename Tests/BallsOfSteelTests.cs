@@ -43,11 +43,8 @@ public partial class Runner
                 var card = combat.CreateCard<BallsOfSteel>(players[0]);
                 Check(card.Rarity == CardRarity.Uncommon && card.Type == CardType.Power && card.EnergyCost.GetResolved() == 1, "Steel stats");
                 Check(card.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Steel multiplayer constraint");
-                var gift = AccessTools.Method(typeof(BallsOfSteel), "CreateGrantedBall");
-                Check(!((TheBall)gift.Invoke(card, [combat])!).IsUpgraded, "Steel normal gift");
                 card.UpgradeInternal(); card.FinalizeUpgradeInternal();
-                var plus = (TheBall)gift.Invoke(card, [combat])!;
-                Check(plus.IsUpgraded && plus.Owner == players[0] && card.EnergyCost.GetResolved() == 1, "Steel upgraded gift/cost");
+                Check(card.EnergyCost.GetResolved() == 1, "Steel upgraded cost");
                 var powers = players.Select(p => {
                     var power = (BallsOfSteelPower)ModelDb.Power<BallsOfSteelPower>().ToMutable();
                     power.ApplyInternal(p.Creature, normal + upgraded, silent: true);
@@ -69,7 +66,7 @@ public partial class Runner
                     ball.DynamicVars.Damage.BaseValue += 15;
                     ball.GiveToAnotherPlayer(players.First(p => p != actor));
                     foreach (var power in powers) power.AfterCardPlayed(new ThrowingPlayerChoiceContext(), play).GetAwaiter().GetResult();
-                    decimal expected = decimal.Floor(damage / 5 + 0.5m) * (normal + upgraded) + 5 * upgraded;
+                    decimal expected = decimal.Floor(damage / 5 + 0.5m) * (normal + upgraded) + 3 * upgraded;
                     Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, expected), "Steel amount must use pre-play own damage, route to actor, and ignore Strength");
                     foreach (var power in powers) power.AfterCardPlayed(new ThrowingPlayerChoiceContext(), play).GetAwaiter().GetResult();
                     Check(SteelBlocks.Count == 1, "Steel snapshot was not consumed");
@@ -82,7 +79,7 @@ public partial class Runner
                 Check(SteelBlocks.Count == 0, "Non-Ball triggered Steel");
                 var clone = (BallsOfSteelPower)powers[0].MutableClone();
                 AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(clone, null);
-                Check(powers[0].DynamicVars["BonusBlock"].BaseValue == 5 * upgraded, "Cloned Steel shared bonus state");
+                Check(powers[0].DynamicVars["BonusBlock"].BaseValue == 3 * upgraded, "Cloned Steel shared bonus state");
                 foreach (var applied in powers) applied.RemoveInternal();
                 foreach (var canonical in new PowerModel[] { ModelDb.Power<BallPartyPower>(), ModelDb.Power<SplitMyBallsPower>(), ModelDb.Power<BallsOfSteelPower>(), ModelDb.Power<BallStimulationPower>() })
                 {
@@ -100,6 +97,6 @@ public partial class Runner
             }
         }
         finally { harmony.Unpatch(gain, HarmonyPatchType.Prefix, harmony.Id); }
-        Godot.GD.Print("PASS: Balls of Steel: 2-4 players, nearest-rounding boundaries, mixed stacks, pre-play damage, Strength exclusion, actor routing, grants, cost and caster-only icons");
+        Godot.GD.Print("PASS: Balls of Steel: 2-4 players, nearest-rounding boundaries, mixed stacks, pre-play damage, Strength exclusion, actor routing, cost and caster-only icons");
     }
 }

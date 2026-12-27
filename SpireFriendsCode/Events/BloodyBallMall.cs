@@ -14,7 +14,7 @@ using SpireFriends.SpireFriendsCode.Relics;
 namespace SpireFriends.SpireFriendsCode.Events;
 public sealed class BloodyBallMall : CustomEventModel
 {
-    private const int UpgradeCost = 8;
+    private const int UpgradeCost = 14;
     private const string LocPrefix = "SPIREFRIENDS-BLOODY_BALL_MALL";
     private static string MallOptionKey(string option) => $"{LocPrefix}.pages.INITIAL.options.{option}";
     private LocString MallPage(string page) => L10NLookup($"{LocPrefix}.pages.{page}.description");
@@ -24,7 +24,8 @@ public sealed class BloodyBallMall : CustomEventModel
     private int _rerolls;
     private int RerollCost => 3 + _rerolls;
     public override string CustomInitialPortraitPath => "res://SpireFriends/images/events/bloody_ball_mall-v1.png";
-    public override bool IsAllowed(IRunState runState) => Configuration.ContentSettings.Enabled(this, runState) && runState.Players.Count > 1;
+    public override bool IsAllowed(IRunState runState) => Configuration.ContentSettings.Enabled(this, runState)
+        && runState.CurrentActIndex is 1 or 2 && runState.Players.Count > 1;
     protected override IReadOnlyList<EventOption> GenerateInitialOptions()
     {
         RollOffers();
@@ -45,13 +46,13 @@ public sealed class BloodyBallMall : CustomEventModel
     }
     private IReadOnlyList<EventOption> Offers()
     {
-        var regular = ModelDb.Card<TheBall>();
-        var special = OfferedBall();
-        var preview = special.ToMutable();
+        var regular = OfferedBall();
+        var upgradeBase = ModelDb.Card<TheBall>();
+        var preview = upgradeBase.ToMutable();
         preview.UpgradeInternal();
         preview.FinalizeUpgradeInternal();
         var ballOption = TradeOption("BALL", _ballPrice, regular, () => Buy(_ballPrice, regular, false));
-        var upgradedOption = TradeOption("UPGRADED", _upgradePrice, preview, () => Buy(_upgradePrice, special, true))
+        var upgradedOption = TradeOption("UPGRADED", _upgradePrice, preview, () => Buy(_upgradePrice, upgradeBase, true))
             .ThatDoesDamage(UpgradeCost);
         upgradedOption.Description.Add("Cost", UpgradeCost);
         var reroll = new EventOption(this, _ballPrice == null ? null : Reroll,

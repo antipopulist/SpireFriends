@@ -52,26 +52,22 @@ public partial class Runner
             Check(!power.IsVisible, "Diet buff icon must be hidden");
             string energy = Description(ball).Split("\n").Last();
             Check(energy.StartsWith("Gain [img]res://images/packed/sprite_fonts/") && energy.EndsWith("_energy_icon.png[/img].") && Description(ball)==baseline+"\n"+energy, "Base Stimulation should only give Energy");
-            var upgrade = AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack");
-            upgrade.Invoke(power, null);
-            Check(Description(ball).EndsWith(energy + "\nDraw [blue]1[/blue] card."), "Upgraded Stimulation order");
             power.SetAmount(2, silent: true);
-            Check(Description(ball).Split("_energy_icon.png").Length==3 && Description(ball).EndsWith("Draw [blue]1[/blue] card."), "Mixed stacks must show 2 energy and 1 draw");
-            upgrade.Invoke(power, null);
-            const string energySuffix = "Draw [blue]2[/blue] cards.";
+            string energySuffix = Description(ball)[(baseline.Length + 1)..];
+            Check(energySuffix.Split("_energy_icon.png").Length == 3 && !energySuffix.Contains("Draw "), "Two stacks should only give two Energy");
             ball.UpgradeInternal(); ball.FinalizeUpgradeInternal();
             Check(Description(ball).Contains("15") && Description(ball).EndsWith(energySuffix), "The Ball+ lost native text or appended bonuses");
             var generated = combat.CreateCard<TheBall>(p1);
             var clone = (TheBall)ball.CreateClone();
-            Check(Description(generated).Contains("Draw [blue]2[/blue] cards."), "New Ball missing bonus text");
+            Check(Description(generated).Contains(energySuffix), "New Ball missing bonus text");
             Check(Description(clone).EndsWith(energySuffix), "Cloned Ball missing bonus text");
-            Check(Description(clone).Split("Draw ").Length == 2, "Clone duplicated appended text");
+            Check(Description(clone).Split("_energy_icon.png").Length == 3, "Clone duplicated energy");
             ball.GiveToAnotherPlayer(p2);
-            Check(!Description(ball).Contains("Draw "), "Description used previous owner's buff");
+            Check(!Description(ball).Contains("_energy_icon.png"), "Description used previous owner's buff");
             ball.GiveToAnotherPlayer(p1);
             var deckBall = run.CreateCard<TheBall>(p1);
-            Check(!deckBall.GetDescriptionForPile(PileType.Deck).Contains("Draw "), "Combat buff leaked onto permanent deck card");
-            Check(!ModelDb.Card<TheBall>().GetDescriptionForPile(PileType.None).Contains("Draw "), "Combat buff leaked onto canonical Ball");
+            Check(!deckBall.GetDescriptionForPile(PileType.Deck).Contains("_energy_icon.png"), "Combat buff leaked onto permanent deck card");
+            Check(!ModelDb.Card<TheBall>().GetDescriptionForPile(PileType.None).Contains("_energy_icon.png"), "Combat buff leaked onto canonical Ball");
             foreach (var lang in new[] { "deu", "eng", "esp", "fra", "ind", "ita", "jpn", "kor", "pol", "ptb", "rus", "spa", "tha", "tur", "zhs", "zht" })
             {
                 SetLanguage(lang);
@@ -80,7 +76,7 @@ public partial class Runner
                 dietCard.UpgradeInternal(); dietCard.FinalizeUpgradeInternal();
                 Check(Description(dietCard).Contains("_energy_icon.png[/img]") && !Description(dietCard).Contains("{energyPrefix"), "Upgraded Diet energy icon formatting: " + lang);
                 string text = Description(generated);
-                Check(text.Contains("[blue]2[/blue]") && text.Contains("_energy_icon.png[/img]") && !text.Contains("{Cards") && !text.Contains("{Energy"), "Unformatted bonus text in " + lang);
+                Check(text.Split("_energy_icon.png").Length == 3 && text.Contains("_energy_icon.png[/img]") && !text.Contains("{Cards") && !text.Contains("{Energy"), "Unformatted bonus text in " + lang);
             }
             SetLanguage("eng");
             var steel = (BallsOfSteelPower)ModelDb.Power<BallsOfSteelPower>().ToMutable();
@@ -94,13 +90,13 @@ public partial class Runner
                 Check(spitText.Contains("33") && spitText.Contains("[blue]7[/blue]") && spitText.Contains("_energy_icon.png[/img]") && !spitText.Contains("{Poison"), "Spit Ball live description " + language);
             }
             SetLanguage("eng");
-            Check(Description(spit).Contains("Draw [blue]2[/blue] cards."), "Spit Ball draw text");
+            Check(Description(spit).Contains(energySuffix), "Spit Ball energy text");
             generated.DynamicVars.Damage.BaseValue = 33;
             Check(Description(generated).EndsWith("Gain [blue]7[/blue] Block."), "Steel text must round 6.6 to 7");
             generated.DynamicVars.Damage.BaseValue = 32;
             Check(Description(generated).EndsWith("Gain [blue]6[/blue] Block."), "Steel text must round 6.4 to 6");
             AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(steel, null);
-            Check(Description(generated).EndsWith("Gain [blue]11[/blue] Block."), "Steel+ flat bonus after rounding");
+            Check(Description(generated).EndsWith("Gain [blue]9[/blue] Block."), "Steel+ flat bonus after rounding");
             steel.RemoveInternal();
             generated = combat.CreateCard<TheBall>(p1);
             power.RemoveInternal();

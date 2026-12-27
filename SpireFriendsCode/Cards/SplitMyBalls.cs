@@ -21,5 +21,6 @@ public sealed class SplitMyBalls : SpireFriendsCard
             await PowerCmd.Apply<SplitMyBallsPower>(choiceContext, player.Creature, 1m, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal];
+    protected override void OnUpgrade() => RemoveKeyword(CardKeyword.Ethereal);
 }

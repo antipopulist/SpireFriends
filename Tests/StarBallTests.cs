@@ -59,7 +59,6 @@ public partial class Runner
                 var splits = players.Select(p => Apply<SplitMyBallsPower>(p, 2)).ToList();
                 var diets = players.Select(p => Apply<BallStimulationPower>(p, 1)).ToList();
                 var steels = players.Select(p => Apply<BallsOfSteelPower>(p, 1)).ToList();
-                foreach (var d in diets) AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(d, null);
                 var native = combat.CreateCard<TheBall>(players[1]);
                 decimal expectedDamage = 5, expectedGrowth = upgraded ? 10 : 5;
                 var ctx = new ThrowingPlayerChoiceContext();
@@ -81,7 +80,7 @@ public partial class Runner
                     StimulationDraws.Clear(); StimulationEnergy.Clear(); SteelBlocks.Clear();
                     foreach (var d in diets) d.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
                     foreach (var s in steels) s.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, 1m) && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, 1m), "Star Ball Diet rewards");
+                    Check(StimulationDraws.Count == 0 && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, 1m), "Star Ball Diet rewards");
                     Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Round(StarAttackDamage / 5m, 0, MidpointRounding.AwayFromZero)), "Star Ball Steel uses current hit including Stars");
                     var copies = splits.SelectMany(p => (IReadOnlyList<CardModel>)AccessTools.Method(typeof(SplitMyBallsPower), "CreateCopies").Invoke(p, [play])!).ToList();
                     Check(copies.Count == 2 && copies.All(c => c is StarBall && c.Owner != actor && c.IsUpgraded == upgraded && c.DynamicVars.Damage.BaseValue == expectedDamage && c.DynamicVars["Increase"].BaseValue == expectedGrowth), "Split preserves Star identity, damage and growth");

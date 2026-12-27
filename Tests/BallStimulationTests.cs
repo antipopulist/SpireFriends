@@ -57,21 +57,14 @@ public partial class Runner
                 var card = combat.CreateCard<BallStimulation>(players[0]);
                 Check(card.Type == CardType.Power && card.Rarity == CardRarity.Rare, "Diet type/rarity");
                 Check(card.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Diet must be multiplayer-only");
-                Check(card.EnergyCost.GetResolved() == 2, "Diet base cost");
-                var makeBall = AccessTools.Method(typeof(BallStimulation), "CreateGrantedBall");
-                var normalBall = (TheBall)makeBall.Invoke(card, new object[] { combat })!;
-                Check(!normalBall.IsUpgraded && normalBall.Owner == players[0], "Diet must grant a normal Ball to its user");
+                Check(card.EnergyCost.GetResolved() == 3, "Stimulation base cost");
                 card.UpgradeInternal(); card.FinalizeUpgradeInternal();
-                var upgradedBall = (TheBall)makeBall.Invoke(card, new object[] { combat })!;
-                Check(upgradedBall.IsUpgraded && upgradedBall.Owner == players[0], "Diet+ must grant The Ball+ to its user");
-                Check(card.EnergyCost.GetResolved() == 2, "Diet+ must still cost 2");
+                Check(card.EnergyCost.GetResolved() == 2, "Stimulation+ must cost 2");
                 var location = (CardLocation)AccessTools.Method(typeof(CardModel), "GetResultLocationForCardPlay").Invoke(card, null)!;
                 Check(location.pileType == PileType.None, "Diet must be consumed as a Power");
                 var powers = players.Select(p => {
                     var power = (BallStimulationPower)ModelDb.Power<BallStimulationPower>().ToMutable();
                     power.ApplyInternal(p.Creature, normal + upgraded, silent: true);
-                    for (int i = 0; i < upgraded; i++)
-                        AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(power, null);
                     return power;
                 }).ToList();
                 foreach (var actor in players)
@@ -84,21 +77,16 @@ public partial class Runner
                     StimulationDraws.Clear(); StimulationEnergy.Clear();
                     foreach (var power in powers) power.AfterCardPlayed(new ThrowingPlayerChoiceContext(), play).GetAwaiter().GetResult();
                     Check(StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)(normal + upgraded)), "Energy must count every stack and go to actor");
-                    Check(upgraded == 0 ? StimulationDraws.Count == 0 : StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, (decimal)upgraded), "Draw must count upgraded stacks only and go to actor");
+                    Check(StimulationDraws.Count == 0, "No draw from any Stimulation stack");
                     // A second play (including replay effects) should trigger again.
                     foreach (var power in powers) power.AfterCardPlayed(new ThrowingPlayerChoiceContext(), play).GetAwaiter().GetResult();
-                    Check(StimulationEnergy.Count == 2 && StimulationDraws.Count == (upgraded > 0 ? 2 : 0), "Second Ball trigger");
+                    Check(StimulationEnergy.Count == 2 && StimulationDraws.Count == 0, "Second Ball trigger");
                 }
                 var notBall = new CardPlay { Card = card, Player = players[0], Target = null, ResultPile = PileType.None,
                     Resources = default, IsAutoPlay = false, PlayIndex = 0, PlayCount = 1 };
                 StimulationDraws.Clear(); StimulationEnergy.Clear();
                 foreach (var power in powers) power.AfterCardPlayed(new ThrowingPlayerChoiceContext(), notBall).GetAwaiter().GetResult();
                 Check(StimulationDraws.Count == 0 && StimulationEnergy.Count == 0, "Non-Ball card triggered Diet");
-                var cloned = (BallStimulationPower)powers[0].MutableClone();
-                Check(cloned.DynamicVars["BonusDraw"].BaseValue == upgraded, "Cloning lost upgraded stack count");
-                AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(cloned, null);
-                Check(powers[0].DynamicVars["BonusDraw"].BaseValue == upgraded, "Cloned power shares mutable draw state");
-                Check(ModelDb.Power<BallStimulationPower>().ToMutable().DynamicVars["BonusDraw"].BaseValue == 0, "Draw bonus leaked into a fresh power");
             }
         }
         finally
@@ -106,6 +94,6 @@ public partial class Runner
             harmony.Unpatch(draw, HarmonyPatchType.Prefix, harmony.Id);
             harmony.Unpatch(energy, HarmonyPatchType.Prefix, harmony.Id);
         }
-        Godot.GD.Print("PASS: Ball Stimulation: 2-4 players, mixed upgrades, actor-only rewards, repeat plays, granted Ball upgrades, Power consumption, cost and isolated bonus state");
+        Godot.GD.Print("PASS: Ball Stimulation: 2-4 players, mixed upgrades, actor-only rewards, repeat plays, no draw, Power consumption and cost");
     }
 }

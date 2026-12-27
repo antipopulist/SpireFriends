@@ -1,10 +1,8 @@
 using BaseLib.Utils;
-using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.CardPools;
-using MegaCrit.Sts2.Core.Models.Cards;
 using SpireFriends.SpireFriendsCode.Powers;
 
 namespace SpireFriends.SpireFriendsCode.Cards;
@@ -23,13 +21,5 @@ public sealed class BallsOfSteel : SpireFriendsCard
             var power = await PowerCmd.Apply<BallsOfSteelPower>(choiceContext, player.Creature, 1m, Owner.Creature, this);
             if (IsUpgraded) power?.AddUpgradedStack();
         }
-        await CardPileCmd.AddGeneratedCardToCombat(CreateGrantedBall(CombatState!), PileType.Hand, Owner);
-    }
-
-    internal TheBall CreateGrantedBall(ICombatState combat)
-    {
-        var ball = combat.CreateCard<TheBall>(Owner);
-        if (IsUpgraded) CardCmd.Upgrade(ball);
-        return ball;
     }
 }

@@ -45,7 +45,7 @@ internal static class BallPartyDamage
 
     internal static void AfterPlay(ICombatState combat, CardModel played, int increase)
     {
-        // The played Ball keeps its native increase (10, or 15 when upgraded).
+        // The played Ball keeps only its own growth.
         // Only OTHER copies gain the shared increase, regardless of stack count.
         CatchUp(combat, played);
         AddDamage(played, -increase);
@@ -71,6 +71,7 @@ internal static class BallPartyDamage
         }
         if (ball is DeathBall death) { death.AddDoomScaling(amount); return; }
         if (ball is LolBall lol) { lol.AddDamageScaling(amount); return; }
+        if (ball is CannonBall cannon) { cannon.AddDamageScaling(amount); return; }
         if (ball is StarBall star) { star.AddDamageScaling(amount); return; }
         ball.DynamicVars.Damage.BaseValue += amount;
         // Native downgrade restores this field, so shared damage must live here too.

@@ -41,11 +41,16 @@ public partial class Runner
                 settings.DisabledContent="|CannonBall|BallParty|SplitMyBalls|BallsOfSteel|BallStimulation|";
                 var run=RunState.CreateForTest(players,seed:"MALL"+character,modifiers:character==characters.Length?[settings]:[]);
                 var evt=(BloodyBallMall)ModelDb.Event<BloodyBallMall>().ToMutable();
+                run.CurrentActIndex = 0;
+                Check(!evt.IsAllowed(run), "Mall in Act 1");
+                run.CurrentActIndex = 1;
+                Check(evt.IsAllowed(run), "Mall missing in Act 2");
+                run.CurrentActIndex = 2;
                 Check(evt.IsAllowed(run)&&evt.Acts.Length==0&&!evt.IsShared,"Mall availability/shared choice");
                 evt.BeginEvent(owner,null,false).GetAwaiter().GetResult();
                 Check(evt.CurrentOptions.Count==4,"Mall option count"); Check(!evt.InitialDescription.GetFormattedText().Contains("SPIREFRIENDS-"),"Missing initial description"); Check(evt.CurrentOptions.All(o=>o.TextKey.StartsWith("SPIREFRIENDS-BLOODY_BALL_MALL.")),"Missing mod prefix in option key"); foreach(var option in evt.CurrentOptions) Check(!option.Description.GetFormattedText().Contains("{"),"Unresolved offer text");
                 var before=owner.Deck.Cards.ToArray();var other=ally.Deck.Cards.ToArray();int hp=owner.Creature.CurrentHp;
-                Check(evt.CurrentOptions[1].Description.GetFormattedText().Contains("8 HP"),"Wrong displayed upgrade price");
+                Check(evt.CurrentOptions[1].Description.GetFormattedText().Contains("14 HP"),"Wrong displayed upgrade price");
                 var price=Field(evt,choice==0?"_ballPrice":"_upgradePrice");
                 evt.CurrentOptions[choice].Chosen().GetAwaiter().GetResult();
                 Check(evt.IsFinished,"Trade/rejection did not finish event");
@@ -55,8 +60,8 @@ public partial class Runner
                 else {
                     var added=owner.Deck.Cards.Except(before).Single();
                     Check(!owner.Deck.Cards.Contains(price!)&&before.Where(c=>c!=price).All(owner.Deck.Cards.Contains),"Wrong card removed");
-                    Check(added.GetType()==(choice==0 || character==characters.Length ? typeof(MegaCrit.Sts2.Core.Models.Cards.TheBall) : rewards[character]) && added.IsUpgraded==(choice==1),"Wrong card reward");
-                    Check(owner.Creature.CurrentHp==hp-(choice==1?8:0),"Wrong trade HP cost");
+                    Check(added.GetType()==(choice==1 || character==characters.Length ? typeof(MegaCrit.Sts2.Core.Models.Cards.TheBall) : rewards[character]) && added.IsUpgraded==(choice==1),"Wrong card reward");
+                    Check(owner.Creature.CurrentHp==hp-(choice==1?14:0),"Wrong trade HP cost");
                 }
             }
             string? baseline=null;
@@ -64,6 +69,7 @@ public partial class Runner
                 var owner=Player.CreateForNewRun<Ironclad>(UnlockState.all,1);
                 var ally=Player.CreateForNewRun<Silent>(UnlockState.all,2);
                 var run=RunState.CreateForTest([owner,ally],seed:"REROLLMALL");
+                run.CurrentActIndex = 1;
                 var evt=(BloodyBallMall)ModelDb.Event<BloodyBallMall>().ToMutable();evt.BeginEvent(owner,null,false).GetAwaiter().GetResult();
                 var before=owner.Deck.Cards.ToArray();var sequence=new List<string>();
                 for(int reroll=0;reroll<6;reroll++) {
@@ -73,7 +79,9 @@ public partial class Runner
                     Check(!evt.IsFinished&&evt.CurrentOptions.Count==4,"Reroll finished event");
                     Check(owner.Deck.Cards.SequenceEqual(before),"Reroll changed deck");
                     Check(Field(evt,"_ballPrice")!=old && Field(evt,"_upgradePrice")!=oldPrice,"Reroll repeated previous offer");
-                    Check(evt.CurrentOptions[1].Description.GetFormattedText().Contains("+"),"Missing upgrade preview");
+                    Check(evt.CurrentOptions[1].Description.GetFormattedText().Contains("THE_BALL+") &&
+                        evt.CurrentOptions[1].Description.GetFormattedText().Contains("14 HP"),"Wrong rerolled upgrade preview");
+                    Check(evt.CurrentOptions[0].Description.GetFormattedText().Contains("CANNON_BALL"),"Wrong rerolled class preview");
                     sequence.Add(Array.IndexOf(before,Field(evt,"_ballPrice"))+":"+Array.IndexOf(before,Field(evt,"_upgradePrice")));
                 }
                 if(repeat==0)baseline=string.Join(",",sequence);else Check(baseline==string.Join(",",sequence),"Nondeterministic rerolls");
@@ -90,9 +98,11 @@ public partial class Runner
                 }
             }
             var solo=Player.CreateForNewRun<Ironclad>(UnlockState.all,1);
-            Check(!ModelDb.Event<BloodyBallMall>().IsAllowed(RunState.CreateForTest([solo],seed:"SOLOMALL")),"Solo event leak");
+            var soloRun=RunState.CreateForTest([solo],seed:"SOLOMALL");
+            soloRun.CurrentActIndex=1;
+            Check(!ModelDb.Event<BloodyBallMall>().IsAllowed(soloRun),"Solo event leak");
             var empty=Player.CreateForNewRun<Ironclad>(UnlockState.all,1);var mate=Player.CreateForNewRun<Silent>(UnlockState.all,2);
-            var emptyRun=RunState.CreateForTest([empty,mate],seed:"EMPTYMALL");foreach(var c in empty.Deck.Cards.ToArray())c.RemoveFromCurrentPile();
+            var emptyRun=RunState.CreateForTest([empty,mate],seed:"EMPTYMALL");emptyRun.CurrentActIndex=2;foreach(var c in empty.Deck.Cards.ToArray())c.RemoveFromCurrentPile();
             var emptyEvent=(BloodyBallMall)ModelDb.Event<BloodyBallMall>().ToMutable();emptyEvent.BeginEvent(empty,null,false).GetAwaiter().GetResult();
             Check(emptyEvent.CurrentOptions.Take(3).All(o=>o.IsLocked)&&!emptyEvent.CurrentOptions[3].IsLocked,"Empty deck options");
             Godot.GD.Print("PASS: Bloody Ball Mall trades, six characters, disabled variant fallback, HP costs, reroll determinism, reject, solo/empty-deck guards.");

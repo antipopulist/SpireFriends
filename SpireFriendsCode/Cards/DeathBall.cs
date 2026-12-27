@@ -16,7 +16,7 @@ public sealed class DeathBall : SpireFriendsCard
     public DeathBall() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new PowerVar<DoomPower>(15m), new DynamicVar("Increase", 15m)];
+        [new PowerVar<DoomPower>(10m), new DynamicVar("Increase", 10m)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<DoomPower>()];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

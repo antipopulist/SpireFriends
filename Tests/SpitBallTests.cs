@@ -54,7 +54,7 @@ public partial class Runner
                 Check(spit.Type == CardType.Attack && spit.Rarity == CardRarity.Uncommon && spit.EnergyCost.GetResolved() == 1, "Spit Ball stats");
                 Check(spit.MultiplayerConstraint == CardMultiplayerConstraint.MultiplayerOnly, "Spit Ball multiplayer-only");
                 Check(typeof(SpitBall).GetCustomAttributes(false).Any(a => a.GetType().Name.Contains("Pool")), "Spit Ball pool registration");
-                Check(spit.DynamicVars.Poison.BaseValue == 5 && spit.DynamicVars["Increase"].BaseValue == (upgrade ? 10 : 5), "Spit Ball starting Poison/upgrade");
+                Check(spit.DynamicVars.Poison.BaseValue == 5 && spit.DynamicVars["Increase"].BaseValue == (upgrade ? 5 : 3), "Spit Ball starting Poison/upgrade");
                 T Apply<T>(Player p, int amount) where T : PowerModel
                 {
                     var power = (T)ModelDb.Power<T>().ToMutable(); power.ApplyInternal(p.Creature, amount, silent: true); return power;
@@ -63,7 +63,6 @@ public partial class Runner
                 var splits = players.Select(p => Apply<SplitMyBallsPower>(p, stacks)).ToList();
                 var diets = players.Select(p => Apply<BallStimulationPower>(p, stacks)).ToList();
                 var steels = players.Select(p => Apply<BallsOfSteelPower>(p, stacks)).ToList();
-                foreach (var d in diets) AccessTools.Method(typeof(BallStimulationPower), "AddUpgradedStack").Invoke(d, null);
                 foreach (var s in steels) AccessTools.Method(typeof(BallsOfSteelPower), "AddUpgradedStack").Invoke(s, null);
                 var native = combat.CreateCard<TheBall>(players[1]);
                 var ctx = new ThrowingPlayerChoiceContext();
@@ -83,12 +82,12 @@ public partial class Runner
                     ((Task)AccessTools.Method(typeof(SpitBall), "OnPlay").Invoke(spit, [ctx, play])!).GetAwaiter().GetResult();
                     Check(SpitPoisons.Count == 1 && SpitPoisons[0] == (target, before), $"Spit Ball applies pre-growth Poison to target: calls={SpitPoisons.Count}, expected={before}, actual={string.Join(",", SpitPoisons.Select(x => x.Amount))}");
                     foreach (var p in parties) p.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(spit.DynamicVars.Poison.BaseValue == before + (upgrade ? 10 : 5), "Played Spit Ball must only get its own growth");
+                    Check(spit.DynamicVars.Poison.BaseValue == before + (upgrade ? 5 : 3), "Played Spit Ball must only get its own growth");
                     Check(native.DynamicVars.Damage.BaseValue == 10 + (turn + 1) * 5 * stacks, "Spit Ball did not grow native Balls");
                     foreach (var d in diets) d.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
                     foreach (var s in steels) s.AfterCardPlayed(ctx, play).GetAwaiter().GetResult();
-                    Check(StimulationDraws.Count == 1 && StimulationDraws[0] == (actor, 1m) && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)stacks), "Spit Ball Diet actor reward");
-                    Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Floor(before / 5 + 0.5m) * stacks + 5), "Spit Ball Steel pre-growth Poison block");
+                    Check(StimulationDraws.Count == 0 && StimulationEnergy.Count == 1 && StimulationEnergy[0] == (actor, (decimal)stacks), "Spit Ball Diet actor reward");
+                    Check(SteelBlocks.Count == 1 && SteelBlocks[0] == (actor.Creature, decimal.Floor(before / 5 + 0.5m) * stacks + 3), "Spit Ball Steel pre-growth Poison block");
                     var copies = splits.SelectMany(p => (IReadOnlyList<CardModel>)AccessTools.Method(typeof(SplitMyBallsPower), "CreateCopies").Invoke(p, [play])!).ToList();
                     Check(copies.Count == stacks && copies.All(c => c is SpitBall && c.Owner != actor && c.IsUpgraded == upgrade && c.DynamicVars.Poison.BaseValue == spit.DynamicVars.Poison.BaseValue), "Spit Ball split identity/owner/value");
                     foreach (var copy in copies) foreach (var party in parties) party.AfterCardEnteredCombat(copy).GetAwaiter().GetResult();
@@ -101,7 +100,7 @@ public partial class Runner
                 string sequence = string.Join(",", recipientSequence);
                 if (repeat == 0) sequences[key] = sequence; else Check(sequences[key] == sequence, "Spit Ball RNG not deterministic");
                 decimal grown = spit.DynamicVars.Poison.BaseValue;
-                if (upgrade) { spit.DowngradeInternal(); Check(spit.DynamicVars.Poison.BaseValue == grown && spit.DynamicVars["Increase"].BaseValue == 5, "Downgrade lost Poison growth"); }
+                if (upgrade) { spit.DowngradeInternal(); Check(spit.DynamicVars.Poison.BaseValue == grown && spit.DynamicVars["Increase"].BaseValue == 3, "Downgrade lost Poison growth"); }
                 var nativePlay = new CardPlay { Card = native, Player = native.Owner, Target = null, ResultPile = PileType.Draw,
                     Resources = default, IsAutoPlay = false, PlayIndex = 0, PlayCount = 1 };
                 foreach (var p in parties) p.AfterCardPlayed(ctx, nativePlay).GetAwaiter().GetResult();
@@ -118,6 +117,6 @@ public partial class Runner
         {
             foreach (var method in new[] { poison, draw, energy, block }) harmony.Unpatch(method, HarmonyPatchType.Prefix, harmony.Id);
         }
-        Godot.GD.Print("PASS: Spit Ball: 2-4 players, 5/5(10) Poison, passing, all four powers, stacks, mixed Ball types, clones, downgrade, dead allies, and deterministic RNG");
+        Godot.GD.Print("PASS: Spit Ball: 2-4 players, 5/3(5) Poison, passing, all four powers, stacks, mixed Ball types, clones, downgrade, dead allies, and deterministic RNG");
     }
 }

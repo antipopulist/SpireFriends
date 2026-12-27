@@ -16,7 +16,7 @@ public sealed class SpitBall : SpireFriendsCard
     public SpitBall() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new PowerVar<PoisonPower>(5m), new DynamicVar("Increase", 5m)];
+        [new PowerVar<PoisonPower>(5m), new DynamicVar("Increase", 3m)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<PoisonPower>()];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -49,7 +49,7 @@ public sealed class SpitBall : SpireFriendsCard
         return result;
     }
 
-    protected override void OnUpgrade() => DynamicVars["Increase"].UpgradeValueBy(5m);
+    protected override void OnUpgrade() => DynamicVars["Increase"].UpgradeValueBy(2m);
     protected override void AfterDowngraded()
     {
         base.AfterDowngraded();

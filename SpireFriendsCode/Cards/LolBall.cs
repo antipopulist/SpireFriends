@@ -21,7 +21,7 @@ public sealed class LolBall : SpireFriendsCard
     public LolBall() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
     public override CardMultiplayerConstraint MultiplayerConstraint => CardMultiplayerConstraint.MultiplayerOnly;
     protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(5m, ValueProp.Move), new DynamicVar("Increase", 5m)];
+        [new DamageVar(5m, ValueProp.Move), new DynamicVar("Increase", 3m)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Joy>()];
 
     public override string BetaPortraitPath => PortraitPath;
@@ -71,7 +71,7 @@ public sealed class LolBall : SpireFriendsCard
             await CardPileCmd.AddGeneratedCardToCombat(CombatState.CreateCard<Joy>(recipient), PileType.Hand, Owner);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Increase"].UpgradeValueBy(5m);
+    protected override void OnUpgrade() => DynamicVars["Increase"].UpgradeValueBy(2m);
     protected override void AfterDowngraded()
     {
         base.AfterDowngraded();

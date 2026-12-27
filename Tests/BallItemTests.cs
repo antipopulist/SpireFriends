@@ -63,9 +63,9 @@ public partial class Runner
         harmony.Patch(AccessTools.Method(typeof(CardCmd), "AutoPlay"), prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureBorbPlay)));
         harmony.Patch(AccessTools.Method(typeof(CardPileCmd), "AddGeneratedCardToCombat"), prefix: new HarmonyMethod(typeof(Runner), nameof(CaptureBallRelicGrant)));
         var expected = new Dictionary<Type,int> {
-            [typeof(SpireFriends.SpireFriendsCode.Cards.BallParty)] = 2,
+            [typeof(SpireFriends.SpireFriendsCode.Cards.BallParty)] = 3,
             [typeof(SpireFriends.SpireFriendsCode.Cards.SplitMyBalls)] = 3,
-            [typeof(SpireFriends.SpireFriendsCode.Cards.BallStimulation)] = 2,
+            [typeof(SpireFriends.SpireFriendsCode.Cards.BallStimulation)] = 3,
             [typeof(SpireFriends.SpireFriendsCode.Cards.BallsOfSteel)] = 1 };
         try
         {
