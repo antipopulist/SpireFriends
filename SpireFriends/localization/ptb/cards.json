@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Inimigo",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Aliado",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Prestidigitação",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Roube até {Steal:diff()} acúmulos de um efeito positivo para um aliado. Se incompatível, ele ganha {Steal:diff()} [gold]Espinhos[/gold]. Cause {Damage:diff()} de dano.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Cause {Damage:diff()} de dano.\nRoube até {Steal:diff()} acúmulos de um efeito positivo do inimigo para um aliado. Se incompatível, ele ganha {Steal:diff()} [gold]Espinhos[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Compactador de lixo",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Exaura os Status e Maldições da mão e das pilhas de compra e descarte de um aliado. Adicione essa quantidade de [gold]Atordoado[/gold] ao seu descarte.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Dar o exemplo",

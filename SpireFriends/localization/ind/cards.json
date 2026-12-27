@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Musuh",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Rekan tim",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Sulap Tangan",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Curi hingga {Steal:diff()} tumpukan buff untuk rekan. Jika tidak cocok, beri {Steal:diff()} [gold]Duri[/gold] sebagai gantinya. Berikan {Damage:diff()} kerusakan.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Berikan {Damage:diff()} kerusakan.\nCuri hingga {Steal:diff()} tumpukan buff dari musuh untuk rekan. Jika tidak cocok, beri {Steal:diff()} [gold]Duri[/gold] sebagai gantinya.",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Pemadat Sampah",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Buang permanen semua Status dan Kutukan di tangan, tumpukan ambil dan buang rekan. Tambahkan [gold]Linglung[/gold] sebanyak itu ke tumpukan buangmu.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Beri Teladan",

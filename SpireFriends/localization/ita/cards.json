@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Nemico",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Alleato",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Gioco di mano",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Ruba fino a {Steal:diff()} cariche di un beneficio per un alleato. Se incompatibile, ottiene {Steal:diff()} [gold]Spine[/gold]. Infliggi {Damage:diff()} danni.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Infliggi {Damage:diff()} danni.\nRuba fino a {Steal:diff()} cariche di un beneficio del nemico per un alleato. Se incompatibile, ottiene {Steal:diff()} [gold]Spine[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Compattatore",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Esaurisci gli Stati e le Maledizioni nella mano, nel mazzo di pesca e negli scarti di un alleato. Aggiungi altrettanti [gold]Stordimento[/gold] ai tuoi scarti.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Dare il buon esempio",

@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Wróg",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Sojusznik",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Zwinne dłonie",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Ukradnij dla sojusznika do {Steal:diff()} poziomów wzmocnienia. Jeśli nie pasuje, otrzyma {Steal:diff()} [gold]Kolców[/gold]. Zadaj {Damage:diff()} obrażeń.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Zadaj {Damage:diff()} obrażeń.\nUkradnij dla sojusznika do {Steal:diff()} poziomów wzmocnienia przeciwnika. Jeśli nie pasuje, otrzyma {Steal:diff()} [gold]Kolców[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Zgniatarka",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Wyczerp wszystkie Statusy i Klątwy z ręki, stosu dobierania i stosu kart odrzuconych sojusznika. Dodaj tyle samo kart [gold]Oszołomienia[/gold] do swojego stosu kart odrzuconych.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Daj przykład",

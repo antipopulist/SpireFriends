@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "ศัตรู",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "เพื่อนร่วมทีม",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "มือไว",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "ขโมยบัฟสูงสุด {Steal:diff()} ชั้นให้เพื่อนร่วมทีม หากใช้ไม่ได้ จะได้รับ [gold]หนาม[/gold] {Steal:diff()} แทน สร้างความเสียหาย {Damage:diff()}",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "สร้างความเสียหาย {Damage:diff()}\nขโมยบัฟจากศัตรูสูงสุด {Steal:diff()} ชั้นให้เพื่อนร่วมทีม หากใช้ไม่ได้ จะได้รับ [gold]หนาม[/gold] {Steal:diff()} แทน",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "เครื่องอัดขยะ",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "เผาการ์ดสถานะและคำสาปทั้งหมดในมือ กองจั่ว และกองทิ้งของเพื่อนร่วมทีมหนึ่งคน เพิ่ม [gold]มึนงง[/gold] จำนวนเท่ากันลงกองทิ้งของคุณ",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "ทำเป็นตัวอย่าง",

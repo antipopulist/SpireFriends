@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "敵人",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "隊友",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "妙手空空",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "為一名隊友偷取至多{Steal:diff()}層增益。無法轉移時改為給予{Steal:diff()}層[gold]荊棘[/gold]。造成{Damage:diff()}點傷害。",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "造成{Damage:diff()}點傷害。\n為一名隊友從敵人身上偷取至多{Steal:diff()}層增益。無法轉移時改為給予{Steal:diff()}層[gold]荊棘[/gold]。",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "垃圾壓縮機",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "消耗一名隊友手牌、抽牌堆和棄牌堆中的所有狀態牌和詛咒牌。將等量的[gold]暈眩[/gold]放入你的棄牌堆。",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "以身作則",

@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Enemy",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Teammate",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Sleight of Hand",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Steal up to {Steal:diff()} stacks of a buff for a teammate. Incompatible buffs grant {Steal:diff()} [gold]Thorns[/gold] instead. Deal {Damage:diff()} damage.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Deal {Damage:diff()} damage.\nSteal up to {Steal:diff()} stacks of an enemy’s buff for a teammate. Incompatible buffs grant {Steal:diff()} [gold]Thorns[/gold] instead.",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Trash Compactor",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Exhaust all Statuses and Curses in a teammate's hand, draw pile, and discard pile. Add that many [gold]Dazed[/gold] to your discard pile.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Lead by Example",

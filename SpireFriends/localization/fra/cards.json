@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Ennemi",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Allié",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Tour de passe-passe",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Volez jusqu’à {Steal:diff()} charges d’un bonus pour un allié. S’il est incompatible, il gagne {Steal:diff()} [gold]Épines[/gold]. Infligez {Damage:diff()} dégâts.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Infligez {Damage:diff()} dégâts.\nVolez jusqu’à {Steal:diff()} charges d’un bonus de l’ennemi pour un allié. S’il est incompatible, il gagne {Steal:diff()} [gold]Épines[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Compacteur",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Épuisez les Statuts et Malédictions de la main, de la pioche et de la défausse d’un allié. Ajoutez autant de [gold]Hébétement[/gold] à votre défausse.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Montrer l’exemple",

@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Враг",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Союзник",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Ловкость рук",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Украдите до {Steal:diff()} зарядов усиления для союзника. Вместо несовместимого эффекта он получает {Steal:diff()} [gold]Шипов[/gold]. Нанесите {Damage:diff()} урона.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Нанесите {Damage:diff()} урона.\nУкрадите до {Steal:diff()} зарядов усиления противника для союзника. Вместо несовместимого эффекта он получает {Steal:diff()} [gold]Шипов[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Пресс для мусора",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Сожгите все статусы и проклятия в руке, стопке добора и сбросе союзника. Добавьте столько же карт [gold]Ошеломление[/gold] в свой сброс.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Личный пример",

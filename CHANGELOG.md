@@ -1,5 +1,9 @@
 # SpireFriends release notes
 
+## v1.1.1 — Sleight of Hand tooltip
+
+Sleight of Hand now lists its 10 damage first and makes clear that it steals a buff from the targeted enemy for a teammate. Updated all 16 languages. Gameplay is unchanged.
+
 ## v1.1.0 — Ball balance and Bloody Ball Mall
 
 Slay the Spire 2 v0.115.0 (public-beta)

@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Gegner",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Verbündeter",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Taschenspielertrick",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Stiehl bis zu {Steal:diff()} Stapel einer Verstärkung für einen Mitspieler. Ungeeignete gewähren stattdessen {Steal:diff()} [gold]Dornen[/gold]. Verursache {Damage:diff()} Schaden.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Verursache {Damage:diff()} Schaden.\nStiehl bis zu {Steal:diff()} Stapel einer gegnerischen Verstärkung für einen Mitspieler. Ungeeignete gewähren stattdessen {Steal:diff()} [gold]Dornen[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Müllpresse",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Erschöpfe alle Statuskarten und Flüche in Hand, Zieh- und Ablagestapel eines Mitspielers. Lege ebenso viele [gold]Benommen[/gold] auf deinen Ablagestapel.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Mit gutem Beispiel voran",

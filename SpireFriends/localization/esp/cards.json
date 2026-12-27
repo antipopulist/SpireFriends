@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Enemigo",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Aliado",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "Juego de manos",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Roba hasta {Steal:diff()} acumulaciones de un beneficio para un aliado. Si es incompatible, recibe {Steal:diff()} [gold]Espinas[/gold]. Inflige {Damage:diff()} de daño.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Inflige {Damage:diff()} de daño.\nRoba hasta {Steal:diff()} acumulaciones de un beneficio del enemigo para un aliado. Si es incompatible, recibe {Steal:diff()} [gold]Espinas[/gold].",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Compactador de basura",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Agota los Estados y Maldiciones de la mano, pila de robo y descarte de un aliado. Añade esa cantidad de [gold]Aturdimiento[/gold] a tu descarte.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Predicar con el ejemplo",

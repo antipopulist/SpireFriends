@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "敵",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "味方",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "早業",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "バフを最大{Steal:diff()}奪い、味方1人に与える。付与できない場合は代わりに[gold]トゲ[/gold]{Steal:diff()}を与える。{Damage:diff()}ダメージを与える。",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "{Damage:diff()}ダメージを与える。\n敵のバフを最大{Steal:diff()}奪い、味方1人に与える。付与できない場合は代わりに[gold]トゲ[/gold]{Steal:diff()}を与える。",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "ゴミ圧縮機",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "味方1人の手札、山札、捨て札にある状態異常と呪いをすべて廃棄する。同じ枚数の[gold]めまい[/gold]を自分の捨て札に加える。",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "率先垂範",

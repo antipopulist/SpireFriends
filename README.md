@@ -6,7 +6,7 @@ This mod adds relics, cards, potions, and events to spice up multiplayer games.
 
 Updated for Slay the Spire 2 v0.115.0 (public-beta).
 
-[Read the v1.1.0 patch notes](CHANGELOG.md)
+[Read the v1.1.1 patch notes](CHANGELOG.md)
 
 ## Relics
 - **Friendly Frog — Uncommon**<br>
@@ -75,7 +75,7 @@ Updated for Slay the Spire 2 v0.115.0 (public-beta).
 - **Lead by Example — Rare Colorless Skill | 1 Energy**<br>
   A teammate also plays your next 2(3) Powers. Exhaust.
 - **Sleight of Hand — Rare Colorless Attack | 2 Energy**<br>
-  Steal up to 2(3) stacks of a buff for a teammate. Deal 10 damage. Exhaust.
+  Deal 10 damage. Steal up to 2(3) stacks of an enemy’s buff for a teammate. Exhaust.
 - **Evasion Tank — Rare Silent Power | 2 Energy**<br>
   Gain 2(3) Dexterity. Attacks deal 50% more damage to you and 50% less to allies.
 - **Ostybound — Uncommon Necrobinder Power | 1 Energy**<br>

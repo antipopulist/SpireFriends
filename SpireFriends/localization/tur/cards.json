@@ -2,7 +2,7 @@
   "SPIREFRIENDS-SLEIGHT_OF_HAND.enemy": "Düşman",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.ally": "Takım arkadaşı",
   "SPIREFRIENDS-SLEIGHT_OF_HAND.title": "El Çabukluğu",
-  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "Bir takım arkadaşın için bir güçlendirmeden en fazla {Steal:diff()} yük çal. Uyumsuzsa yerine {Steal:diff()} [gold]Diken[/gold] ver. {Damage:diff()} hasar ver.",
+  "SPIREFRIENDS-SLEIGHT_OF_HAND.description": "{Damage:diff()} hasar ver.\nBir takım arkadaşın için düşmanın bir güçlendirmesinden en fazla {Steal:diff()} yük çal. Uyumsuzsa yerine {Steal:diff()} [gold]Diken[/gold] ver.",
   "SPIREFRIENDS-TRASH_COMPACTOR.title": "Çöp Sıkıştırıcı",
   "SPIREFRIENDS-TRASH_COMPACTOR.description": "Bir takım arkadaşının elindeki, çekme ve atma destelerindeki tüm Durum ve Lanetleri tüket. Kendi atma destene o kadar [gold]Sersemlemiş[/gold] ekle.",
   "SPIREFRIENDS-LEAD_BY_EXAMPLE.title": "Örnek Ol",

@@ -72,7 +72,7 @@ Everyone gains 1 Strength, Dexterity and Focus. Upgrades to Innate.
 [*][b]Lead by Example — Rare Colorless Skill | 1 Energy[/b]
 A teammate also plays your next 2(3) Powers. Exhaust.
 [*][b]Sleight of Hand — Rare Colorless Attack | 2 Energy[/b]
-Steal up to 2(3) stacks of a buff for a teammate. Deal 10 damage. Exhaust.
+Deal 10 damage. Steal up to 2(3) stacks of an enemy’s buff for a teammate. Exhaust.
 [*][b]Evasion Tank — Rare Silent Power | 2 Energy[/b]
 Gain 2(3) Dexterity. Attacks deal 50% more damage to you and 50% less to allies.
 [*][b]Ostybound — Uncommon Necrobinder Power | 1 Energy[/b]
